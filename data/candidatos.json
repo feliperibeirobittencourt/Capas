@@ -1,1 +1,134 @@
-[]
+[
+  {
+    "fonte": "Internet Archive",
+    "imagem": "https://archive.org/services/img/canesromanticas00olivgoog",
+    "link": "https://archive.org/details/canesromanticas00olivgoog",
+    "desc": "Canções romanticas, 1877-1878 · Alberto de Oliveira · 1878",
+    "bookKey": "c:41",
+    "autor": "Alberto de Oliveira",
+    "titulo": "Canções românticas",
+    "ano": 1878,
+    "descobertoEm": "2026-12-10T22:04:34+00:00",
+    "id": "Internet Archive:c:41:https://archive.org/details/canesromanticas00olivgoog"
+  },
+  {
+    "fonte": "Internet Archive",
+    "imagem": "https://archive.org/services/img/a-casa-de-pensao",
+    "link": "https://archive.org/details/a-casa-de-pensao",
+    "desc": "A Casa De Pensão · Aluísio Azevedo · 1890",
+    "bookKey": "c:71",
+    "autor": "Aluísio Azevedo",
+    "titulo": "Casa de pensão",
+    "ano": 1883,
+    "descobertoEm": "2026-12-10T22:05:09+00:00",
+    "id": "Internet Archive:c:71:https://archive.org/details/a-casa-de-pensao"
+  },
+  {
+    "fonte": "Internet Archive",
+    "imagem": "https://archive.org/services/img/isbn_9788508040766",
+    "link": "https://archive.org/details/isbn_9788508040766",
+    "desc": "Casa de Pensão - Série Bom Livro (Em Portuguese do Brasil) · Aluísio de Azevedo · 1992",
+    "bookKey": "c:71",
+    "autor": "Aluísio Azevedo",
+    "titulo": "Casa de pensão",
+    "ano": 1883,
+    "descobertoEm": "2026-12-10T22:05:09+00:00",
+    "id": "Internet Archive:c:71:https://archive.org/details/isbn_9788508040766"
+  },
+  {
+    "fonte": "Internet Archive",
+    "imagem": "https://archive.org/services/img/o-cortico-aluisio-azevedo-audiobook-pt-br",
+    "link": "https://archive.org/details/o-cortico-aluisio-azevedo-audiobook-pt-br",
+    "desc": "O Cortiço — Aluísio Azevedo — Audiobook PT-BR · Aluísio Azevedo",
+    "bookKey": "c:86",
+    "autor": "Aluísio Azevedo",
+    "titulo": "O cortiço",
+    "ano": 1890,
+    "descobertoEm": "2026-12-10T22:05:32+00:00",
+    "id": "Internet Archive:c:86:https://archive.org/details/o-cortico-aluisio-azevedo-audiobook-pt-br"
+  },
+  {
+    "fonte": "Internet Archive",
+    "imagem": "https://archive.org/services/img/cortio_1808_librivox",
+    "link": "https://archive.org/details/cortio_1808_librivox",
+    "desc": "O Cortiço · Aluísio Azevedo · 2018",
+    "bookKey": "c:86",
+    "autor": "Aluísio Azevedo",
+    "titulo": "O cortiço",
+    "ano": 1890,
+    "descobertoEm": "2026-12-10T22:05:32+00:00",
+    "id": "Internet Archive:c:86:https://archive.org/details/cortio_1808_librivox"
+  },
+  {
+    "fonte": "Internet Archive",
+    "imagem": "https://archive.org/services/img/o-cortico_202503",
+    "link": "https://archive.org/details/o-cortico_202503",
+    "desc": "O Cortiço · Aluísio Azevedo · 1890",
+    "bookKey": "c:86",
+    "autor": "Aluísio Azevedo",
+    "titulo": "O cortiço",
+    "ano": 1890,
+    "descobertoEm": "2026-12-10T22:05:32+00:00",
+    "id": "Internet Archive:c:86:https://archive.org/details/o-cortico_202503"
+  },
+  {
+    "fonte": "Internet Archive",
+    "imagem": "https://archive.org/services/img/ocortio0000alui",
+    "link": "https://archive.org/details/ocortio0000alui",
+    "desc": "O Cortiço · Aluisio Azevedo · 2001",
+    "bookKey": "c:86",
+    "autor": "Aluísio Azevedo",
+    "titulo": "O cortiço",
+    "ano": 1890,
+    "descobertoEm": "2026-12-10T22:05:32+00:00",
+    "id": "Internet Archive:c:86:https://archive.org/details/ocortio0000alui"
+  },
+  {
+    "fonte": "Internet Archive",
+    "imagem": "https://archive.org/services/img/o-cortico-a-brazilian-tenement-audiobook-en",
+    "link": "https://archive.org/details/o-cortico-a-brazilian-tenement-audiobook-en",
+    "desc": "A Brazilian Tenement (O Cortiço) — Aluísio Azevedo — Audiobook EN · Aluísio Azevedo",
+    "bookKey": "c:86",
+    "autor": "Aluísio Azevedo",
+    "titulo": "O cortiço",
+    "ano": 1890,
+    "descobertoEm": "2026-12-10T22:05:32+00:00",
+    "id": "Internet Archive:c:86:https://archive.org/details/o-cortico-a-brazilian-tenement-audiobook-en"
+  },
+  {
+    "fonte": "Internet Archive",
+    "imagem": "https://archive.org/services/img/o_mulato_1804_librivox",
+    "link": "https://archive.org/details/o_mulato_1804_librivox",
+    "desc": "O Mulato · Aluísio Azevedo · 2018",
+    "bookKey": "c:91",
+    "autor": "Aluísio Azevedo",
+    "titulo": "O mulato",
+    "ano": 1881,
+    "descobertoEm": "2026-12-10T22:05:38+00:00",
+    "id": "Internet Archive:c:91:https://archive.org/details/o_mulato_1804_librivox"
+  },
+  {
+    "fonte": "Internet Archive",
+    "imagem": "https://archive.org/services/img/o-mulato",
+    "link": "https://archive.org/details/o-mulato",
+    "desc": "O Mulato · Aluísio Azevedo · 1881",
+    "bookKey": "c:91",
+    "autor": "Aluísio Azevedo",
+    "titulo": "O mulato",
+    "ano": 1881,
+    "descobertoEm": "2026-12-10T22:05:38+00:00",
+    "id": "Internet Archive:c:91:https://archive.org/details/o-mulato"
+  },
+  {
+    "fonte": "Internet Archive",
+    "imagem": "https://archive.org/services/img/amor_por_anexins_1005_librivox",
+    "link": "https://archive.org/details/amor_por_anexins_1005_librivox",
+    "desc": "Amor por Anexins · Artur de Azevedo · 2010",
+    "bookKey": "c:153",
+    "autor": "Artur Azevedo",
+    "titulo": "Amor por anexins",
+    "ano": 1872,
+    "descobertoEm": "2026-12-10T22:07:13+00:00",
+    "id": "Internet Archive:c:153:https://archive.org/details/amor_por_anexins_1005_librivox"
+  }
+]
