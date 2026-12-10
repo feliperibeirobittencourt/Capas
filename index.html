@@ -77,6 +77,7 @@ a{color:inherit}
 
   <div class="tabs">
     <button id="tabBuscar" class="active">🔎 Buscar um livro</button>
+    <button id="tabCandidatos">🔍 Candidatos automáticos <span id="candidatosCount"></span></button>
     <button id="tabAchados">📚 Lista de achados <span id="achadosCount"></span></button>
   </div>
 
@@ -120,6 +121,17 @@ a{color:inherit}
     </div>
   </div>
 
+  <div id="pageCandidatos" class="hidden">
+    <div class="card">
+      <div class="toolbar">
+        <input id="candidatosSearch" type="text" placeholder="Filtrar por autor ou título..." style="flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:10px">
+      </div>
+      <div class="status-line" id="candidatosStatus">Candidatos encontrados por um robô que roda em segundo plano (Internet Archive, Google Books e fotos já capturadas pelo leiloesbr/Estante Virtual). Confirme ou descarte cada um.</div>
+      <div id="candidatosGroups"></div>
+      <button class="secondary" id="btnMaisCandidatos" style="margin-top:10px">Mostrar mais</button>
+    </div>
+  </div>
+
   <div id="pageAchados" class="hidden">
     <div class="card">
       <div class="toolbar">
@@ -142,6 +154,7 @@ const strictTitleKey = v => norm(v).replace(/\b(?:vol(?:ume)?|tomo|parte|edicao|
 const isFirstEdition = r => r.first === true || /^1[ªaº]?$/.test(String(r.edition ?? '').trim());
 
 const FONTES_EXTERNAS = [
+  {nome:'Google Imagens', icone:'🖼️', url:q=>`https://www.google.com/search?tbm=isch&q=${encodeURIComponent(q)}`},
   {nome:'AbeBooks', icone:'📘', url:q=>`https://www.abebooks.com/servlet/SearchResults?kn=${encodeURIComponent(q)}&sts=t`},
   {nome:'ViaLibri', icone:'📚', url:q=>`https://www.vialibri.net/search?keywords=${encodeURIComponent(q)}`},
   {nome:'Livre Rare Book', icone:'📖', url:q=>`https://www.livre-rare-book.com/search/en/booksearch.seam?keywords=${encodeURIComponent(q)}`},
@@ -155,6 +168,8 @@ const state = {
   collection: [],
   candidatePool: [],
   achados: [],
+  candidatosLote: [],
+  candidatosMostrados: 20,
   selected: null,
   page: 'buscar',
 };
@@ -167,18 +182,21 @@ async function fetchJSON(url){
 
 async function carregarDados(){
   try{
-    const [collection, current, historyIndex, estanteHistory, achados] = await Promise.all([
+    const [collection, current, historyIndex, estanteHistory, achados, candidatosLote] = await Promise.all([
       fetchJSON(CLIO_BASE + 'data/collection.json'),
       fetchJSON(CLIO_BASE + 'data/current.json'),
       fetchJSON(CLIO_BASE + 'data/history-index.json'),
       fetchJSON(CLIO_BASE + 'data/estante-history.json'),
       fetchJSON('./data/achados.json').catch(() => []),
+      fetchJSON('./data/candidatos.json').catch(() => []),
     ]);
     state.collection = collection;
     state.candidatePool = [...current, ...historyIndex, ...estanteHistory].filter(r => r.image);
     state.achados = mergeAchados(achados, lerAchadosLocais());
+    state.candidatosLote = candidatosLote;
     renderBookList();
     renderAchados();
+    renderCandidatosLote();
   }catch(e){
     $('#bookList').innerHTML = `<div class="empty">Não consegui carregar os dados do Clio Radar: ${esc(e.message)}</div>`;
   }
@@ -259,7 +277,7 @@ function candidatoHtml(c, livro){
       <div class="desc">${esc((c.desc || '').slice(0, 140))}</div>
       ${c.link ? `<a class="ver" href="${esc(c.link)}" target="_blank" rel="noopener">Ver original ↗</a>` : ''}
       <div class="actions">
-        <button class="confirm" data-confirm='${esc(JSON.stringify(c))}' ${jaAchado ? 'disabled' : ''}>
+        <button class="confirm" data-confirm='${esc(JSON.stringify(c))}' data-livro='${esc(JSON.stringify({author: livro.author, title: livro.title, year: livro.year, key: livro.key}))}' ${jaAchado ? 'disabled' : ''}>
           ${jaAchado ? '✓ Já salvo' : '✓ Confirmar frontispício'}
         </button>
       </div>
@@ -285,6 +303,7 @@ function confirmarCandidato(c, livro){
   locais.push(achado);
   salvarAchadosLocais(locais);
   renderAchados();
+  if(state.page === 'candidatos') renderCandidatosLote();
   if(state.selected && state.selected.key === livro.key){
     renderFotosExistentes(livro);
     renderResultadosAcervos(window.__ultimosResultadosAcervos || []);
@@ -388,9 +407,67 @@ function copiarAchados(){
   });
 }
 
+// ---------- Candidatos encontrados em lote (robô em segundo plano) ----------
+function lerDescartados(){
+  try{ return new Set(JSON.parse(localStorage.getItem('capas.descartados') || '[]')); }
+  catch{ return new Set(); }
+}
+function descartar(id){
+  const d = lerDescartados();
+  d.add(id);
+  localStorage.setItem('capas.descartados', JSON.stringify([...d]));
+  renderCandidatosLote();
+}
+
+function renderCandidatosLote(){
+  const descartados = lerDescartados();
+  const confirmados = new Set(state.achados.map(a => a.id));
+  const q = norm($('#candidatosSearch') ? $('#candidatosSearch').value : '');
+  const pendentesPorLivro = new Map();
+  for(const c of state.candidatosLote){
+    if(descartados.has(c.id) || confirmados.has(c.id)) continue;
+    if(q && !norm(c.autor + ' ' + c.titulo).includes(q)) continue;
+    if(!pendentesPorLivro.has(c.bookKey)) pendentesPorLivro.set(c.bookKey, []);
+    pendentesPorLivro.get(c.bookKey).push(c);
+  }
+  $('#candidatosCount').textContent = pendentesPorLivro.size ? `(${pendentesPorLivro.size})` : '';
+  const grupos = [...pendentesPorLivro.entries()].slice(0, state.candidatosMostrados);
+  $('#btnMaisCandidatos').classList.toggle('hidden', pendentesPorLivro.size <= state.candidatosMostrados);
+
+  $('#candidatosGroups').innerHTML = grupos.map(([bookKey, cands]) => {
+    const primeiro = cands[0];
+    return `<div class="section-title" style="margin-top:20px">${esc(primeiro.titulo)} — ${esc(primeiro.autor)} ${primeiro.ano ? '· ' + primeiro.ano : ''}</div>
+      <div class="grid">${cands.map(c => candidatoComDescarte(c)).join('')}</div>`;
+  }).join('') || '<div class="empty">Nenhum candidato pendente de revisão. Rode a busca em lote (Actions → "Buscar candidatos de frontispício em lote") ou aguarde a próxima semanal.</div>';
+}
+
+function candidatoComDescarte(c){
+  const livroFake = {author: c.autor, title: c.titulo, year: c.ano, key: c.bookKey};
+  const base = candidatoHtml(c, livroFake);
+  return base.replace('<div class="actions">', `<div class="actions"><button class="confirm" style="background:#fff;color:var(--ink);border:1px solid var(--line)" data-descartar="${esc(c.id)}">✗ Descartar</button>`);
+}
+
 // ---------- Eventos ----------
-$('#tabBuscar').addEventListener('click', () => { state.page = 'buscar'; $('#tabBuscar').classList.add('active'); $('#tabAchados').classList.remove('active'); $('#pageBuscar').classList.remove('hidden'); $('#pageAchados').classList.add('hidden'); });
-$('#tabAchados').addEventListener('click', () => { state.page = 'achados'; $('#tabAchados').classList.add('active'); $('#tabBuscar').classList.remove('active'); $('#pageAchados').classList.remove('hidden'); $('#pageBuscar').classList.add('hidden'); renderAchados(); });
+function mostrarPagina(pagina){
+  state.page = pagina;
+  for(const [id, p] of [['tabBuscar','buscar'],['tabCandidatos','candidatos'],['tabAchados','achados']]){
+    $('#' + id).classList.toggle('active', p === pagina);
+  }
+  $('#pageBuscar').classList.toggle('hidden', pagina !== 'buscar');
+  $('#pageCandidatos').classList.toggle('hidden', pagina !== 'candidatos');
+  $('#pageAchados').classList.toggle('hidden', pagina !== 'achados');
+  if(pagina === 'achados') renderAchados();
+  if(pagina === 'candidatos') renderCandidatosLote();
+}
+$('#tabBuscar').addEventListener('click', () => mostrarPagina('buscar'));
+$('#tabCandidatos').addEventListener('click', () => mostrarPagina('candidatos'));
+$('#tabAchados').addEventListener('click', () => mostrarPagina('achados'));
+$('#candidatosSearch').addEventListener('input', () => { state.candidatosMostrados = 20; renderCandidatosLote(); });
+$('#btnMaisCandidatos').addEventListener('click', () => { state.candidatosMostrados += 30; renderCandidatosLote(); });
+$('#candidatosGroups').addEventListener('click', e => {
+  const d = e.target.closest('[data-descartar]');
+  if(d) descartar(d.dataset.descartar);
+});
 $('#bookSearch').addEventListener('input', renderBookList);
 $('#bookList').addEventListener('click', e => {
   const row = e.target.closest('[data-key]');
@@ -413,7 +490,8 @@ document.body.addEventListener('click', e => {
   const btn = e.target.closest('[data-confirm]');
   if(btn && !btn.disabled){
     const c = JSON.parse(btn.dataset.confirm);
-    confirmarCandidato(c, state.selected);
+    const livro = btn.dataset.livro ? JSON.parse(btn.dataset.livro) : state.selected;
+    if(livro) confirmarCandidato(c, livro);
   }
 });
 

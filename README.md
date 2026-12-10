@@ -15,13 +15,24 @@ Ao abrir, carrega direto do clio-radar (`raw.githubusercontent.com`, público):
 Pra cada livro selecionado, mostra:
 1. **Fotos já capturadas** — cruza autor+título com os dados acima, filtrando por 1ª edição (`first=true` ou `edition` começando em "1"). Vem de graça, sem nenhuma busca nova.
 2. **Acervos digitais** — busca ao vivo no **Internet Archive** (sem chave) e, opcionalmente, **Google Books** (cole sua própria chave de API — fica salva só no seu navegador, nunca sai daí a não ser direto pro Google).
-3. **Outras fontes** — links de busca manual pra AbeBooks, ViaLibri, Livre Rare Book, Gallica, BNDigital, Brasiliana USP e HathiTrust. Essas eu não consegui testar/automatizar (ou não têm API pública, ou são sites que minha sandbox de desenvolvimento não alcança) — ficou como atalho pra conferência manual.
+3. **Outras fontes** — links de busca manual pra Google Imagens, AbeBooks, ViaLibri, Livre Rare Book, Gallica, BNDigital, Brasiliana USP e HathiTrust. Essas eu não consegui (ou não quis) automatizar — Google Imagens especificamente porque o Google bloqueia agressivamente acesso automatizado aos resultados; as outras por falta de API pública confirmada ou por serem sites que minha sandbox de desenvolvimento não alcança. Ficaram como atalho de busca manual.
 
 Nenhum candidato é salvo automaticamente — sempre tem um "✓ Confirmar frontispício" manual, exatamente pra evitar que um cruzamento impreciso (acontece — alguns títulos na coleção são textos de catálogo bem verbosos) entre sem revisão.
 
+## Busca em lote (robô em segundo plano)
+
+Pra não precisar abrir e buscar livro por livro, tem um robô (`buscar_lote.py`, roda via GitHub Actions — aba "Actions" → "Buscar candidatos de frontispício em lote" → "Run workflow") que percorre todas as ~1430 1ªs edições da coleção, cruza com as fotos de mercado e consulta Internet Archive + Google Books pra cada uma, salvando tudo em `data/candidatos.json`. Roda também automaticamente toda semana, pra pegar livros novos que entrarem na coleção.
+
+Isso **não substitui a revisão manual** — os resultados aparecem na aba "🔍 Candidatos automáticos", agrupados por livro, pra você confirmar ou descartar cada foto. Nada é salvo na lista de achados sem essa confirmação.
+
+Pontos sobre essa busca em lote:
+- Roda sozinha, sem travar seu navegador — o processamento é no servidor do GitHub Actions.
+- É resumível: guarda o progresso em `data/progresso.json`, então se parar no meio (erro, timeout) ela continua de onde parou na próxima vez, sem repetir trabalho.
+- Opcionalmente aceita uma chave de API do Google Books como *secret* do repositório (`GOOGLE_BOOKS_API_KEY`) — sem ela, usa o limite anônimo gratuito do Google, que pode ser instável sob uso intenso.
+
 ## Lista de achados
 
-Fica numa aba separada, crescente. Fotos confirmadas ficam guardadas no `localStorage` do navegador imediatamente. Pra ficarem *de vez* (persistido no repositório, visível em qualquer aparelho), use o botão "Copiar lista para salvar" e avise — o conteúdo é gravado em `data/achados.json`.
+Fica numa aba separada, crescente. Fotos confirmadas (seja pela busca manual, seja pela revisão dos candidatos em lote) ficam guardadas no `localStorage` do navegador imediatamente. Pra ficarem *de vez* (persistido no repositório, visível em qualquer aparelho), use o botão "Copiar lista para salvar" e avise — o conteúdo é gravado em `data/achados.json`.
 
 ## Limitações conhecidas (honestas)
 

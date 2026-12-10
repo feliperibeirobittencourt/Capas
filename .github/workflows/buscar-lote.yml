@@ -1,0 +1,52 @@
+name: Buscar candidatos de frontispício em lote
+
+on:
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: "Limitar a N livros nesta rodada (vazio = todos os pendentes)"
+        required: false
+        default: ""
+  schedule:
+    # Semanalmente, domingo às 09:00 UTC — pega livros novos adicionados à coleção
+    - cron: "0 9 * * 0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: capas-buscar-lote
+  cancel-in-progress: false
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Baixar os arquivos do repositório
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install requests
+
+      - name: Rodar busca em lote
+        env:
+          GOOGLE_BOOKS_API_KEY: ${{ secrets.GOOGLE_BOOKS_API_KEY }}
+          LIMITE_LIVROS: ${{ github.event.inputs.limite }}
+        run: python buscar_lote.py
+
+      - name: Salvar candidatos encontrados
+        run: |
+          git config user.name "capas-bot"
+          git config user.email "capas-bot@users.noreply.github.com"
+          git add data/candidatos.json data/progresso.json
+          git commit -m "Busca em lote: candidatos de frontispício atualizados" || echo "nada novo"
+          git pull --rebase --autostash origin main
+          git push
