@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capas — frontispícios de 1ªs edições</title>
+<style>
+:root{
+  --bg:#f6f1e8; --paper:#fffdf9; --ink:#241e17; --muted:#8a7f72; --line:#e4dccd;
+  --accent:#7a2e22; --accent-ink:#fff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{min-height:100vh;min-height:100dvh;padding:0 16px}
+button,input{font:inherit}
+input{font-size:16px}
+button{cursor:pointer}
+.wrap{max-width:980px;margin:0 auto;padding:24px 0 60px}
+header{margin-bottom:20px}
+h1{font-family:Georgia,serif;font-size:30px;margin:0 0 2px}
+.sub{color:var(--muted);font-size:13px}
+.tabs{display:flex;gap:8px;margin:18px 0}
+.tabs button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 16px;font-size:14px}
+.tabs button.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+.search-box{display:flex;gap:8px;margin-bottom:10px}
+.search-box input{flex:1;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.book-list{max-height:360px;overflow:auto;border:1px solid var(--line);border-radius:12px}
+.book-row{padding:10px 14px;border-bottom:1px solid var(--line);cursor:pointer;font-size:14px}
+.book-row:last-child{border-bottom:0}
+.book-row:hover{background:#f1e9d9}
+.book-row b{display:block}
+.book-row .meta{color:var(--muted);font-size:12px}
+.empty{color:var(--muted);padding:16px;text-align:center;font-size:13px}
+.selected-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:10px}
+.selected-head h2{margin:0 0 2px;font-size:20px}
+.selected-head .meta{color:var(--muted);font-size:13px}
+.selected-head button.secondary{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 12px;font-size:13px}
+.section-title{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.cand{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
+.cand img{width:100%;height:220px;object-fit:cover;background:#eee;display:block}
+.cand .ph{width:100%;height:220px;display:flex;align-items:center;justify-content:center;background:#eee;color:var(--muted);font-size:12px;text-align:center;padding:8px}
+.cand .body{padding:10px;display:flex;flex-direction:column;gap:6px;flex:1}
+.cand .fonte{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.cand .desc{font-size:12.5px;line-height:1.3;max-height:52px;overflow:hidden}
+.cand a.ver{font-size:12px;text-decoration:underline;color:var(--accent)}
+.cand .actions{display:flex;gap:6px;margin-top:auto}
+.cand button.confirm{flex:1;border:0;background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:7px;font-size:12px;font-weight:600}
+.cand button.confirm[disabled]{background:#bbb;cursor:default}
+.ext-links{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.ext-links a{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:5px 11px;font-size:12px;text-decoration:none;color:var(--ink)}
+.status-line{font-size:12px;color:var(--muted);margin:6px 0}
+.achado-card{display:flex;gap:12px;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--paper);margin-bottom:10px}
+.achado-card img{width:70px;height:95px;object-fit:cover;border-radius:6px;background:#eee;flex-shrink:0}
+.achado-card .ph{width:70px;height:95px;border-radius:6px;background:#eee;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--muted);text-align:center}
+.achado-card .info{flex:1;min-width:0}
+.achado-card b{display:block}
+.achado-card .meta{font-size:12px;color:var(--muted)}
+.achado-card .pendente{display:inline-block;margin-top:4px;font-size:11px;background:#f4e3cf;color:#7a4a12;border-radius:999px;padding:2px 8px}
+.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+.toolbar button{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 14px;font-size:13px}
+.toolbar button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.key-field{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
+.key-field input{padding:7px 10px;border:1px solid var(--line);border-radius:8px;width:220px;font-size:13px}
+.hidden{display:none}
+a{color:inherit}
+@media (max-width:560px){.wrap{padding-top:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Capas</h1>
+    <div class="sub">Localizador de frontispícios de 1ªs edições — companheiro do Clio Radar</div>
+  </header>
+
+  <div class="tabs">
+    <button id="tabBuscar" class="active">🔎 Buscar um livro</button>
+    <button id="tabAchados">📚 Lista de achados <span id="achadosCount"></span></button>
+  </div>
+
+  <div id="pageBuscar">
+    <div class="card">
+      <div class="search-box">
+        <input id="bookSearch" type="text" placeholder="Buscar autor ou título...">
+      </div>
+      <div id="bookList" class="book-list"><div class="empty">Carregando coleção…</div></div>
+    </div>
+
+    <div id="selectedCard" class="card hidden">
+      <div class="selected-head">
+        <div>
+          <h2 id="selTitle"></h2>
+          <div class="meta" id="selMeta"></div>
+        </div>
+        <button class="secondary" id="selClose">✕ Fechar</button>
+      </div>
+
+      <div id="fotosExistentesWrap">
+        <div class="section-title">📷 Fotos já capturadas (leilões / Estante Virtual)</div>
+        <div id="fotosExistentes" class="grid"></div>
+      </div>
+
+      <div class="section-title">🏛️ Acervos digitais</div>
+      <div class="toolbar">
+        <button class="primary" id="btnBuscarAcervos">Buscar no Internet Archive</button>
+        <button id="btnBuscarGoogle">Buscar no Google Books</button>
+        <div class="key-field">
+          <span>Chave da API do Google Books:</span>
+          <input id="googleKey" type="password" placeholder="opcional">
+          <button id="saveGoogleKey" class="secondary" style="border-radius:8px;padding:6px 10px;font-size:12px">Salvar</button>
+        </div>
+      </div>
+      <div id="statusAcervos" class="status-line"></div>
+      <div id="resultadosAcervos" class="grid"></div>
+
+      <div class="section-title">🌍 Outras fontes (busca manual)</div>
+      <div id="outrasFontes" class="ext-links"></div>
+    </div>
+  </div>
+
+  <div id="pageAchados" class="hidden">
+    <div class="card">
+      <div class="toolbar">
+        <input id="achadosSearch" type="text" placeholder="Filtrar achados por autor ou título..." style="flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:10px">
+        <button class="primary" id="btnCopiarAchados">📋 Copiar lista para salvar</button>
+      </div>
+      <div class="status-line">Achados novos ficam guardados neste navegador. Para ficarem salvos de vez no repositório (e aparecerem em qualquer aparelho), copie a lista e avise — ela é registrada em <code>data/achados.json</code>.</div>
+      <div id="achadosList"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const CLIO_BASE = 'https://raw.githubusercontent.com/feliperibeirobittencourt/clio-radar/main/';
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm = v => String(v ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const strictTitleKey = v => norm(v).replace(/\b(?:vol(?:ume)?|tomo|parte|edicao|ed|livro)\s*[ivxlcdm\d]+\b/g, ' ').replace(/\s+/g, ' ').trim();
+const isFirstEdition = r => r.first === true || /^1[ªaº]?$/.test(String(r.edition ?? '').trim());
+
+const FONTES_EXTERNAS = [
+  {nome:'AbeBooks', icone:'📘', url:q=>`https://www.abebooks.com/servlet/SearchResults?kn=${encodeURIComponent(q)}&sts=t`},
+  {nome:'ViaLibri', icone:'📚', url:q=>`https://www.vialibri.net/search?keywords=${encodeURIComponent(q)}`},
+  {nome:'Livre Rare Book', icone:'📖', url:q=>`https://www.livre-rare-book.com/search/en/booksearch.seam?keywords=${encodeURIComponent(q)}`},
+  {nome:'Gallica (BnF)', icone:'🏛️', url:q=>`https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&version=1.2&query=${encodeURIComponent(`gallica all "${q.replace(/"/g,'')}"`)}`},
+  {nome:'BNDigital', icone:'🇧🇷', url:q=>`http://bndigital.bn.gov.br/acervo-digital/?s=${encodeURIComponent(q)}`},
+  {nome:'Brasiliana USP', icone:'🏫', url:q=>`https://digital.bbm.usp.br/view/?q=${encodeURIComponent(q)}`},
+  {nome:'HathiTrust', icone:'🌐', url:q=>`https://catalog.hathitrust.org/Search/Home?lookfor=${encodeURIComponent(q)}&type=all`},
+];
+
+const state = {
+  collection: [],
+  candidatePool: [],
+  achados: [],
+  selected: null,
+  page: 'buscar',
+};
+
+async function fetchJSON(url){
+  const r = await fetch(url);
+  if(!r.ok) throw new Error('HTTP ' + r.status + ' em ' + url);
+  return r.json();
+}
+
+async function carregarDados(){
+  try{
+    const [collection, current, historyIndex, estanteHistory, achados] = await Promise.all([
+      fetchJSON(CLIO_BASE + 'data/collection.json'),
+      fetchJSON(CLIO_BASE + 'data/current.json'),
+      fetchJSON(CLIO_BASE + 'data/history-index.json'),
+      fetchJSON(CLIO_BASE + 'data/estante-history.json'),
+      fetchJSON('./data/achados.json').catch(() => []),
+    ]);
+    state.collection = collection;
+    state.candidatePool = [...current, ...historyIndex, ...estanteHistory].filter(r => r.image);
+    state.achados = mergeAchados(achados, lerAchadosLocais());
+    renderBookList();
+    renderAchados();
+  }catch(e){
+    $('#bookList').innerHTML = `<div class="empty">Não consegui carregar os dados do Clio Radar: ${esc(e.message)}</div>`;
+  }
+}
+
+function lerAchadosLocais(){
+  try{ return JSON.parse(localStorage.getItem('capas.achados.local') || '[]'); }
+  catch{ return []; }
+}
+function salvarAchadosLocais(lista){
+  localStorage.setItem('capas.achados.local', JSON.stringify(lista));
+}
+function mergeAchados(persistidos, locais){
+  const vistos = new Set(persistidos.map(a => a.id));
+  const extras = locais.filter(a => !vistos.has(a.id));
+  return [...persistidos.map(a => ({...a, pendente:false})), ...extras.map(a => ({...a, pendente:true}))];
+}
+
+// ---------- Lista / busca de livros ----------
+function renderBookList(){
+  const q = norm($('#bookSearch').value || '');
+  let rows = state.collection;
+  if(q) rows = rows.filter(r => (r.search || norm(r.author + ' ' + r.title)).includes(q));
+  rows = rows.slice(0, 200);
+  $('#bookList').innerHTML = rows.map(r => `
+    <div class="book-row" data-key="${esc(r.key)}">
+      <b>${esc(r.title)}</b>
+      <div class="meta">${esc(r.author)} · ${r.year ?? 's/ ano'} ${r.owned ? '· ✓ tenho' : ''}</div>
+    </div>`).join('') || '<div class="empty">Nenhum livro encontrado.</div>';
+}
+
+function selecionarLivro(key){
+  const livro = state.collection.find(r => r.key === key);
+  if(!livro) return;
+  state.selected = livro;
+  $('#selectedCard').classList.remove('hidden');
+  $('#selTitle').textContent = livro.title;
+  $('#selMeta').textContent = [livro.author, livro.year, livro.edition ? 'edição ' + livro.edition : ''].filter(Boolean).join(' · ');
+  renderFotosExistentes(livro);
+  $('#resultadosAcervos').innerHTML = '';
+  $('#statusAcervos').textContent = '';
+  const query = [livro.author, livro.title].filter(Boolean).join(' ');
+  $('#outrasFontes').innerHTML = FONTES_EXTERNAS.map(f =>
+    `<a href="${esc(f.url(query))}" target="_blank" rel="noopener">${f.icone} ${f.nome}</a>`).join('');
+}
+
+function renderFotosExistentes(livro){
+  const autorKey = norm(livro.author);
+  const tituloKey = strictTitleKey(livro.title);
+  const achadas = state.candidatePool.filter(r =>
+    norm(r.author) === autorKey &&
+    strictTitleKey(r.title || r.desc || '').includes(tituloKey.split(' ').slice(0,3).join(' ')) &&
+    isFirstEdition(r)
+  ).slice(0, 12);
+  if(!achadas.length){
+    $('#fotosExistentesWrap').querySelector('#fotosExistentes').innerHTML =
+      '<div class="empty" style="grid-column:1/-1">Nenhuma foto de 1ª edição capturada ainda para este título nos leilões/Estante Virtual monitorados.</div>';
+    return;
+  }
+  $('#fotosExistentes').innerHTML = achadas.map((r, i) => candidatoHtml({
+    id: 'mercado:' + (r.key || r.i || i),
+    fonte: r.auctioneer || r.source || 'mercado',
+    imagem: r.image,
+    link: r.link,
+    desc: r.desc || r.title || '',
+  }, livro)).join('');
+}
+
+function candidatoHtml(c, livro){
+  const jaAchado = state.achados.some(a => a.id === c.id);
+  const img = c.imagem
+    ? `<img src="${esc(c.imagem)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=&quot;ph&quot;>sem imagem</div>'">`
+    : `<div class="ph">sem imagem</div>`;
+  return `<div class="cand">
+    ${img}
+    <div class="body">
+      <div class="fonte">${esc(c.fonte)}</div>
+      <div class="desc">${esc((c.desc || '').slice(0, 140))}</div>
+      ${c.link ? `<a class="ver" href="${esc(c.link)}" target="_blank" rel="noopener">Ver original ↗</a>` : ''}
+      <div class="actions">
+        <button class="confirm" data-confirm='${esc(JSON.stringify(c))}' ${jaAchado ? 'disabled' : ''}>
+          ${jaAchado ? '✓ Já salvo' : '✓ Confirmar frontispício'}
+        </button>
+      </div>
+    </div>
+  </div>`;
+}
+
+function confirmarCandidato(c, livro){
+  if(state.achados.some(a => a.id === c.id)) return;
+  const achado = {
+    id: c.id,
+    autor: livro.author,
+    titulo: livro.title,
+    ano: livro.year,
+    fonte: c.fonte,
+    imagem: c.imagem || '',
+    link: c.link || '',
+    adicionadoEm: new Date().toISOString(),
+    pendente: true,
+  };
+  state.achados.push(achado);
+  const locais = lerAchadosLocais();
+  locais.push(achado);
+  salvarAchadosLocais(locais);
+  renderAchados();
+  if(state.selected && state.selected.key === livro.key){
+    renderFotosExistentes(livro);
+    renderResultadosAcervos(window.__ultimosResultadosAcervos || []);
+  }
+}
+
+// ---------- Internet Archive ----------
+async function buscarInternetArchive(livro){
+  const titulo = livro.title.replace(/[()]/g, ' ');
+  const query = `title:(${titulo}) AND creator:(${livro.author})`;
+  const url = `https://archive.org/advancedsearch.php?q=${encodeURIComponent(query)}` +
+    `&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year&rows=12&output=json`;
+  const r = await fetch(url);
+  if(!r.ok) throw new Error('HTTP ' + r.status);
+  const data = await r.json();
+  const docs = data?.response?.docs || [];
+  return docs.map(d => ({
+    id: 'ia:' + d.identifier,
+    fonte: 'Internet Archive',
+    imagem: `https://archive.org/services/img/${d.identifier}`,
+    link: `https://archive.org/details/${d.identifier}`,
+    desc: [d.title, d.creator, d.year].filter(Boolean).join(' · '),
+  }));
+}
+
+// ---------- Google Books ----------
+async function buscarGoogleBooks(livro, apiKey){
+  const q = `intitle:${livro.title} inauthor:${livro.author}`;
+  let url = `https://www.googleapis.com/books/v1/volumes?q=${encodeURIComponent(q)}&maxResults=12`;
+  if(apiKey) url += `&key=${encodeURIComponent(apiKey)}`;
+  const r = await fetch(url);
+  if(!r.ok){
+    const body = await r.json().catch(() => null);
+    const msg = body?.error?.message || ('HTTP ' + r.status);
+    const dica = !apiKey && (r.status === 403 || r.status === 429) ? ' — tente colar uma chave da API ao lado' : '';
+    throw new Error(msg + dica);
+  }
+  const data = await r.json();
+  const items = data.items || [];
+  return items.map(it => {
+    const info = it.volumeInfo || {};
+    return {
+      id: 'gb:' + it.id,
+      fonte: 'Google Books',
+      imagem: info.imageLinks?.thumbnail || info.imageLinks?.smallThumbnail || '',
+      link: info.previewLink || info.infoLink || '',
+      desc: [info.title, (info.authors || []).join(', '), info.publishedDate].filter(Boolean).join(' · '),
+    };
+  });
+}
+
+function renderResultadosAcervos(lista){
+  window.__ultimosResultadosAcervos = lista;
+  $('#resultadosAcervos').innerHTML = lista.length
+    ? lista.map(c => candidatoHtml(c, state.selected)).join('')
+    : '';
+}
+
+async function executarBuscaAcervo(nomeFonte, buscaFn){
+  const livro = state.selected;
+  if(!livro) return;
+  $('#statusAcervos').textContent = `Buscando em ${nomeFonte}…`;
+  try{
+    const achados = await buscaFn(livro);
+    const anteriores = (window.__ultimosResultadosAcervos || []).filter(c => c.fonte !== nomeFonte);
+    const todos = [...anteriores, ...achados];
+    renderResultadosAcervos(todos);
+    $('#statusAcervos').textContent = achados.length
+      ? `${achados.length} candidato(s) encontrado(s) em ${nomeFonte}.`
+      : `Nenhum resultado em ${nomeFonte} para esse título/autor — tente também os links manuais abaixo.`;
+  }catch(e){
+    $('#statusAcervos').textContent = `Não consegui buscar ao vivo em ${nomeFonte} (${e.message}). Use os links de busca manual abaixo.`;
+  }
+}
+
+// ---------- Lista de achados ----------
+function renderAchados(){
+  $('#achadosCount').textContent = state.achados.length ? `(${state.achados.length})` : '';
+  const q = norm($('#achadosSearch') ? $('#achadosSearch').value : '');
+  let lista = state.achados;
+  if(q) lista = lista.filter(a => norm(a.autor + ' ' + a.titulo).includes(q));
+  lista = [...lista].sort((a, b) => (b.adicionadoEm || '').localeCompare(a.adicionadoEm || ''));
+  $('#achadosList').innerHTML = lista.map(a => `
+    <div class="achado-card">
+      ${a.imagem ? `<img src="${esc(a.imagem)}" alt="" onerror="this.outerHTML='<div class=&quot;ph&quot;>sem imagem</div>'">` : '<div class="ph">sem imagem</div>'}
+      <div class="info">
+        <b>${esc(a.titulo)}</b>
+        <div class="meta">${esc(a.autor)} · ${a.ano ?? 's/ ano'} · ${esc(a.fonte)}</div>
+        ${a.link ? `<a class="ver" href="${esc(a.link)}" target="_blank" rel="noopener">Ver original ↗</a>` : ''}
+        ${a.pendente ? '<span class="pendente">não sincronizado ainda</span>' : ''}
+      </div>
+    </div>`).join('') || '<div class="empty">Nenhum achado ainda. Confirme fotos na aba "Buscar um livro".</div>';
+}
+
+function copiarAchados(){
+  const texto = JSON.stringify(state.achados.map(({pendente, ...a}) => a), null, 2);
+  navigator.clipboard.writeText(texto).then(() => {
+    alert('Lista copiada! Cole e me avise para eu gravar em data/achados.json.');
+  }).catch(() => {
+    prompt('Copie o texto abaixo e me avise para eu gravar em data/achados.json:', texto);
+  });
+}
+
+// ---------- Eventos ----------
+$('#tabBuscar').addEventListener('click', () => { state.page = 'buscar'; $('#tabBuscar').classList.add('active'); $('#tabAchados').classList.remove('active'); $('#pageBuscar').classList.remove('hidden'); $('#pageAchados').classList.add('hidden'); });
+$('#tabAchados').addEventListener('click', () => { state.page = 'achados'; $('#tabAchados').classList.add('active'); $('#tabBuscar').classList.remove('active'); $('#pageAchados').classList.remove('hidden'); $('#pageBuscar').classList.add('hidden'); renderAchados(); });
+$('#bookSearch').addEventListener('input', renderBookList);
+$('#bookList').addEventListener('click', e => {
+  const row = e.target.closest('[data-key]');
+  if(row) selecionarLivro(row.dataset.key);
+});
+$('#selClose').addEventListener('click', () => $('#selectedCard').classList.add('hidden'));
+$('#btnBuscarAcervos').addEventListener('click', () => executarBuscaAcervo('Internet Archive', buscarInternetArchive));
+$('#btnBuscarGoogle').addEventListener('click', () => {
+  const key = localStorage.getItem('capas.googleBooksKey') || '';
+  executarBuscaAcervo('Google Books', livro => buscarGoogleBooks(livro, key));
+});
+$('#saveGoogleKey').addEventListener('click', () => {
+  const v = $('#googleKey').value.trim();
+  if(v){ localStorage.setItem('capas.googleBooksKey', v); $('#statusAcervos').textContent = 'Chave salva neste navegador.'; }
+});
+(() => { const k = localStorage.getItem('capas.googleBooksKey'); if(k) $('#googleKey').value = k; })();
+$('#achadosSearch').addEventListener('input', renderAchados);
+$('#btnCopiarAchados').addEventListener('click', copiarAchados);
+document.body.addEventListener('click', e => {
+  const btn = e.target.closest('[data-confirm]');
+  if(btn && !btn.disabled){
+    const c = JSON.parse(btn.dataset.confirm);
+    confirmarCandidato(c, state.selected);
+  }
+});
+
+carregarDados();
+</script>
+</body>
+</html>

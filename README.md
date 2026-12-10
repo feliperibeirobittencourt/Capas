@@ -1,0 +1,31 @@
+# Capas
+
+Localizador de frontispícios de 1ªs edições — companheiro do [clio-radar](https://github.com/feliperibeirobittencourt/clio-radar).
+
+Objetivo: não é comprar, é **conseguir fotos do frontispício** de edições específicas (normalmente 1ªs edições) dos autores acompanhados no Clio Radar — seja pra referência/acervo visual, seja pra comparar com exemplares que aparecem à venda.
+
+## Como funciona
+
+Site estático, sem backend. Roda inteiro no navegador.
+
+Ao abrir, carrega direto do clio-radar (`raw.githubusercontent.com`, público):
+- `data/collection.json` — sua coleção, pra buscar o livro
+- `data/current.json`, `data/history-index.json`, `data/estante-history.json` — tudo que o leiloesbr/Estante Virtual já capturaram, com fotos
+
+Pra cada livro selecionado, mostra:
+1. **Fotos já capturadas** — cruza autor+título com os dados acima, filtrando por 1ª edição (`first=true` ou `edition` começando em "1"). Vem de graça, sem nenhuma busca nova.
+2. **Acervos digitais** — busca ao vivo no **Internet Archive** (sem chave) e, opcionalmente, **Google Books** (cole sua própria chave de API — fica salva só no seu navegador, nunca sai daí a não ser direto pro Google).
+3. **Outras fontes** — links de busca manual pra AbeBooks, ViaLibri, Livre Rare Book, Gallica, BNDigital, Brasiliana USP e HathiTrust. Essas eu não consegui testar/automatizar (ou não têm API pública, ou são sites que minha sandbox de desenvolvimento não alcança) — ficou como atalho pra conferência manual.
+
+Nenhum candidato é salvo automaticamente — sempre tem um "✓ Confirmar frontispício" manual, exatamente pra evitar que um cruzamento impreciso (acontece — alguns títulos na coleção são textos de catálogo bem verbosos) entre sem revisão.
+
+## Lista de achados
+
+Fica numa aba separada, crescente. Fotos confirmadas ficam guardadas no `localStorage` do navegador imediatamente. Pra ficarem *de vez* (persistido no repositório, visível em qualquer aparelho), use o botão "Copiar lista para salvar" e avise — o conteúdo é gravado em `data/achados.json`.
+
+## Limitações conhecidas (honestas)
+
+- Não fiz scraping de fotos de listagem da AbeBooks/ViaLibri/Livre Rare Book — só o link de busca.
+- BNDigital, Brasiliana USP, HathiTrust e Gallica (além do link) não têm integração automática — não tenho API pública confirmada pra elas.
+- O cruzamento de "fotos já capturadas" é por substring dos 3 primeiros termos do título — pode falhar silenciosamente (sem achar) ou trazer candidato errado pra confirmar manualmente quando o título catalogado é muito genérico ou verboso.
+- Não consegui testar ao vivo a chamada ao Internet Archive/Google Books durante o desenvolvimento (rede da minha sandbox bloqueia esses domínios) — construí contra a API documentada e pública, mas o primeiro teste real é no seu navegador.
