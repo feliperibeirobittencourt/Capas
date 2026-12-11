@@ -1,0 +1,58 @@
+[
+  {
+    "url": "http://www.rmgouvealeiloes.com.br/peca.asp?ID=11591340",
+    "status": 200,
+    "len_html": 128403,
+    "total_imgs": 16,
+    "imgs": [
+      "custom/imagens/logo.png",
+      "custom/imagens/logo-mobile.png",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_g/24220/11591340.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_g/24220/11591340.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/24220/11591342.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/24220/11591343.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/24220/11591344.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/24220/11591345.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/24220/11591346.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/24220/11591347.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/24220/11591303.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/24220/11591348.jpg",
+      "https://d2vy54cnrdorsh.cloudfront.net/imagens/banner3.jpg?i=0",
+      "https://d2vy54cnrdorsh.cloudfront.net/imagens/banner1.jpg?i=0",
+      "https://d2vy54cnrdorsh.cloudfront.net/imagens/banner2.jpg?i=0",
+      "custom/imagens/logo-rodape.png"
+    ],
+    "tem_data_src": false,
+    "tem_swiper": true,
+    "tem_gallery_classname": false,
+    "trecho_primeiro_img": "er-banner\">\r\n        <div class=\"mobile-two five columns\">\r\n          <h1 class=\"logo-desktop\">\r\n            <a href=\"default.asp\" title=\"Roberto Magalhães Gouvêa - Leiloeiro Oficial\">\r\n              <img src=\"custom/imagens/logo.png\" alt=\"Roberto Magalhães Gouvêa - Leiloeiro Oficial\">\r\n            </a>\r\n          </h1>\r\n          <h1 class=\"logo-mobile\">\r\n            <a href=\"default.asp\" title=\"Roberto Magalhães Gouvêa - Leiloeiro Oficial\">\r\n              <img src=\"custom/imagens/logo-mobile.png\" alt=\"Roberto Magalhães Gouvêa - Leiloeiro Oficial\">\r\n            </a>\r\n          </h1>\r\n          <div class=\"youtube-info\">\r\n            <div class=\"spacer\"></div>\r\n            <a href=\"https://w"
+  },
+  {
+    "url": "http://www.cooperlivros.com.br/peca.asp?ID=10543151",
+    "status": 200,
+    "len_html": 130496,
+    "total_imgs": 16,
+    "imgs": [
+      "custom/imagens/logo.png",
+      "custom/imagens/logo-mobile.png",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_g/22203/10543151.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_g/22203/10543151.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/22203/10543154.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/22203/10543157.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/22203/10545776.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/22203/10562014.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/22203/10562016.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/22203/10573589.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/22203/10573595.jpg",
+      "https://d1o6h00a1h5k7q.cloudfront.net/imagens/img_m/22203/10573607.jpg",
+      "https://d2vy54cnrdorsh.cloudfront.net/imagens/banner3.jpg?i=0",
+      "https://d2vy54cnrdorsh.cloudfront.net/imagens/banner1.jpg?i=0",
+      "https://d2vy54cnrdorsh.cloudfront.net/imagens/banner2.jpg?i=0",
+      "custom/imagens/logo-rodape.png"
+    ],
+    "tem_data_src": false,
+    "tem_swiper": true,
+    "tem_gallery_classname": false,
+    "trecho_primeiro_img": "\n      <div class=\"header-banner\">\r\n        <div class=\"mobile-two five columns\">\r\n          <h1 class=\"logo-desktop\">\r\n            <a href=\"default.asp\" title=\"Cooper Livros Leilões\">\r\n              <img src=\"custom/imagens/logo.png\" alt=\"Cooper Livros Leilões\">\r\n            </a>\r\n          </h1>\r\n          <h1 class=\"logo-mobile\">\r\n            <a href=\"default.asp\" title=\"Cooper Livros Leilões\">\r\n              <img src=\"custom/imagens/logo-mobile.png\" alt=\"Cooper Livros Leilões\">\r\n            </a>\r\n          </h1>\r\n        </div>\r\n        <div class=\"mobile-two seven columns desktop-search-wrap\">\r\n          <div class=\"search desktop-search\">\r\n            <form name=\"NewSearch\" method=\"get"
+  }
+]
