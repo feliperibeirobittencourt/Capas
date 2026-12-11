@@ -89,6 +89,7 @@ def buscar_internet_archive(sessao, livro):
             "fonte": "Internet Archive",
             "imagem": f"https://archive.org/services/img/{ident}",
             "link": f"https://archive.org/details/{ident}",
+            "identificador": ident,
             "desc": " · ".join(str(x) for x in [d.get("title"), d.get("creator"), d.get("year")] if x),
         })
     return achados

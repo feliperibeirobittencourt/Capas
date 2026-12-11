@@ -40,6 +40,8 @@ h1{font-family:Georgia,serif;font-size:30px;margin:0 0 2px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
 .cand{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
 .cand img{width:100%;height:220px;object-fit:cover;background:#eee;display:block}
+.folha-nav{display:flex;align-items:center;justify-content:center;gap:10px;padding:6px;background:#f1e9d9;font-size:12px}
+.folha-nav button{border:1px solid var(--line);background:var(--paper);border-radius:6px;width:26px;height:26px;font-size:13px;line-height:1}
 .cand .ph{width:100%;height:220px;display:flex;align-items:center;justify-content:center;background:#eee;color:var(--muted);font-size:12px;text-align:center;padding:8px}
 .cand .body{padding:10px;display:flex;flex-direction:column;gap:6px;flex:1}
 .cand .fonte{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
@@ -149,6 +151,8 @@ const CLIO_BASE = 'https://raw.githubusercontent.com/feliperibeirobittencourt/cl
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PLACEHOLDER_IMG = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="200" height="220"><rect width="100%" height="100%" fill="#eee"/><text x="50%" y="50%" font-size="13" fill="#8a7f72" text-anchor="middle" dominant-baseline="middle">sem imagem</text></svg>');
+function imgFallback(el){ el.onerror = null; el.src = PLACEHOLDER_IMG; }
 const norm = v => String(v ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const strictTitleKey = v => norm(v).replace(/\b(?:vol(?:ume)?|tomo|parte|edicao|ed|livro)\s*[ivxlcdm\d]+\b/g, ' ').replace(/\s+/g, ' ').trim();
 const isFirstEdition = r => r.first === true || /^1[ªaº]?$/.test(String(r.edition ?? '').trim());
@@ -265,17 +269,42 @@ function renderFotosExistentes(livro){
   }, livro)).join('');
 }
 
+const FOLHA_INICIAL = 4;
+function folhaAtual(id){
+  if(!window.__folhas) window.__folhas = {};
+  if(window.__folhas[id] == null) window.__folhas[id] = FOLHA_INICIAL;
+  return window.__folhas[id];
+}
+function imagemFolhaUrl(identificador, folha){
+  return `https://iiif.archive.org/iiif/${identificador}$${folha}/full/400,/0/default.jpg`;
+}
+function linkFolhaUrl(identificador, folha){
+  return `https://archive.org/details/${identificador}/page/n${folha}/mode/2up`;
+}
+
 function candidatoHtml(c, livro){
   const jaAchado = state.achados.some(a => a.id === c.id);
-  const img = c.imagem
-    ? `<img src="${esc(c.imagem)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=&quot;ph&quot;>sem imagem</div>'">`
+  const ehArchive = c.fonte === 'Internet Archive' && c.identificador;
+  const folha = ehArchive ? folhaAtual(c.id) : null;
+  const srcImg = ehArchive ? imagemFolhaUrl(c.identificador, folha) : c.imagem;
+  const linkVer = ehArchive ? linkFolhaUrl(c.identificador, folha) : c.link;
+  const img = srcImg
+    ? `<img data-cand-img="${esc(c.id)}" src="${esc(srcImg)}" alt="" loading="lazy" onerror="imgFallback(this)">`
     : `<div class="ph">sem imagem</div>`;
+  const navFolha = ehArchive ? `
+    <div class="folha-nav">
+      <button type="button" data-folha-prev="${esc(c.id)}" data-identificador="${esc(c.identificador)}">◀</button>
+      <span data-folha-label="${esc(c.id)}">folha ${folha}</span>
+      <button type="button" data-folha-next="${esc(c.id)}" data-identificador="${esc(c.identificador)}">▶</button>
+    </div>` : '';
   return `<div class="cand">
     ${img}
+    ${navFolha}
     <div class="body">
       <div class="fonte">${esc(c.fonte)}</div>
       <div class="desc">${esc((c.desc || '').slice(0, 140))}</div>
-      ${c.link ? `<a class="ver" href="${esc(c.link)}" target="_blank" rel="noopener">Ver original ↗</a>` : ''}
+      ${ehArchive ? '<div class="status-line" style="margin:0 0 4px">A capa some, mas a folha certa do frontispício varia — use ◀ ▶ pra folhear até achar.</div>' : ''}
+      ${linkVer ? `<a class="ver" data-cand-link="${esc(c.id)}" href="${esc(linkVer)}" target="_blank" rel="noopener">Ver original ↗</a>` : ''}
       <div class="actions">
         <button class="confirm" data-confirm='${esc(JSON.stringify(c))}' data-livro='${esc(JSON.stringify({author: livro.author, title: livro.title, year: livro.year, key: livro.key}))}' ${jaAchado ? 'disabled' : ''}>
           ${jaAchado ? '✓ Já salvo' : '✓ Confirmar frontispício'}
@@ -283,6 +312,16 @@ function candidatoHtml(c, livro){
       </div>
     </div>
   </div>`;
+}
+
+function mudarFolha(id, identificador, delta){
+  if(!window.__folhas) window.__folhas = {};
+  const atual = folhaAtual(id);
+  const nova = Math.max(1, atual + delta);
+  window.__folhas[id] = nova;
+  $$(`[data-cand-img="${CSS.escape(id)}"]`).forEach(img => { img.src = imagemFolhaUrl(identificador, nova); });
+  $$(`[data-folha-label="${CSS.escape(id)}"]`).forEach(el => { el.textContent = 'folha ' + nova; });
+  $$(`[data-cand-link="${CSS.escape(id)}"]`).forEach(a => { a.href = linkFolhaUrl(identificador, nova); });
 }
 
 function confirmarCandidato(c, livro){
@@ -325,6 +364,7 @@ async function buscarInternetArchive(livro){
     fonte: 'Internet Archive',
     imagem: `https://archive.org/services/img/${d.identifier}`,
     link: `https://archive.org/details/${d.identifier}`,
+    identificador: d.identifier,
     desc: [d.title, d.creator, d.year].filter(Boolean).join(' · '),
   }));
 }
@@ -388,7 +428,7 @@ function renderAchados(){
   lista = [...lista].sort((a, b) => (b.adicionadoEm || '').localeCompare(a.adicionadoEm || ''));
   $('#achadosList').innerHTML = lista.map(a => `
     <div class="achado-card">
-      ${a.imagem ? `<img src="${esc(a.imagem)}" alt="" onerror="this.outerHTML='<div class=&quot;ph&quot;>sem imagem</div>'">` : '<div class="ph">sem imagem</div>'}
+      ${a.imagem ? `<img src="${esc(a.imagem)}" alt="" onerror="imgFallback(this)">` : '<div class="ph">sem imagem</div>'}
       <div class="info">
         <b>${esc(a.titulo)}</b>
         <div class="meta">${esc(a.autor)} · ${a.ano ?? 's/ ano'} · ${esc(a.fonte)}</div>
@@ -487,10 +527,20 @@ $('#saveGoogleKey').addEventListener('click', () => {
 $('#achadosSearch').addEventListener('input', renderAchados);
 $('#btnCopiarAchados').addEventListener('click', copiarAchados);
 document.body.addEventListener('click', e => {
+  const fp = e.target.closest('[data-folha-prev]');
+  const fn = e.target.closest('[data-folha-next]');
+  if(fp){ mudarFolha(fp.dataset.folhaPrev, fp.dataset.identificador, -1); return; }
+  if(fn){ mudarFolha(fn.dataset.folhaNext, fn.dataset.identificador, 1); return; }
   const btn = e.target.closest('[data-confirm]');
   if(btn && !btn.disabled){
     const c = JSON.parse(btn.dataset.confirm);
     const livro = btn.dataset.livro ? JSON.parse(btn.dataset.livro) : state.selected;
+    if(c.identificador){
+      const folha = folhaAtual(c.id);
+      c.imagem = imagemFolhaUrl(c.identificador, folha);
+      c.link = linkFolhaUrl(c.identificador, folha);
+      c.folhaConfirmada = folha;
+    }
     if(livro) confirmarCandidato(c, livro);
   }
 });
