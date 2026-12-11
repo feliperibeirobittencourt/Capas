@@ -9,7 +9,8 @@
     "titulo": "Canções românticas",
     "ano": 1878,
     "descobertoEm": "2026-12-10T22:04:34+00:00",
-    "id": "Internet Archive:c:41:https://archive.org/details/canesromanticas00olivgoog"
+    "id": "Internet Archive:c:41:https://archive.org/details/canesromanticas00olivgoog",
+    "identificador": "canesromanticas00olivgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -21,7 +22,8 @@
     "titulo": "Casa de pensão",
     "ano": 1883,
     "descobertoEm": "2026-12-10T22:05:09+00:00",
-    "id": "Internet Archive:c:71:https://archive.org/details/a-casa-de-pensao"
+    "id": "Internet Archive:c:71:https://archive.org/details/a-casa-de-pensao",
+    "identificador": "a-casa-de-pensao"
   },
   {
     "fonte": "Internet Archive",
@@ -33,7 +35,8 @@
     "titulo": "Casa de pensão",
     "ano": 1883,
     "descobertoEm": "2026-12-10T22:05:09+00:00",
-    "id": "Internet Archive:c:71:https://archive.org/details/isbn_9788508040766"
+    "id": "Internet Archive:c:71:https://archive.org/details/isbn_9788508040766",
+    "identificador": "isbn_9788508040766"
   },
   {
     "fonte": "Internet Archive",
@@ -45,7 +48,8 @@
     "titulo": "O cortiço",
     "ano": 1890,
     "descobertoEm": "2026-12-10T22:05:32+00:00",
-    "id": "Internet Archive:c:86:https://archive.org/details/o-cortico-aluisio-azevedo-audiobook-pt-br"
+    "id": "Internet Archive:c:86:https://archive.org/details/o-cortico-aluisio-azevedo-audiobook-pt-br",
+    "identificador": "o-cortico-aluisio-azevedo-audiobook-pt-br"
   },
   {
     "fonte": "Internet Archive",
@@ -57,7 +61,8 @@
     "titulo": "O cortiço",
     "ano": 1890,
     "descobertoEm": "2026-12-10T22:05:32+00:00",
-    "id": "Internet Archive:c:86:https://archive.org/details/cortio_1808_librivox"
+    "id": "Internet Archive:c:86:https://archive.org/details/cortio_1808_librivox",
+    "identificador": "cortio_1808_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -69,7 +74,8 @@
     "titulo": "O cortiço",
     "ano": 1890,
     "descobertoEm": "2026-12-10T22:05:32+00:00",
-    "id": "Internet Archive:c:86:https://archive.org/details/o-cortico_202503"
+    "id": "Internet Archive:c:86:https://archive.org/details/o-cortico_202503",
+    "identificador": "o-cortico_202503"
   },
   {
     "fonte": "Internet Archive",
@@ -81,7 +87,8 @@
     "titulo": "O cortiço",
     "ano": 1890,
     "descobertoEm": "2026-12-10T22:05:32+00:00",
-    "id": "Internet Archive:c:86:https://archive.org/details/ocortio0000alui"
+    "id": "Internet Archive:c:86:https://archive.org/details/ocortio0000alui",
+    "identificador": "ocortio0000alui"
   },
   {
     "fonte": "Internet Archive",
@@ -93,7 +100,8 @@
     "titulo": "O cortiço",
     "ano": 1890,
     "descobertoEm": "2026-12-10T22:05:32+00:00",
-    "id": "Internet Archive:c:86:https://archive.org/details/o-cortico-a-brazilian-tenement-audiobook-en"
+    "id": "Internet Archive:c:86:https://archive.org/details/o-cortico-a-brazilian-tenement-audiobook-en",
+    "identificador": "o-cortico-a-brazilian-tenement-audiobook-en"
   },
   {
     "fonte": "Internet Archive",
@@ -105,7 +113,8 @@
     "titulo": "O mulato",
     "ano": 1881,
     "descobertoEm": "2026-12-10T22:05:38+00:00",
-    "id": "Internet Archive:c:91:https://archive.org/details/o_mulato_1804_librivox"
+    "id": "Internet Archive:c:91:https://archive.org/details/o_mulato_1804_librivox",
+    "identificador": "o_mulato_1804_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -117,7 +126,8 @@
     "titulo": "O mulato",
     "ano": 1881,
     "descobertoEm": "2026-12-10T22:05:38+00:00",
-    "id": "Internet Archive:c:91:https://archive.org/details/o-mulato"
+    "id": "Internet Archive:c:91:https://archive.org/details/o-mulato",
+    "identificador": "o-mulato"
   },
   {
     "fonte": "Internet Archive",
@@ -129,7 +139,8 @@
     "titulo": "Amor por anexins",
     "ano": 1872,
     "descobertoEm": "2026-12-10T22:07:13+00:00",
-    "id": "Internet Archive:c:153:https://archive.org/details/amor_por_anexins_1005_librivox"
+    "id": "Internet Archive:c:153:https://archive.org/details/amor_por_anexins_1005_librivox",
+    "identificador": "amor_por_anexins_1005_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -141,7 +152,8 @@
     "titulo": "Lenitivo da saudade",
     "ano": 1788,
     "descobertoEm": "2026-12-10T22:09:07+00:00",
-    "id": "Internet Archive:c:194:https://archive.org/details/lenitivodasaudad00gama"
+    "id": "Internet Archive:c:194:https://archive.org/details/lenitivodasaudad00gama",
+    "identificador": "lenitivodasaudad00gama"
   },
   {
     "fonte": "Internet Archive",
@@ -153,7 +165,8 @@
     "titulo": "Quitúbia",
     "ano": 1791,
     "descobertoEm": "2026-12-10T22:09:14+00:00",
-    "id": "Internet Archive:c:199:https://archive.org/details/quitubia01gama"
+    "id": "Internet Archive:c:199:https://archive.org/details/quitubia01gama",
+    "identificador": "quitubia01gama"
   },
   {
     "fonte": "Internet Archive",
@@ -165,7 +178,8 @@
     "titulo": "Quitúbia",
     "ano": 1791,
     "descobertoEm": "2026-12-10T22:09:14+00:00",
-    "id": "Internet Archive:c:199:https://archive.org/details/quitubia00gama"
+    "id": "Internet Archive:c:199:https://archive.org/details/quitubia00gama",
+    "identificador": "quitubia00gama"
   },
   {
     "fonte": "Internet Archive",
@@ -177,7 +191,8 @@
     "titulo": "A escrava Isaura",
     "ano": 1875,
     "descobertoEm": "2026-12-10T22:09:20+00:00",
-    "id": "Internet Archive:c:202:https://archive.org/details/guimaraes-bernardo-a-escrava-isaura-lusolivros"
+    "id": "Internet Archive:c:202:https://archive.org/details/guimaraes-bernardo-a-escrava-isaura-lusolivros",
+    "identificador": "guimaraes-bernardo-a-escrava-isaura-lusolivros"
   },
   {
     "fonte": "Internet Archive",
@@ -189,7 +204,8 @@
     "titulo": "A escrava Isaura",
     "ano": 1875,
     "descobertoEm": "2026-12-10T22:09:20+00:00",
-    "id": "Internet Archive:c:202:https://archive.org/details/a-escrava-isaura-versao-pt-pt-lusolivros"
+    "id": "Internet Archive:c:202:https://archive.org/details/a-escrava-isaura-versao-pt-pt-lusolivros",
+    "identificador": "a-escrava-isaura-versao-pt-pt-lusolivros"
   },
   {
     "fonte": "Internet Archive",
@@ -201,7 +217,8 @@
     "titulo": "A escrava Isaura",
     "ano": 1875,
     "descobertoEm": "2026-12-10T22:09:20+00:00",
-    "id": "Internet Archive:c:202:https://archive.org/details/a-escrava-isaura-bernardo-guimaraes"
+    "id": "Internet Archive:c:202:https://archive.org/details/a-escrava-isaura-bernardo-guimaraes",
+    "identificador": "a-escrava-isaura-bernardo-guimaraes"
   },
   {
     "fonte": "Internet Archive",
@@ -213,7 +230,8 @@
     "titulo": "A morte de Gonçalves Dias",
     "ano": 1873,
     "descobertoEm": "2026-12-10T22:09:27+00:00",
-    "id": "Internet Archive:c:205:https://archive.org/details/ondioaffonsose00guim"
+    "id": "Internet Archive:c:205:https://archive.org/details/ondioaffonsose00guim",
+    "identificador": "ondioaffonsose00guim"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -297,7 +315,8 @@
     "titulo": "O Cabeleira",
     "ano": 1876,
     "descobertoEm": "2026-12-10T22:14:43+00:00",
-    "id": "Internet Archive:c:574:https://archive.org/details/ocabeleira0000fran"
+    "id": "Internet Archive:c:574:https://archive.org/details/ocabeleira0000fran",
+    "identificador": "ocabeleira0000fran"
   },
   {
     "fonte": "Internet Archive",
@@ -309,7 +328,8 @@
     "titulo": "O Cabeleira",
     "ano": 1876,
     "descobertoEm": "2026-12-10T22:14:43+00:00",
-    "id": "Internet Archive:c:574:https://archive.org/details/livro-o-cabeleira-literatura-do-norte-historia-pernambucana"
+    "id": "Internet Archive:c:574:https://archive.org/details/livro-o-cabeleira-literatura-do-norte-historia-pernambucana",
+    "identificador": "livro-o-cabeleira-literatura-do-norte-historia-pernambucana"
   },
   {
     "fonte": "Internet Archive",
@@ -321,7 +341,8 @@
     "titulo": "O sacrifício",
     "ano": 1879,
     "descobertoEm": "2026-12-10T22:14:48+00:00",
-    "id": "Internet Archive:c:579:https://archive.org/details/franklin-tavora-o-sacrificio"
+    "id": "Internet Archive:c:579:https://archive.org/details/franklin-tavora-o-sacrificio",
+    "identificador": "franklin-tavora-o-sacrificio"
   },
   {
     "fonte": "Daniel Bastos Leiloeiro Público",
@@ -345,7 +366,8 @@
     "titulo": "O missionário",
     "ano": 1891,
     "descobertoEm": "2026-12-10T22:16:27+00:00",
-    "id": "Internet Archive:c:688:https://archive.org/details/omissionario0000hing"
+    "id": "Internet Archive:c:688:https://archive.org/details/omissionario0000hing",
+    "identificador": "omissionario0000hing"
   },
   {
     "fonte": "Internet Archive",
@@ -357,7 +379,8 @@
     "titulo": "A Moreninha",
     "ano": 1844,
     "descobertoEm": "2026-12-10T22:17:09+00:00",
-    "id": "Internet Archive:c:738:https://archive.org/details/a-moreninha"
+    "id": "Internet Archive:c:738:https://archive.org/details/a-moreninha",
+    "identificador": "a-moreninha"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -393,7 +416,8 @@
     "titulo": "O Abolicionismo",
     "ano": 1883,
     "descobertoEm": "2026-12-10T22:18:22+00:00",
-    "id": "Internet Archive:c:816:https://archive.org/details/joaquim-nabuco-1949-obras-completas-de-joaquim-nabuco-volume-3-um"
+    "id": "Internet Archive:c:816:https://archive.org/details/joaquim-nabuco-1949-obras-completas-de-joaquim-nabuco-volume-3-um",
+    "identificador": "joaquim-nabuco-1949-obras-completas-de-joaquim-nabuco-volume-3-um"
   },
   {
     "fonte": "Internet Archive",
@@ -405,7 +429,8 @@
     "titulo": "O Abolicionismo",
     "ano": 1883,
     "descobertoEm": "2026-12-10T22:18:22+00:00",
-    "id": "Internet Archive:c:816:https://archive.org/details/o-abolicionismo"
+    "id": "Internet Archive:c:816:https://archive.org/details/o-abolicionismo",
+    "identificador": "o-abolicionismo"
   },
   {
     "fonte": "Internet Archive",
@@ -417,7 +442,8 @@
     "titulo": "O Abolicionismo",
     "ano": 1883,
     "descobertoEm": "2026-12-10T22:18:22+00:00",
-    "id": "Internet Archive:c:816:https://archive.org/details/o-abolicionismo_202602"
+    "id": "Internet Archive:c:816:https://archive.org/details/o-abolicionismo_202602",
+    "identificador": "o-abolicionismo_202602"
   },
   {
     "fonte": "Internet Archive",
@@ -429,7 +455,8 @@
     "titulo": "O Abolicionismo",
     "ano": 1883,
     "descobertoEm": "2026-12-10T22:18:22+00:00",
-    "id": "Internet Archive:c:816:https://archive.org/details/o_abolicionismo_2009_librivox"
+    "id": "Internet Archive:c:816:https://archive.org/details/o_abolicionismo_2009_librivox",
+    "identificador": "o_abolicionismo_2009_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -441,7 +468,8 @@
     "titulo": "A viuvinha",
     "ano": 1860,
     "descobertoEm": "2026-12-10T22:19:10+00:00",
-    "id": "Internet Archive:c:851:https://archive.org/details/a-viuvinha"
+    "id": "Internet Archive:c:851:https://archive.org/details/a-viuvinha",
+    "identificador": "a-viuvinha"
   },
   {
     "fonte": "Internet Archive",
@@ -453,7 +481,8 @@
     "titulo": "A viuvinha",
     "ano": 1860,
     "descobertoEm": "2026-12-10T22:19:10+00:00",
-    "id": "Internet Archive:c:851:https://archive.org/details/viuvinha_lr_librivox"
+    "id": "Internet Archive:c:851:https://archive.org/details/viuvinha_lr_librivox",
+    "identificador": "viuvinha_lr_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -465,7 +494,8 @@
     "titulo": "A viuvinha",
     "ano": 1860,
     "descobertoEm": "2026-12-10T22:19:10+00:00",
-    "id": "Internet Archive:c:851:https://archive.org/details/bub_gb_OnpcAAAAQBAJ"
+    "id": "Internet Archive:c:851:https://archive.org/details/bub_gb_OnpcAAAAQBAJ",
+    "identificador": "bub_gb_OnpcAAAAQBAJ"
   },
   {
     "fonte": "Internet Archive",
@@ -477,7 +507,8 @@
     "titulo": "Cinco minutos",
     "ano": 1857,
     "descobertoEm": "2026-12-10T22:19:16+00:00",
-    "id": "Internet Archive:c:865:https://archive.org/details/iracemacincominu0000alen"
+    "id": "Internet Archive:c:865:https://archive.org/details/iracemacincominu0000alen",
+    "identificador": "iracemacincominu0000alen"
   },
   {
     "fonte": "Internet Archive",
@@ -489,7 +520,8 @@
     "titulo": "Cinco minutos",
     "ano": 1857,
     "descobertoEm": "2026-12-10T22:19:16+00:00",
-    "id": "Internet Archive:c:865:https://archive.org/details/cincominutos44540gut"
+    "id": "Internet Archive:c:865:https://archive.org/details/cincominutos44540gut",
+    "identificador": "cincominutos44540gut"
   },
   {
     "fonte": "Internet Archive",
@@ -501,7 +533,8 @@
     "titulo": "Cinco minutos",
     "ano": 1857,
     "descobertoEm": "2026-12-10T22:19:16+00:00",
-    "id": "Internet Archive:c:865:https://archive.org/details/bub_br_1918_00176000"
+    "id": "Internet Archive:c:865:https://archive.org/details/bub_br_1918_00176000",
+    "identificador": "bub_br_1918_00176000"
   },
   {
     "fonte": "Internet Archive",
@@ -513,7 +546,8 @@
     "titulo": "Cinco minutos",
     "ano": 1857,
     "descobertoEm": "2026-12-10T22:19:16+00:00",
-    "id": "Internet Archive:c:865:https://archive.org/details/cinco_minutos_vcf_librivox"
+    "id": "Internet Archive:c:865:https://archive.org/details/cinco_minutos_vcf_librivox",
+    "identificador": "cinco_minutos_vcf_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -525,7 +559,8 @@
     "titulo": "Cinco minutos",
     "ano": 1857,
     "descobertoEm": "2026-12-10T22:19:16+00:00",
-    "id": "Internet Archive:c:865:https://archive.org/details/cinco-minutos"
+    "id": "Internet Archive:c:865:https://archive.org/details/cinco-minutos",
+    "identificador": "cinco-minutos"
   },
   {
     "fonte": "Internet Archive",
@@ -537,7 +572,8 @@
     "titulo": "Iracema",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:19:23+00:00",
-    "id": "Internet Archive:c:878:https://archive.org/details/iracema-jose-de-alencar-original-lusolivros"
+    "id": "Internet Archive:c:878:https://archive.org/details/iracema-jose-de-alencar-original-lusolivros",
+    "identificador": "iracema-jose-de-alencar-original-lusolivros"
   },
   {
     "fonte": "Internet Archive",
@@ -549,7 +585,8 @@
     "titulo": "Iracema",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:19:23+00:00",
-    "id": "Internet Archive:c:878:https://archive.org/details/iramahoneylipsle0000alen"
+    "id": "Internet Archive:c:878:https://archive.org/details/iramahoneylipsle0000alen",
+    "identificador": "iramahoneylipsle0000alen"
   },
   {
     "fonte": "Internet Archive",
@@ -561,7 +598,8 @@
     "titulo": "Iracema",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:19:23+00:00",
-    "id": "Internet Archive:c:878:https://archive.org/details/iracema-jose-de-alencar"
+    "id": "Internet Archive:c:878:https://archive.org/details/iracema-jose-de-alencar",
+    "identificador": "iracema-jose-de-alencar"
   },
   {
     "fonte": "Internet Archive",
@@ -573,7 +611,8 @@
     "titulo": "Iracema",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:19:23+00:00",
-    "id": "Internet Archive:c:878:https://archive.org/details/iracema-jose-de-alencar-audiobook-pt-br"
+    "id": "Internet Archive:c:878:https://archive.org/details/iracema-jose-de-alencar-audiobook-pt-br",
+    "identificador": "iracema-jose-de-alencar-audiobook-pt-br"
   },
   {
     "fonte": "Internet Archive",
@@ -585,7 +624,8 @@
     "titulo": "Iracema",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:19:23+00:00",
-    "id": "Internet Archive:c:878:https://archive.org/details/iracema_202503"
+    "id": "Internet Archive:c:878:https://archive.org/details/iracema_202503",
+    "identificador": "iracema_202503"
   },
   {
     "fonte": "Internet Archive",
@@ -597,7 +637,8 @@
     "titulo": "Lucíola",
     "ano": 1862,
     "descobertoEm": "2026-12-10T22:19:26+00:00",
-    "id": "Internet Archive:c:883:https://archive.org/details/livro-luciola"
+    "id": "Internet Archive:c:883:https://archive.org/details/livro-luciola",
+    "identificador": "livro-luciola"
   },
   {
     "fonte": "Internet Archive",
@@ -609,7 +650,8 @@
     "titulo": "Lucíola",
     "ano": 1862,
     "descobertoEm": "2026-12-10T22:19:26+00:00",
-    "id": "Internet Archive:c:883:https://archive.org/details/luciola_2206_librivox"
+    "id": "Internet Archive:c:883:https://archive.org/details/luciola_2206_librivox",
+    "identificador": "luciola_2206_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -621,7 +663,8 @@
     "titulo": "Lucíola",
     "ano": 1862,
     "descobertoEm": "2026-12-10T22:19:26+00:00",
-    "id": "Internet Archive:c:883:https://archive.org/details/isbn_9788520929445"
+    "id": "Internet Archive:c:883:https://archive.org/details/isbn_9788520929445",
+    "identificador": "isbn_9788520929445"
   },
   {
     "fonte": "Internet Archive",
@@ -633,7 +676,8 @@
     "titulo": "Lucíola",
     "ano": 1862,
     "descobertoEm": "2026-12-10T22:19:26+00:00",
-    "id": "Internet Archive:c:883:https://archive.org/details/bub_br_1918_00179700"
+    "id": "Internet Archive:c:883:https://archive.org/details/bub_br_1918_00179700",
+    "identificador": "bub_br_1918_00179700"
   },
   {
     "fonte": "Internet Archive",
@@ -645,7 +689,8 @@
     "titulo": "O demônio familiar",
     "ano": 1858,
     "descobertoEm": "2026-12-10T22:19:29+00:00",
-    "id": "Internet Archive:c:888:https://archive.org/details/bub_br_1918_00176200"
+    "id": "Internet Archive:c:888:https://archive.org/details/bub_br_1918_00176200",
+    "identificador": "bub_br_1918_00176200"
   },
   {
     "fonte": "Internet Archive",
@@ -657,7 +702,8 @@
     "titulo": "O Guarani",
     "ano": 1857,
     "descobertoEm": "2026-12-10T22:19:33+00:00",
-    "id": "Internet Archive:c:893:https://archive.org/details/oguarani0000unse"
+    "id": "Internet Archive:c:893:https://archive.org/details/oguarani0000unse",
+    "identificador": "oguarani0000unse"
   },
   {
     "fonte": "Internet Archive",
@@ -669,7 +715,8 @@
     "titulo": "O Guarani",
     "ano": 1857,
     "descobertoEm": "2026-12-10T22:19:33+00:00",
-    "id": "Internet Archive:c:893:https://archive.org/details/bub_gb_RZFcAAAAQBAJ"
+    "id": "Internet Archive:c:893:https://archive.org/details/bub_gb_RZFcAAAAQBAJ",
+    "identificador": "bub_gb_RZFcAAAAQBAJ"
   },
   {
     "fonte": "Livraria Fígaro Leilões",
@@ -693,7 +740,8 @@
     "titulo": "Senhora",
     "ano": 1875,
     "descobertoEm": "2026-12-10T22:19:42+00:00",
-    "id": "Internet Archive:c:909:https://archive.org/details/senhora_0910_librivox"
+    "id": "Internet Archive:c:909:https://archive.org/details/senhora_0910_librivox",
+    "identificador": "senhora_0910_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -705,7 +753,8 @@
     "titulo": "Senhora",
     "ano": 1875,
     "descobertoEm": "2026-12-10T22:19:42+00:00",
-    "id": "Internet Archive:c:909:https://archive.org/details/yre1aslm9m5nx5k32gavzt3ottlore8vlbh3nxcr"
+    "id": "Internet Archive:c:909:https://archive.org/details/yre1aslm9m5nx5k32gavzt3ottlore8vlbh3nxcr",
+    "identificador": "yre1aslm9m5nx5k32gavzt3ottlore8vlbh3nxcr"
   },
   {
     "fonte": "Internet Archive",
@@ -717,7 +766,8 @@
     "titulo": "Senhora",
     "ano": 1875,
     "descobertoEm": "2026-12-10T22:19:42+00:00",
-    "id": "Internet Archive:c:909:https://archive.org/details/senhora_202503"
+    "id": "Internet Archive:c:909:https://archive.org/details/senhora_202503",
+    "identificador": "senhora_202503"
   },
   {
     "fonte": "Internet Archive",
@@ -729,7 +779,8 @@
     "titulo": "Senhora",
     "ano": 1875,
     "descobertoEm": "2026-12-10T22:19:42+00:00",
-    "id": "Internet Archive:c:909:https://archive.org/details/bub_br_1918_00181310"
+    "id": "Internet Archive:c:909:https://archive.org/details/bub_br_1918_00181310",
+    "identificador": "bub_br_1918_00181310"
   },
   {
     "fonte": "Internet Archive",
@@ -741,7 +792,8 @@
     "titulo": "Senhora",
     "ano": 1875,
     "descobertoEm": "2026-12-10T22:19:42+00:00",
-    "id": "Internet Archive:c:909:https://archive.org/details/bub_br_1918_00181320"
+    "id": "Internet Archive:c:909:https://archive.org/details/bub_br_1918_00181320",
+    "identificador": "bub_br_1918_00181320"
   },
   {
     "fonte": "Internet Archive",
@@ -753,7 +805,8 @@
     "titulo": "Verso e reverso",
     "ano": 1857,
     "descobertoEm": "2026-12-10T22:19:45+00:00",
-    "id": "Internet Archive:c:917:https://archive.org/details/bub_br_1918_00016100"
+    "id": "Internet Archive:c:917:https://archive.org/details/bub_br_1918_00016100",
+    "identificador": "bub_br_1918_00016100"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -801,7 +854,8 @@
     "titulo": "A Amazônia",
     "ano": 1892,
     "descobertoEm": "2026-12-10T22:19:59+00:00",
-    "id": "Internet Archive:c:927:https://archive.org/details/pescanaAmazonia00Veri"
+    "id": "Internet Archive:c:927:https://archive.org/details/pescanaAmazonia00Veri",
+    "identificador": "pescanaAmazonia00Veri"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -825,7 +879,8 @@
     "titulo": "Educação nacional",
     "ano": 1890,
     "descobertoEm": "2026-12-10T22:20:06+00:00",
-    "id": "Internet Archive:c:933:https://archive.org/details/aeducacaonacion00vergoog"
+    "id": "Internet Archive:c:933:https://archive.org/details/aeducacaonacion00vergoog",
+    "identificador": "aeducacaonacion00vergoog"
   },
   {
     "fonte": "Internet Archive",
@@ -837,7 +892,8 @@
     "titulo": "Questão de limites",
     "ano": 1889,
     "descobertoEm": "2026-12-10T22:20:09+00:00",
-    "id": "Internet Archive:c:942:https://archive.org/details/para-e-amazonas-questao-de-limites"
+    "id": "Internet Archive:c:942:https://archive.org/details/para-e-amazonas-questao-de-limites",
+    "identificador": "para-e-amazonas-questao-de-limites"
   },
   {
     "fonte": "Internet Archive",
@@ -849,7 +905,8 @@
     "titulo": "Questão de limites",
     "ano": 1889,
     "descobertoEm": "2026-12-10T22:20:09+00:00",
-    "id": "Internet Archive:c:942:https://archive.org/details/para-e-amazonas-questao-de-limites_202505"
+    "id": "Internet Archive:c:942:https://archive.org/details/para-e-amazonas-questao-de-limites_202505",
+    "identificador": "para-e-amazonas-questao-de-limites_202505"
   },
   {
     "fonte": "Internet Archive",
@@ -861,7 +918,8 @@
     "titulo": "A Família Medeiros",
     "ano": 1892,
     "descobertoEm": "2026-12-10T22:20:13+00:00",
-    "id": "Internet Archive:c:946:https://archive.org/details/familiamedeiros00almeuoft"
+    "id": "Internet Archive:c:946:https://archive.org/details/familiamedeiros00almeuoft",
+    "identificador": "familiamedeiros00almeuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -873,7 +931,8 @@
     "titulo": "A Família Medeiros",
     "ano": 1892,
     "descobertoEm": "2026-12-10T22:20:13+00:00",
-    "id": "Internet Archive:c:946:https://archive.org/details/a-familia-medeiros"
+    "id": "Internet Archive:c:946:https://archive.org/details/a-familia-medeiros",
+    "identificador": "a-familia-medeiros"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -909,7 +968,8 @@
     "titulo": "A Intrusa",
     "ano": 1908,
     "descobertoEm": "2026-12-10T22:20:16+00:00",
-    "id": "Internet Archive:c:949:https://archive.org/details/AIntrusaJuliaLopesDeAlmeida"
+    "id": "Internet Archive:c:949:https://archive.org/details/AIntrusaJuliaLopesDeAlmeida",
+    "identificador": "AIntrusaJuliaLopesDeAlmeida"
   },
   {
     "fonte": "Internet Archive",
@@ -921,7 +981,8 @@
     "titulo": "A Intrusa",
     "ano": 1908,
     "descobertoEm": "2026-12-10T22:20:16+00:00",
-    "id": "Internet Archive:c:949:https://archive.org/details/a-intrusa"
+    "id": "Internet Archive:c:949:https://archive.org/details/a-intrusa",
+    "identificador": "a-intrusa"
   },
   {
     "fonte": "Internet Archive",
@@ -933,7 +994,8 @@
     "titulo": "Ânsia Eterna",
     "ano": 1903,
     "descobertoEm": "2026-12-10T22:20:22+00:00",
-    "id": "Internet Archive:c:955:https://archive.org/details/ansia_eterna"
+    "id": "Internet Archive:c:955:https://archive.org/details/ansia_eterna",
+    "identificador": "ansia_eterna"
   },
   {
     "fonte": "Internet Archive",
@@ -945,7 +1007,8 @@
     "titulo": "Ânsia Eterna",
     "ano": 1903,
     "descobertoEm": "2026-12-10T22:20:22+00:00",
-    "id": "Internet Archive:c:955:https://archive.org/details/anciaeterna-00almegoog-2"
+    "id": "Internet Archive:c:955:https://archive.org/details/anciaeterna-00almegoog-2",
+    "identificador": "anciaeterna-00almegoog-2"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -969,7 +1032,8 @@
     "titulo": "Era uma vez…",
     "ano": 1917,
     "descobertoEm": "2026-12-10T22:20:26+00:00",
-    "id": "Internet Archive:c:961:https://archive.org/details/eraumavez00alme"
+    "id": "Internet Archive:c:961:https://archive.org/details/eraumavez00alme",
+    "identificador": "eraumavez00alme"
   },
   {
     "fonte": "Internet Archive",
@@ -981,7 +1045,8 @@
     "titulo": "Era uma vez…",
     "ano": 1917,
     "descobertoEm": "2026-12-10T22:20:26+00:00",
-    "id": "Internet Archive:c:961:https://archive.org/details/era-uma-vez..."
+    "id": "Internet Archive:c:961:https://archive.org/details/era-uma-vez...",
+    "identificador": "era-uma-vez..."
   },
   {
     "fonte": "Espaço Sebo Nas Canelas",
@@ -1029,7 +1094,8 @@
     "titulo": "Jornadas no Meu País",
     "ano": 1920,
     "descobertoEm": "2026-12-10T22:20:36+00:00",
-    "id": "Internet Archive:c:965:https://archive.org/details/jornadasnomeupa00almeuoft"
+    "id": "Internet Archive:c:965:https://archive.org/details/jornadasnomeupa00almeuoft",
+    "identificador": "jornadasnomeupa00almeuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -1041,7 +1107,8 @@
     "titulo": "Jornadas no Meu País",
     "ano": 1920,
     "descobertoEm": "2026-12-10T22:20:36+00:00",
-    "id": "Internet Archive:c:965:https://archive.org/details/jornadas-no-meu-pais"
+    "id": "Internet Archive:c:965:https://archive.org/details/jornadas-no-meu-pais",
+    "identificador": "jornadas-no-meu-pais"
   },
   {
     "fonte": "Letra Viva Leilões",
@@ -1077,7 +1144,8 @@
     "titulo": "A mão e a luva",
     "ano": 1874,
     "descobertoEm": "2026-12-10T22:22:15+00:00",
-    "id": "Internet Archive:c:1072:https://archive.org/details/maoLuva"
+    "id": "Internet Archive:c:1072:https://archive.org/details/maoLuva",
+    "identificador": "maoLuva"
   },
   {
     "fonte": "Internet Archive",
@@ -1089,7 +1157,8 @@
     "titulo": "A mão e a luva",
     "ano": 1874,
     "descobertoEm": "2026-12-10T22:22:15+00:00",
-    "id": "Internet Archive:c:1072:https://archive.org/details/a_mao_e_a_luva_1401_librivox"
+    "id": "Internet Archive:c:1072:https://archive.org/details/a_mao_e_a_luva_1401_librivox",
+    "identificador": "a_mao_e_a_luva_1401_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -1101,7 +1170,8 @@
     "titulo": "A mão e a luva",
     "ano": 1874,
     "descobertoEm": "2026-12-10T22:22:15+00:00",
-    "id": "Internet Archive:c:1072:https://archive.org/details/amaoealuva53101gut"
+    "id": "Internet Archive:c:1072:https://archive.org/details/amaoealuva53101gut",
+    "identificador": "amaoealuva53101gut"
   },
   {
     "fonte": "Internet Archive",
@@ -1113,7 +1183,8 @@
     "titulo": "A mão e a luva",
     "ano": 1874,
     "descobertoEm": "2026-12-10T22:22:15+00:00",
-    "id": "Internet Archive:c:1072:https://archive.org/details/a-mao-e-a-luva_202503"
+    "id": "Internet Archive:c:1072:https://archive.org/details/a-mao-e-a-luva_202503",
+    "identificador": "a-mao-e-a-luva_202503"
   },
   {
     "fonte": "Internet Archive",
@@ -1125,7 +1196,8 @@
     "titulo": "A mão e a luva",
     "ano": 1874,
     "descobertoEm": "2026-12-10T22:22:15+00:00",
-    "id": "Internet Archive:c:1072:https://archive.org/details/moeluva0014mach"
+    "id": "Internet Archive:c:1072:https://archive.org/details/moeluva0014mach",
+    "identificador": "moeluva0014mach"
   },
   {
     "fonte": "Internet Archive",
@@ -1137,7 +1209,8 @@
     "titulo": "Histórias da meia-noite",
     "ano": 1873,
     "descobertoEm": "2026-12-10T22:22:22+00:00",
-    "id": "Internet Archive:c:1093:https://archive.org/details/historiasMeiaNoite"
+    "id": "Internet Archive:c:1093:https://archive.org/details/historiasMeiaNoite",
+    "identificador": "historiasMeiaNoite"
   },
   {
     "fonte": "Internet Archive",
@@ -1149,7 +1222,8 @@
     "titulo": "Histórias da meia-noite",
     "ano": 1873,
     "descobertoEm": "2026-12-10T22:22:22+00:00",
-    "id": "Internet Archive:c:1093:https://archive.org/details/historias-da-meia-noite_202503"
+    "id": "Internet Archive:c:1093:https://archive.org/details/historias-da-meia-noite_202503",
+    "identificador": "historias-da-meia-noite_202503"
   },
   {
     "fonte": "Internet Archive",
@@ -1161,7 +1235,8 @@
     "titulo": "Histórias da meia-noite",
     "ano": 1873,
     "descobertoEm": "2026-12-10T22:22:22+00:00",
-    "id": "Internet Archive:c:1093:https://archive.org/details/contos_fluminenses_1202_librivox"
+    "id": "Internet Archive:c:1093:https://archive.org/details/contos_fluminenses_1202_librivox",
+    "identificador": "contos_fluminenses_1202_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -1173,7 +1248,8 @@
     "titulo": "Iaiá Garcia",
     "ano": 1878,
     "descobertoEm": "2026-12-10T22:22:25+00:00",
-    "id": "Internet Archive:c:1098:https://archive.org/details/bwb_S0-DUI-717"
+    "id": "Internet Archive:c:1098:https://archive.org/details/bwb_S0-DUI-717",
+    "identificador": "bwb_S0-DUI-717"
   },
   {
     "fonte": "Internet Archive",
@@ -1185,7 +1261,8 @@
     "titulo": "Iaiá Garcia",
     "ano": 1878,
     "descobertoEm": "2026-12-10T22:22:25+00:00",
-    "id": "Internet Archive:c:1098:https://archive.org/details/iaiaGarcia"
+    "id": "Internet Archive:c:1098:https://archive.org/details/iaiaGarcia",
+    "identificador": "iaiaGarcia"
   },
   {
     "fonte": "Internet Archive",
@@ -1197,7 +1274,8 @@
     "titulo": "Iaiá Garcia",
     "ano": 1878,
     "descobertoEm": "2026-12-10T22:22:25+00:00",
-    "id": "Internet Archive:c:1098:https://archive.org/details/iaia-garcia"
+    "id": "Internet Archive:c:1098:https://archive.org/details/iaia-garcia",
+    "identificador": "iaia-garcia"
   },
   {
     "fonte": "Internet Archive",
@@ -1209,7 +1287,8 @@
     "titulo": "Quase ministro",
     "ano": 1864,
     "descobertoEm": "2026-12-10T22:22:28+00:00",
-    "id": "Internet Archive:c:1116:https://archive.org/details/quaseMinistros"
+    "id": "Internet Archive:c:1116:https://archive.org/details/quaseMinistros",
+    "identificador": "quaseMinistros"
   },
   {
     "fonte": "Espaço Rio Brasiliana Leilões",
@@ -1257,7 +1336,8 @@
     "titulo": "Teatro",
     "ano": 1863,
     "descobertoEm": "2026-12-10T22:22:35+00:00",
-    "id": "Internet Archive:c:1126:https://archive.org/details/ideiasTeatro"
+    "id": "Internet Archive:c:1126:https://archive.org/details/ideiasTeatro",
+    "identificador": "ideiasTeatro"
   },
   {
     "fonte": "Internet Archive",
@@ -1269,7 +1349,8 @@
     "titulo": "Teatro",
     "ano": 1863,
     "descobertoEm": "2026-12-10T22:22:35+00:00",
-    "id": "Internet Archive:c:1126:https://archive.org/details/bwb_S0-DUI-717"
+    "id": "Internet Archive:c:1126:https://archive.org/details/bwb_S0-DUI-717",
+    "identificador": "bwb_S0-DUI-717"
   },
   {
     "fonte": "Internet Archive",
@@ -1281,7 +1362,8 @@
     "titulo": "Teatro",
     "ano": 1863,
     "descobertoEm": "2026-12-10T22:22:35+00:00",
-    "id": "Internet Archive:c:1126:https://archive.org/details/doteatrotextoscr0000mach"
+    "id": "Internet Archive:c:1126:https://archive.org/details/doteatrotextoscr0000mach",
+    "identificador": "doteatrotextoscr0000mach"
   },
   {
     "fonte": "Internet Archive",
@@ -1293,7 +1375,8 @@
     "titulo": "Tu, só tu, puro amor",
     "ano": 1881,
     "descobertoEm": "2026-12-10T22:22:38+00:00",
-    "id": "Internet Archive:c:1128:https://archive.org/details/tuAmorMachado"
+    "id": "Internet Archive:c:1128:https://archive.org/details/tuAmorMachado",
+    "identificador": "tuAmorMachado"
   },
   {
     "fonte": "Internet Archive",
@@ -1305,7 +1388,8 @@
     "titulo": "Comédias",
     "ano": 1898,
     "descobertoEm": "2026-12-10T22:22:58+00:00",
-    "id": "Internet Archive:c:1140:https://archive.org/details/comedias00pena"
+    "id": "Internet Archive:c:1140:https://archive.org/details/comedias00pena",
+    "identificador": "comedias00pena"
   },
   {
     "fonte": "Internet Archive",
@@ -1317,7 +1401,8 @@
     "titulo": "Comédias",
     "ano": 1898,
     "descobertoEm": "2026-12-10T22:22:58+00:00",
-    "id": "Internet Archive:c:1140:https://archive.org/details/comedias0000mart"
+    "id": "Internet Archive:c:1140:https://archive.org/details/comedias0000mart",
+    "identificador": "comedias0000mart"
   },
   {
     "fonte": "Internet Archive",
@@ -1329,7 +1414,8 @@
     "titulo": "Quem casa quer casa",
     "ano": 1847,
     "descobertoEm": "2026-12-10T22:23:34+00:00",
-    "id": "Internet Archive:c:1152:https://archive.org/details/quem_casa_quer_casa_2106_librivox"
+    "id": "Internet Archive:c:1152:https://archive.org/details/quem_casa_quer_casa_2106_librivox",
+    "identificador": "quem_casa_quer_casa_2106_librivox"
   },
   {
     "fonte": "Flavia Cardoso Soares - Leiloeira Oficial",
@@ -1365,7 +1451,8 @@
     "titulo": "O silêncio é de ouro",
     "ano": 1912,
     "descobertoEm": "2026-12-10T22:23:58+00:00",
-    "id": "Internet Archive:c:1184:https://archive.org/details/3423852"
+    "id": "Internet Archive:c:1184:https://archive.org/details/3423852",
+    "identificador": "3423852"
   },
   {
     "fonte": "Internet Archive",
@@ -1377,7 +1464,8 @@
     "titulo": "Poesias",
     "ano": 1897,
     "descobertoEm": "2026-12-10T22:24:35+00:00",
-    "id": "Internet Archive:c:1274:https://archive.org/details/fe-cdlmpls"
+    "id": "Internet Archive:c:1274:https://archive.org/details/fe-cdlmpls",
+    "identificador": "fe-cdlmpls"
   },
   {
     "fonte": "Internet Archive",
@@ -1389,7 +1477,8 @@
     "titulo": "Poesias",
     "ano": 1897,
     "descobertoEm": "2026-12-10T22:24:35+00:00",
-    "id": "Internet Archive:c:1274:https://archive.org/details/poesiasdedluisd00estagoog"
+    "id": "Internet Archive:c:1274:https://archive.org/details/poesiasdedluisd00estagoog",
+    "identificador": "poesiasdedluisd00estagoog"
   },
   {
     "fonte": "Letra Viva Leilões",
@@ -1449,7 +1538,8 @@
     "titulo": "Inocência",
     "ano": 1872,
     "descobertoEm": "2026-12-10T22:29:08+00:00",
-    "id": "Internet Archive:c:1542:https://archive.org/details/inocencia0000taun"
+    "id": "Internet Archive:c:1542:https://archive.org/details/inocencia0000taun",
+    "identificador": "inocencia0000taun"
   },
   {
     "fonte": "Internet Archive",
@@ -1461,7 +1551,8 @@
     "titulo": "Ouro sobre azul",
     "ano": 1875,
     "descobertoEm": "2026-12-10T22:29:18+00:00",
-    "id": "Internet Archive:c:1555:https://archive.org/details/ourosbreazul00taunuoft"
+    "id": "Internet Archive:c:1555:https://archive.org/details/ourosbreazul00taunuoft",
+    "identificador": "ourosbreazul00taunuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -1473,7 +1564,8 @@
     "titulo": "Ouro sobre azul",
     "ano": 1875,
     "descobertoEm": "2026-12-10T22:29:18+00:00",
-    "id": "Internet Archive:c:1555:https://archive.org/details/3516229"
+    "id": "Internet Archive:c:1555:https://archive.org/details/3516229",
+    "identificador": "3516229"
   },
   {
     "fonte": "Cohen Leilões",
@@ -2085,7 +2177,8 @@
     "titulo": "Páginas de Ouro da Poesia Brasileira",
     "ano": 1929,
     "descobertoEm": "2026-12-10T22:31:30+00:00",
-    "id": "Internet Archive:c:47:https://archive.org/details/3318763"
+    "id": "Internet Archive:c:47:https://archive.org/details/3318763",
+    "identificador": "3318763"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -2157,7 +2250,8 @@
     "titulo": "Sonetos e poemas",
     "ano": 1885,
     "descobertoEm": "2026-12-10T22:32:02+00:00",
-    "id": "Internet Archive:c:56:https://archive.org/details/sonetosepoemas00olivgoog"
+    "id": "Internet Archive:c:56:https://archive.org/details/sonetosepoemas00olivgoog",
+    "identificador": "sonetosepoemas00olivgoog"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -2181,7 +2275,8 @@
     "titulo": "Casa de pensão",
     "ano": 1897,
     "descobertoEm": "2026-12-10T22:32:25+00:00",
-    "id": "Internet Archive:c:72:https://archive.org/details/isbn_9788508040766"
+    "id": "Internet Archive:c:72:https://archive.org/details/isbn_9788508040766",
+    "identificador": "isbn_9788508040766"
   },
   {
     "fonte": "Internet Archive",
@@ -2193,7 +2288,8 @@
     "titulo": "Casa de pensão",
     "ano": 1897,
     "descobertoEm": "2026-12-10T22:32:25+00:00",
-    "id": "Internet Archive:c:72:https://archive.org/details/a-casa-de-pensao"
+    "id": "Internet Archive:c:72:https://archive.org/details/a-casa-de-pensao",
+    "identificador": "a-casa-de-pensao"
   },
   {
     "fonte": "Internet Archive",
@@ -2205,7 +2301,8 @@
     "titulo": "Casa de pensão",
     "ano": 1973,
     "descobertoEm": "2026-12-10T22:32:28+00:00",
-    "id": "Internet Archive:c:73:https://archive.org/details/isbn_9788508040766"
+    "id": "Internet Archive:c:73:https://archive.org/details/isbn_9788508040766",
+    "identificador": "isbn_9788508040766"
   },
   {
     "fonte": "Internet Archive",
@@ -2217,7 +2314,8 @@
     "titulo": "Casa de pensão",
     "ano": 1973,
     "descobertoEm": "2026-12-10T22:32:28+00:00",
-    "id": "Internet Archive:c:73:https://archive.org/details/a-casa-de-pensao"
+    "id": "Internet Archive:c:73:https://archive.org/details/a-casa-de-pensao",
+    "identificador": "a-casa-de-pensao"
   },
   {
     "fonte": "Avenida Leilões - Livreiro Antiquário",
@@ -2253,7 +2351,8 @@
     "titulo": "Demônios",
     "ano": 1893,
     "descobertoEm": "2026-12-10T22:32:31+00:00",
-    "id": "Internet Archive:c:74:https://archive.org/details/demonios_1709_librivox"
+    "id": "Internet Archive:c:74:https://archive.org/details/demonios_1709_librivox",
+    "identificador": "demonios_1709_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -2265,7 +2364,8 @@
     "titulo": "O homem",
     "ano": 1887,
     "descobertoEm": "2026-12-10T22:32:58+00:00",
-    "id": "Internet Archive:c:90:https://archive.org/details/ohomem0000alui"
+    "id": "Internet Archive:c:90:https://archive.org/details/ohomem0000alui",
+    "identificador": "ohomem0000alui"
   },
   {
     "fonte": "Internet Archive",
@@ -2277,7 +2377,8 @@
     "titulo": "O mulato",
     "ano": 1923,
     "descobertoEm": "2026-12-10T22:33:01+00:00",
-    "id": "Internet Archive:c:92:https://archive.org/details/o-mulato"
+    "id": "Internet Archive:c:92:https://archive.org/details/o-mulato",
+    "identificador": "o-mulato"
   },
   {
     "fonte": "Internet Archive",
@@ -2289,7 +2390,8 @@
     "titulo": "O mulato",
     "ano": 1923,
     "descobertoEm": "2026-12-10T22:33:01+00:00",
-    "id": "Internet Archive:c:92:https://archive.org/details/o_mulato_1804_librivox"
+    "id": "Internet Archive:c:92:https://archive.org/details/o_mulato_1804_librivox",
+    "identificador": "o_mulato_1804_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -2301,7 +2403,8 @@
     "titulo": "Uma lágrima de mulher",
     "ano": 1879,
     "descobertoEm": "2026-12-10T22:33:06+00:00",
-    "id": "Internet Archive:c:96:https://archive.org/details/uma-lagrima-de-mulher"
+    "id": "Internet Archive:c:96:https://archive.org/details/uma-lagrima-de-mulher",
+    "identificador": "uma-lagrima-de-mulher"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -2325,7 +2428,8 @@
     "titulo": "Luizinha",
     "ano": 1878,
     "descobertoEm": "2026-12-10T22:33:50+00:00",
-    "id": "Internet Archive:c:124:https://archive.org/details/Luizinha"
+    "id": "Internet Archive:c:124:https://archive.org/details/Luizinha",
+    "identificador": "Luizinha"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -2349,7 +2453,8 @@
     "titulo": "Os voluntários da pátria",
     "ano": 1877,
     "descobertoEm": "2026-12-10T22:34:04+00:00",
-    "id": "Internet Archive:c:140:https://archive.org/details/osvoluntariosda00aleggoog"
+    "id": "Internet Archive:c:140:https://archive.org/details/osvoluntariosda00aleggoog",
+    "identificador": "osvoluntariosda00aleggoog"
   },
   {
     "fonte": "Antiguitati Leilões",
@@ -2397,7 +2502,8 @@
     "titulo": "Epicos Brasileiros",
     "ano": 1845,
     "descobertoEm": "2026-12-10T22:35:34+00:00",
-    "id": "Internet Archive:c:191:https://archive.org/details/epicosbrasileir00durgoog"
+    "id": "Internet Archive:c:191:https://archive.org/details/epicosbrasileir00durgoog",
+    "identificador": "epicosbrasileir00durgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -2409,7 +2515,8 @@
     "titulo": "Epicos Brasileiros",
     "ano": 1845,
     "descobertoEm": "2026-12-10T22:35:34+00:00",
-    "id": "Internet Archive:c:191:https://archive.org/details/DELTA53635FA"
+    "id": "Internet Archive:c:191:https://archive.org/details/DELTA53635FA",
+    "identificador": "DELTA53635FA"
   },
   {
     "fonte": "Felix Conrado - Leiloeiro Oficial",
@@ -2433,7 +2540,8 @@
     "titulo": "Lendas e romances",
     "ano": 1871,
     "descobertoEm": "2026-12-10T22:36:04+00:00",
-    "id": "Internet Archive:c:210:https://archive.org/details/lendaseromances00guimuoft"
+    "id": "Internet Archive:c:210:https://archive.org/details/lendaseromances00guimuoft",
+    "identificador": "lendaseromances00guimuoft"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -2529,7 +2637,8 @@
     "titulo": "O ermitão de Muquém",
     "ano": 1868,
     "descobertoEm": "2026-12-10T22:36:18+00:00",
-    "id": "Internet Archive:c:214:https://archive.org/details/oermitaodemuquem0000bern"
+    "id": "Internet Archive:c:214:https://archive.org/details/oermitaodemuquem0000bern",
+    "identificador": "oermitaodemuquem0000bern"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -2553,7 +2662,8 @@
     "titulo": "O garimpeiro",
     "ano": 1872,
     "descobertoEm": "2026-12-10T22:36:21+00:00",
-    "id": "Internet Archive:c:215:https://archive.org/details/ogarimpeiroroman00guim"
+    "id": "Internet Archive:c:215:https://archive.org/details/ogarimpeiroroman00guim",
+    "identificador": "ogarimpeiroroman00guim"
   },
   {
     "fonte": "Internet Archive",
@@ -2565,7 +2675,8 @@
     "titulo": "O seminarista",
     "ano": 1872,
     "descobertoEm": "2026-12-10T22:36:31+00:00",
-    "id": "Internet Archive:c:219:https://archive.org/details/oseminarista00guim"
+    "id": "Internet Archive:c:219:https://archive.org/details/oseminarista00guim",
+    "identificador": "oseminarista00guim"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -2637,7 +2748,8 @@
     "titulo": "Poesias",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:36:35+00:00",
-    "id": "Internet Archive:c:220:https://archive.org/details/poesias_202511"
+    "id": "Internet Archive:c:220:https://archive.org/details/poesias_202511",
+    "identificador": "poesias_202511"
   },
   {
     "fonte": "Cooper Livros Leilões",
@@ -2733,7 +2845,8 @@
     "titulo": "As primaveras",
     "ano": 1864,
     "descobertoEm": "2026-12-10T22:37:48+00:00",
-    "id": "Internet Archive:c:260:https://archive.org/details/asprimaveras00abregoog"
+    "id": "Internet Archive:c:260:https://archive.org/details/asprimaveras00abregoog",
+    "identificador": "asprimaveras00abregoog"
   },
   {
     "fonte": "Internet Archive",
@@ -2745,7 +2858,8 @@
     "titulo": "As primaveras",
     "ano": 1864,
     "descobertoEm": "2026-12-10T22:37:48+00:00",
-    "id": "Internet Archive:c:260:https://archive.org/details/asprimaveras2ed300abre"
+    "id": "Internet Archive:c:260:https://archive.org/details/asprimaveras2ed300abre",
+    "identificador": "asprimaveras2ed300abre"
   },
   {
     "fonte": "Internet Archive",
@@ -2757,7 +2871,8 @@
     "titulo": "As primaveras",
     "ano": 1864,
     "descobertoEm": "2026-12-10T22:37:48+00:00",
-    "id": "Internet Archive:c:260:https://archive.org/details/as-primaveras"
+    "id": "Internet Archive:c:260:https://archive.org/details/as-primaveras",
+    "identificador": "as-primaveras"
   },
   {
     "fonte": "Internet Archive",
@@ -2769,7 +2884,8 @@
     "titulo": "As primaveras",
     "ano": 1864,
     "descobertoEm": "2026-12-10T22:37:48+00:00",
-    "id": "Internet Archive:c:260:https://archive.org/details/as_primaveras_1010_librivox"
+    "id": "Internet Archive:c:260:https://archive.org/details/as_primaveras_1010_librivox",
+    "identificador": "as_primaveras_1010_librivox"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -2793,7 +2909,8 @@
     "titulo": "Espumas Flutuantes",
     "ano": 1883,
     "descobertoEm": "2026-12-10T22:38:11+00:00",
-    "id": "Internet Archive:c:270:https://archive.org/details/alves-espumas-flutuantes"
+    "id": "Internet Archive:c:270:https://archive.org/details/alves-espumas-flutuantes",
+    "identificador": "alves-espumas-flutuantes"
   },
   {
     "fonte": "Internet Archive",
@@ -2805,7 +2922,8 @@
     "titulo": "Espumas Flutuantes",
     "ano": 1883,
     "descobertoEm": "2026-12-10T22:38:11+00:00",
-    "id": "Internet Archive:c:270:https://archive.org/details/espumasflutuante0000alve"
+    "id": "Internet Archive:c:270:https://archive.org/details/espumasflutuante0000alve",
+    "identificador": "espumasflutuante0000alve"
   },
   {
     "fonte": "Internet Archive",
@@ -2817,7 +2935,8 @@
     "titulo": "Criminologia e Direito",
     "ano": 1896,
     "descobertoEm": "2026-12-10T22:39:11+00:00",
-    "id": "Internet Archive:c:300:https://archive.org/details/criminologiaedi00bevigoog"
+    "id": "Internet Archive:c:300:https://archive.org/details/criminologiaedi00bevigoog",
+    "identificador": "criminologiaedi00bevigoog"
   },
   {
     "fonte": "Bruce Angeiras Leilões",
@@ -3201,7 +3320,8 @@
     "titulo": "Histórias curtas",
     "ano": 1901,
     "descobertoEm": "2026-12-10T22:45:34+00:00",
-    "id": "Internet Archive:c:446:https://archive.org/details/3490518"
+    "id": "Internet Archive:c:446:https://archive.org/details/3490518",
+    "identificador": "3490518"
   },
   {
     "fonte": "Internet Archive",
@@ -3213,7 +3333,8 @@
     "titulo": "Histórias curtas",
     "ano": 1901,
     "descobertoEm": "2026-12-10T22:45:34+00:00",
-    "id": "Internet Archive:c:446:https://archive.org/details/historiascurtas02gamagoog"
+    "id": "Internet Archive:c:446:https://archive.org/details/historiascurtas02gamagoog",
+    "identificador": "historiascurtas02gamagoog"
   },
   {
     "fonte": "Internet Archive",
@@ -3225,7 +3346,8 @@
     "titulo": "Histórias curtas",
     "ano": 1901,
     "descobertoEm": "2026-12-10T22:45:34+00:00",
-    "id": "Internet Archive:c:446:https://archive.org/details/historiascurtas00gamagoog"
+    "id": "Internet Archive:c:446:https://archive.org/details/historiascurtas00gamagoog",
+    "identificador": "historiascurtas00gamagoog"
   },
   {
     "fonte": "Internet Archive",
@@ -3237,7 +3359,8 @@
     "titulo": "Histórias curtas",
     "ano": 1901,
     "descobertoEm": "2026-12-10T22:45:34+00:00",
-    "id": "Internet Archive:c:446:https://archive.org/details/historiascurtas01gamagoog"
+    "id": "Internet Archive:c:446:https://archive.org/details/historiascurtas01gamagoog",
+    "identificador": "historiascurtas01gamagoog"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -3297,7 +3420,8 @@
     "titulo": "A Bandeira Nacional",
     "ano": 1903,
     "descobertoEm": "2026-12-10T22:45:38+00:00",
-    "id": "Internet Archive:c:447:https://archive.org/details/abandeiranacion00pradgoog"
+    "id": "Internet Archive:c:447:https://archive.org/details/abandeiranacion00pradgoog",
+    "identificador": "abandeiranacion00pradgoog"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -3357,7 +3481,8 @@
     "titulo": "A Bandeira Nacional",
     "ano": 1903,
     "descobertoEm": "2026-12-10T22:45:41+00:00",
-    "id": "Internet Archive:c:448:https://archive.org/details/abandeiranacion00pradgoog"
+    "id": "Internet Archive:c:448:https://archive.org/details/abandeiranacion00pradgoog",
+    "identificador": "abandeiranacion00pradgoog"
   },
   {
     "fonte": "Felix Conrado - Leiloeiro Oficial",
@@ -3381,7 +3506,8 @@
     "titulo": "A ilusão americana",
     "ano": 1895,
     "descobertoEm": "2026-12-10T22:45:44+00:00",
-    "id": "Internet Archive:c:449:https://archive.org/details/a-ilusao-americana-eduardo-prado-1894"
+    "id": "Internet Archive:c:449:https://archive.org/details/a-ilusao-americana-eduardo-prado-1894",
+    "identificador": "a-ilusao-americana-eduardo-prado-1894"
   },
   {
     "fonte": "Internet Archive",
@@ -3393,7 +3519,8 @@
     "titulo": "A ilusão americana",
     "ano": 1895,
     "descobertoEm": "2026-12-10T22:45:44+00:00",
-    "id": "Internet Archive:c:449:https://archive.org/details/a-ilusao-americana"
+    "id": "Internet Archive:c:449:https://archive.org/details/a-ilusao-americana",
+    "identificador": "a-ilusao-americana"
   },
   {
     "fonte": "Internet Archive",
@@ -3405,7 +3532,8 @@
     "titulo": "A ilusão americana",
     "ano": 1895,
     "descobertoEm": "2026-12-10T22:45:44+00:00",
-    "id": "Internet Archive:c:449:https://archive.org/details/a-ilusao-americana-eduardo-prado-1894_202511"
+    "id": "Internet Archive:c:449:https://archive.org/details/a-ilusao-americana-eduardo-prado-1894_202511",
+    "identificador": "a-ilusao-americana-eduardo-prado-1894_202511"
   },
   {
     "fonte": "Felix Conrado - Leiloeiro Oficial",
@@ -3429,7 +3557,8 @@
     "titulo": "A ilusão americana",
     "ano": 1895,
     "descobertoEm": "2026-12-10T22:45:47+00:00",
-    "id": "Internet Archive:c:450:https://archive.org/details/a-ilusao-americana-eduardo-prado-1894"
+    "id": "Internet Archive:c:450:https://archive.org/details/a-ilusao-americana-eduardo-prado-1894",
+    "identificador": "a-ilusao-americana-eduardo-prado-1894"
   },
   {
     "fonte": "Internet Archive",
@@ -3441,7 +3570,8 @@
     "titulo": "A ilusão americana",
     "ano": 1895,
     "descobertoEm": "2026-12-10T22:45:47+00:00",
-    "id": "Internet Archive:c:450:https://archive.org/details/a-ilusao-americana"
+    "id": "Internet Archive:c:450:https://archive.org/details/a-ilusao-americana",
+    "identificador": "a-ilusao-americana"
   },
   {
     "fonte": "Internet Archive",
@@ -3453,7 +3583,8 @@
     "titulo": "A ilusão americana",
     "ano": 1895,
     "descobertoEm": "2026-12-10T22:45:47+00:00",
-    "id": "Internet Archive:c:450:https://archive.org/details/a-ilusao-americana-eduardo-prado-1894_202511"
+    "id": "Internet Archive:c:450:https://archive.org/details/a-ilusao-americana-eduardo-prado-1894_202511",
+    "identificador": "a-ilusao-americana-eduardo-prado-1894_202511"
   },
   {
     "fonte": "Mater Dei Livros Leilões",
@@ -3525,7 +3656,8 @@
     "titulo": "Viagens",
     "ano": 1886,
     "descobertoEm": "2026-12-10T22:46:07+00:00",
-    "id": "Internet Archive:c:457:https://archive.org/details/viagensasicilia00pradgoog"
+    "id": "Internet Archive:c:457:https://archive.org/details/viagensasicilia00pradgoog",
+    "identificador": "viagensasicilia00pradgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -3537,7 +3669,8 @@
     "titulo": "Viagens",
     "ano": 1886,
     "descobertoEm": "2026-12-10T22:46:07+00:00",
-    "id": "Internet Archive:c:457:https://archive.org/details/viagens00pradgoog"
+    "id": "Internet Archive:c:457:https://archive.org/details/viagens00pradgoog",
+    "identificador": "viagens00pradgoog"
   },
   {
     "fonte": "Mater Dei Livros Leilões",
@@ -3609,7 +3742,8 @@
     "titulo": "Viagens",
     "ano": 1902,
     "descobertoEm": "2026-12-10T22:46:11+00:00",
-    "id": "Internet Archive:c:458:https://archive.org/details/viagensasicilia00pradgoog"
+    "id": "Internet Archive:c:458:https://archive.org/details/viagensasicilia00pradgoog",
+    "identificador": "viagensasicilia00pradgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -3621,7 +3755,8 @@
     "titulo": "Viagens",
     "ano": 1902,
     "descobertoEm": "2026-12-10T22:46:11+00:00",
-    "id": "Internet Archive:c:458:https://archive.org/details/viagens00pradgoog"
+    "id": "Internet Archive:c:458:https://archive.org/details/viagens00pradgoog",
+    "identificador": "viagens00pradgoog"
   },
   {
     "fonte": "Espaço Sebo Nas Canelas",
@@ -3645,7 +3780,8 @@
     "titulo": "Arte de Lá Lengua Guarani, ó mas bien tupi",
     "ano": 1876,
     "descobertoEm": "2026-12-10T22:48:11+00:00",
-    "id": "Internet Archive:c:519:https://archive.org/details/artedelalenguagu01ruiz"
+    "id": "Internet Archive:c:519:https://archive.org/details/artedelalenguagu01ruiz",
+    "identificador": "artedelalenguagu01ruiz"
   },
   {
     "fonte": "Internet Archive",
@@ -3657,7 +3793,8 @@
     "titulo": "Cancioneirinho de trovas antigas",
     "ano": 1872,
     "descobertoEm": "2026-12-10T22:48:14+00:00",
-    "id": "Internet Archive:c:520:https://archive.org/details/cancioneirinhode00varnuoft"
+    "id": "Internet Archive:c:520:https://archive.org/details/cancioneirinhode00varnuoft",
+    "identificador": "cancioneirinhode00varnuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -3669,7 +3806,8 @@
     "titulo": "Cancioneirinho de trovas antigas",
     "ano": 1872,
     "descobertoEm": "2026-12-10T22:48:14+00:00",
-    "id": "Internet Archive:c:520:https://archive.org/details/cancioneirinhod00vatigoog"
+    "id": "Internet Archive:c:520:https://archive.org/details/cancioneirinhod00vatigoog",
+    "identificador": "cancioneirinhod00vatigoog"
   },
   {
     "fonte": "Internet Archive",
@@ -3681,7 +3819,8 @@
     "titulo": "Cancioneirinho de trovas antigas",
     "ano": 1870,
     "descobertoEm": "2026-12-10T22:48:17+00:00",
-    "id": "Internet Archive:c:521:https://archive.org/details/cancioneirinhode00varnuoft"
+    "id": "Internet Archive:c:521:https://archive.org/details/cancioneirinhode00varnuoft",
+    "identificador": "cancioneirinhode00varnuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -3693,7 +3832,8 @@
     "titulo": "Cancioneirinho de trovas antigas",
     "ano": 1870,
     "descobertoEm": "2026-12-10T22:48:17+00:00",
-    "id": "Internet Archive:c:521:https://archive.org/details/cancioneirinhod00vatigoog"
+    "id": "Internet Archive:c:521:https://archive.org/details/cancioneirinhod00vatigoog",
+    "identificador": "cancioneirinhod00vatigoog"
   },
   {
     "fonte": "Vera Nunes Leilões",
@@ -3717,7 +3857,8 @@
     "titulo": "Épicos brasileiros",
     "ano": 1845,
     "descobertoEm": "2026-12-10T22:48:35+00:00",
-    "id": "Internet Archive:c:528:https://archive.org/details/epicosbrasileir00durgoog"
+    "id": "Internet Archive:c:528:https://archive.org/details/epicosbrasileir00durgoog",
+    "identificador": "epicosbrasileir00durgoog"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -3753,7 +3894,8 @@
     "titulo": "História da Independência do Brasil",
     "ano": 1916,
     "descobertoEm": "2026-12-10T22:48:42+00:00",
-    "id": "Internet Archive:c:531:https://archive.org/details/histriadaindep00varn"
+    "id": "Internet Archive:c:531:https://archive.org/details/histriadaindep00varn",
+    "identificador": "histriadaindep00varn"
   },
   {
     "fonte": "Internet Archive",
@@ -3765,7 +3907,8 @@
     "titulo": "História das lutas com os Hollandezes no Brazil desde 1624 a 1654",
     "ano": 1871,
     "descobertoEm": "2026-12-10T22:48:45+00:00",
-    "id": "Internet Archive:c:532:https://archive.org/details/historiadaslutas00varnuoft"
+    "id": "Internet Archive:c:532:https://archive.org/details/historiadaslutas00varnuoft",
+    "identificador": "historiadaslutas00varnuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -3777,7 +3920,8 @@
     "titulo": "História das lutas com os Hollandezes no Brazil desde 1624 a 1654",
     "ano": 1872,
     "descobertoEm": "2026-12-10T22:48:48+00:00",
-    "id": "Internet Archive:c:533:https://archive.org/details/historiadaslutas00varnuoft"
+    "id": "Internet Archive:c:533:https://archive.org/details/historiadaslutas00varnuoft",
+    "identificador": "historiadaslutas00varnuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -3789,7 +3933,8 @@
     "titulo": "Nouvelles Recherches",
     "ano": 1870,
     "descobertoEm": "2026-12-10T22:49:02+00:00",
-    "id": "Internet Archive:c:539:https://archive.org/details/bub_gb_R9QOAAAAQAAJ"
+    "id": "Internet Archive:c:539:https://archive.org/details/bub_gb_R9QOAAAAQAAJ",
+    "identificador": "bub_gb_R9QOAAAAQAAJ"
   },
   {
     "fonte": "Internet Archive",
@@ -3801,7 +3946,8 @@
     "titulo": "Vocabulário y Tesoro de la lengua guarani, ó mas bien tupi",
     "ano": 1876,
     "descobertoEm": "2026-12-10T22:49:19+00:00",
-    "id": "Internet Archive:c:545:https://archive.org/details/vocabularioyteso01ruiz"
+    "id": "Internet Archive:c:545:https://archive.org/details/vocabularioyteso01ruiz",
+    "identificador": "vocabularioyteso01ruiz"
   },
   {
     "fonte": "Internet Archive",
@@ -3813,7 +3959,8 @@
     "titulo": "O Cabeleira",
     "ano": 1902,
     "descobertoEm": "2026-12-10T22:50:02+00:00",
-    "id": "Internet Archive:c:575:https://archive.org/details/ocabeleira0000fran"
+    "id": "Internet Archive:c:575:https://archive.org/details/ocabeleira0000fran",
+    "identificador": "ocabeleira0000fran"
   },
   {
     "fonte": "Internet Archive",
@@ -3825,7 +3972,8 @@
     "titulo": "O Cabeleira",
     "ano": 1902,
     "descobertoEm": "2026-12-10T22:50:02+00:00",
-    "id": "Internet Archive:c:575:https://archive.org/details/livro-o-cabeleira-literatura-do-norte-historia-pernambucana"
+    "id": "Internet Archive:c:575:https://archive.org/details/livro-o-cabeleira-literatura-do-norte-historia-pernambucana",
+    "identificador": "livro-o-cabeleira-literatura-do-norte-historia-pernambucana"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -3921,7 +4069,8 @@
     "titulo": "Comentários e pensamentos",
     "ano": 1880,
     "descobertoEm": "2026-12-10T22:50:43+00:00",
-    "id": "Internet Archive:c:607:https://archive.org/details/comentariosepen00magagoog"
+    "id": "Internet Archive:c:607:https://archive.org/details/comentariosepen00magagoog",
+    "identificador": "comentariosepen00magagoog"
   },
   {
     "fonte": "Internet Archive",
@@ -3933,7 +4082,8 @@
     "titulo": "Tragedias",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:51:13+00:00",
-    "id": "Internet Archive:c:618:https://archive.org/details/tragediasantonio00magauoft"
+    "id": "Internet Archive:c:618:https://archive.org/details/tragediasantonio00magauoft",
+    "identificador": "tragediasantonio00magauoft"
   },
   {
     "fonte": "Internet Archive",
@@ -3945,7 +4095,8 @@
     "titulo": "Tragedias",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:51:13+00:00",
-    "id": "Internet Archive:c:618:https://archive.org/details/bub_gb_gJAvAAAAYAAJ"
+    "id": "Internet Archive:c:618:https://archive.org/details/bub_gb_gJAvAAAAYAAJ",
+    "identificador": "bub_gb_gJAvAAAAYAAJ"
   },
   {
     "fonte": "Internet Archive",
@@ -3957,7 +4108,8 @@
     "titulo": "Tragedias",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:51:16+00:00",
-    "id": "Internet Archive:c:619:https://archive.org/details/tragediasantonio00magauoft"
+    "id": "Internet Archive:c:619:https://archive.org/details/tragediasantonio00magauoft",
+    "identificador": "tragediasantonio00magauoft"
   },
   {
     "fonte": "Internet Archive",
@@ -3969,7 +4121,8 @@
     "titulo": "Tragedias",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:51:16+00:00",
-    "id": "Internet Archive:c:619:https://archive.org/details/bub_gb_gJAvAAAAYAAJ"
+    "id": "Internet Archive:c:619:https://archive.org/details/bub_gb_gJAvAAAAYAAJ",
+    "identificador": "bub_gb_gJAvAAAAYAAJ"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -4293,7 +4446,8 @@
     "titulo": "Canaã",
     "ano": 1901,
     "descobertoEm": "2026-12-10T22:52:19+00:00",
-    "id": "Internet Archive:c:649:https://archive.org/details/canaa_1901_librivox"
+    "id": "Internet Archive:c:649:https://archive.org/details/canaa_1901_librivox",
+    "identificador": "canaa_1901_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -4305,7 +4459,8 @@
     "titulo": "Canaã",
     "ano": 1902,
     "descobertoEm": "2026-12-10T22:52:22+00:00",
-    "id": "Internet Archive:c:650:https://archive.org/details/canaa_1901_librivox"
+    "id": "Internet Archive:c:650:https://archive.org/details/canaa_1901_librivox",
+    "identificador": "canaa_1901_librivox"
   },
   {
     "fonte": "Espaço Rio Brasiliana Leilões",
@@ -4389,7 +4544,8 @@
     "titulo": "Versos de um simples",
     "ano": 1891,
     "descobertoEm": "2026-12-10T22:53:22+00:00",
-    "id": "Internet Archive:c:675:https://archive.org/details/versosdeumsimpl00luizgoog"
+    "id": "Internet Archive:c:675:https://archive.org/details/versosdeumsimpl00luizgoog",
+    "identificador": "versosdeumsimpl00luizgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -4401,7 +4557,8 @@
     "titulo": "O missionário",
     "ano": 1899,
     "descobertoEm": "2026-12-10T22:53:54+00:00",
-    "id": "Internet Archive:c:687:https://archive.org/details/omissionario0000hing"
+    "id": "Internet Archive:c:687:https://archive.org/details/omissionario0000hing",
+    "identificador": "omissionario0000hing"
   },
   {
     "fonte": "Bruce Angeiras Leilões",
@@ -4437,7 +4594,8 @@
     "titulo": "A História e a Legenda",
     "ano": 1892,
     "descobertoEm": "2026-12-10T22:54:07+00:00",
-    "id": "Internet Archive:c:692:https://archive.org/details/ahistoriaealege01silvgoog"
+    "id": "Internet Archive:c:692:https://archive.org/details/ahistoriaealege01silvgoog",
+    "identificador": "ahistoriaealege01silvgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -4449,7 +4607,8 @@
     "titulo": "A História e a Legenda",
     "ano": 1892,
     "descobertoEm": "2026-12-10T22:54:07+00:00",
-    "id": "Internet Archive:c:692:https://archive.org/details/ahistoriaealege02silvgoog"
+    "id": "Internet Archive:c:692:https://archive.org/details/ahistoriaealege02silvgoog",
+    "identificador": "ahistoriaealege02silvgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -4461,7 +4620,8 @@
     "titulo": "A História e a Legenda",
     "ano": 1892,
     "descobertoEm": "2026-12-10T22:54:07+00:00",
-    "id": "Internet Archive:c:692:https://archive.org/details/ahistoriaealege00silvgoog"
+    "id": "Internet Archive:c:692:https://archive.org/details/ahistoriaealege00silvgoog",
+    "identificador": "ahistoriaealege00silvgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -4473,7 +4633,8 @@
     "titulo": "Christovam Colombo e o descobrimento da America",
     "ano": 1892,
     "descobertoEm": "2026-12-10T22:54:17+00:00",
-    "id": "Internet Archive:c:695:https://archive.org/details/christovamcolomb00silvrich"
+    "id": "Internet Archive:c:695:https://archive.org/details/christovamcolomb00silvrich",
+    "identificador": "christovamcolomb00silvrich"
   },
   {
     "fonte": "Cooper Livros Leilões",
@@ -4521,7 +4682,8 @@
     "titulo": "A luneta mágica",
     "ano": 1869,
     "descobertoEm": "2026-12-10T22:55:41+00:00",
-    "id": "Internet Archive:c:737:https://archive.org/details/a-luneta-magica"
+    "id": "Internet Archive:c:737:https://archive.org/details/a-luneta-magica",
+    "identificador": "a-luneta-magica"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -4557,7 +4719,8 @@
     "titulo": "A nebulosa",
     "ano": 1857,
     "descobertoEm": "2026-12-10T22:55:48+00:00",
-    "id": "Internet Archive:c:741:https://archive.org/details/nebulosapoema00maceuoft"
+    "id": "Internet Archive:c:741:https://archive.org/details/nebulosapoema00maceuoft",
+    "identificador": "nebulosapoema00maceuoft"
   },
   {
     "fonte": "Daniel Bastos Leiloeiro Público",
@@ -4581,7 +4744,8 @@
     "titulo": "As mulheres de mantilha",
     "ano": 1870,
     "descobertoEm": "2026-12-10T22:56:00+00:00",
-    "id": "Internet Archive:c:747:https://archive.org/details/asmulheresdemant00mace"
+    "id": "Internet Archive:c:747:https://archive.org/details/asmulheresdemant00mace",
+    "identificador": "asmulheresdemant00mace"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -4605,7 +4769,8 @@
     "titulo": "Lusbela",
     "ano": 1863,
     "descobertoEm": "2026-12-10T22:56:23+00:00",
-    "id": "Internet Archive:c:760:https://archive.org/details/lusbeladramaemum00mace"
+    "id": "Internet Archive:c:760:https://archive.org/details/lusbeladramaemum00mace",
+    "identificador": "lusbeladramaemum00mace"
   },
   {
     "fonte": "Internet Archive",
@@ -4617,7 +4782,8 @@
     "titulo": "Memórias do sobrinho do meu tio",
     "ano": 1904,
     "descobertoEm": "2026-12-10T22:56:30+00:00",
-    "id": "Internet Archive:c:764:https://archive.org/details/3452160"
+    "id": "Internet Archive:c:764:https://archive.org/details/3452160",
+    "identificador": "3452160"
   },
   {
     "fonte": "Internet Archive",
@@ -4629,7 +4795,8 @@
     "titulo": "Memórias do sobrinho do meu tio",
     "ano": 1904,
     "descobertoEm": "2026-12-10T22:56:30+00:00",
-    "id": "Internet Archive:c:764:https://archive.org/details/memoriasdosobri01macegoog"
+    "id": "Internet Archive:c:764:https://archive.org/details/memoriasdosobri01macegoog",
+    "identificador": "memoriasdosobri01macegoog"
   },
   {
     "fonte": "Internet Archive",
@@ -4641,7 +4808,8 @@
     "titulo": "Memórias do sobrinho do meu tio",
     "ano": 1904,
     "descobertoEm": "2026-12-10T22:56:30+00:00",
-    "id": "Internet Archive:c:764:https://archive.org/details/memoriasdosobri00macegoog"
+    "id": "Internet Archive:c:764:https://archive.org/details/memoriasdosobri00macegoog",
+    "identificador": "memoriasdosobri00macegoog"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -4677,7 +4845,8 @@
     "titulo": "Os quatro pontos cardeais",
     "ano": 1872,
     "descobertoEm": "2026-12-10T22:57:08+00:00",
-    "id": "Internet Archive:c:786:https://archive.org/details/osquatropontosca00mace_0"
+    "id": "Internet Archive:c:786:https://archive.org/details/osquatropontosca00mace_0",
+    "identificador": "osquatropontosca00mace_0"
   },
   {
     "fonte": "Internet Archive",
@@ -4689,7 +4858,8 @@
     "titulo": "Os romances da semana",
     "ano": 1861,
     "descobertoEm": "2026-12-10T22:57:12+00:00",
-    "id": "Internet Archive:c:787:https://archive.org/details/osromancesdasema00maceuoft"
+    "id": "Internet Archive:c:787:https://archive.org/details/osromancesdasema00maceuoft",
+    "identificador": "osromancesdasema00maceuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -4701,7 +4871,8 @@
     "titulo": "Os romances da semana",
     "ano": 1861,
     "descobertoEm": "2026-12-10T22:57:12+00:00",
-    "id": "Internet Archive:c:787:https://archive.org/details/osromancesdasem00macegoog"
+    "id": "Internet Archive:c:787:https://archive.org/details/osromancesdasem00macegoog",
+    "identificador": "osromancesdasem00macegoog"
   },
   {
     "fonte": "Internet Archive",
@@ -4713,7 +4884,8 @@
     "titulo": "Os romances da semana",
     "ano": 1873,
     "descobertoEm": "2026-12-10T22:57:15+00:00",
-    "id": "Internet Archive:c:788:https://archive.org/details/osromancesdasema00maceuoft"
+    "id": "Internet Archive:c:788:https://archive.org/details/osromancesdasema00maceuoft",
+    "identificador": "osromancesdasema00maceuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -4725,7 +4897,8 @@
     "titulo": "Os romances da semana",
     "ano": 1873,
     "descobertoEm": "2026-12-10T22:57:15+00:00",
-    "id": "Internet Archive:c:788:https://archive.org/details/osromancesdasem00macegoog"
+    "id": "Internet Archive:c:788:https://archive.org/details/osromancesdasem00macegoog",
+    "identificador": "osromancesdasem00macegoog"
   },
   {
     "fonte": "Empório do Colecionador",
@@ -4869,7 +5042,8 @@
     "titulo": "Camões e os Lusíadas",
     "ano": 1872,
     "descobertoEm": "2026-12-10T22:57:44+00:00",
-    "id": "Internet Archive:c:806:https://archive.org/details/cameseoslusiad00nabu"
+    "id": "Internet Archive:c:806:https://archive.org/details/cameseoslusiad00nabu",
+    "identificador": "cameseoslusiad00nabu"
   },
   {
     "fonte": "Leilão de Colecionismo",
@@ -5013,7 +5187,8 @@
     "titulo": "Minha formação",
     "ano": 1900,
     "descobertoEm": "2026-12-10T22:58:07+00:00",
-    "id": "Internet Archive:c:815:https://archive.org/details/minhaformao00nabuuoft"
+    "id": "Internet Archive:c:815:https://archive.org/details/minhaformao00nabuuoft",
+    "identificador": "minhaformao00nabuuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -5025,7 +5200,8 @@
     "titulo": "Minha formação",
     "ano": 1900,
     "descobertoEm": "2026-12-10T22:58:07+00:00",
-    "id": "Internet Archive:c:815:https://archive.org/details/minhaformacao0000joaq"
+    "id": "Internet Archive:c:815:https://archive.org/details/minhaformacao0000joaq",
+    "identificador": "minhaformacao0000joaq"
   },
   {
     "fonte": "Espaço Rio Brasiliana Leilões",
@@ -5085,7 +5261,8 @@
     "titulo": "A pata da gazela",
     "ano": 1870,
     "descobertoEm": "2026-12-10T22:58:49+00:00",
-    "id": "Internet Archive:c:846:https://archive.org/details/a-pata-da-gazela_202503"
+    "id": "Internet Archive:c:846:https://archive.org/details/a-pata-da-gazela_202503",
+    "identificador": "a-pata-da-gazela_202503"
   },
   {
     "fonte": "Livraria Fígaro Leilões",
@@ -5121,7 +5298,8 @@
     "titulo": "A pata da gazela",
     "ano": 1895,
     "descobertoEm": "2026-12-10T22:58:52+00:00",
-    "id": "Internet Archive:c:847:https://archive.org/details/a-pata-da-gazela_202503"
+    "id": "Internet Archive:c:847:https://archive.org/details/a-pata-da-gazela_202503",
+    "identificador": "a-pata-da-gazela_202503"
   },
   {
     "fonte": "Livraria Fígaro Leilões",
@@ -5157,7 +5335,8 @@
     "titulo": "A pata da gazela",
     "ano": 1883,
     "descobertoEm": "2026-12-10T22:58:55+00:00",
-    "id": "Internet Archive:c:848:https://archive.org/details/a-pata-da-gazela_202503"
+    "id": "Internet Archive:c:848:https://archive.org/details/a-pata-da-gazela_202503",
+    "identificador": "a-pata-da-gazela_202503"
   },
   {
     "fonte": "Internet Archive",
@@ -5169,7 +5348,8 @@
     "titulo": "A propriedade",
     "ano": 1883,
     "descobertoEm": "2026-12-10T22:58:59+00:00",
-    "id": "Internet Archive:c:849:https://archive.org/details/a-propriedade"
+    "id": "Internet Archive:c:849:https://archive.org/details/a-propriedade",
+    "identificador": "a-propriedade"
   },
   {
     "fonte": "Internet Archive",
@@ -5181,7 +5361,8 @@
     "titulo": "A viuvinha",
     "ano": 1899,
     "descobertoEm": "2026-12-10T22:59:05+00:00",
-    "id": "Internet Archive:c:852:https://archive.org/details/a-viuvinha"
+    "id": "Internet Archive:c:852:https://archive.org/details/a-viuvinha",
+    "identificador": "a-viuvinha"
   },
   {
     "fonte": "Internet Archive",
@@ -5193,7 +5374,8 @@
     "titulo": "A viuvinha",
     "ano": 1899,
     "descobertoEm": "2026-12-10T22:59:05+00:00",
-    "id": "Internet Archive:c:852:https://archive.org/details/viuvinha_lr_librivox"
+    "id": "Internet Archive:c:852:https://archive.org/details/viuvinha_lr_librivox",
+    "identificador": "viuvinha_lr_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -5205,7 +5387,8 @@
     "titulo": "A viuvinha",
     "ano": 1899,
     "descobertoEm": "2026-12-10T22:59:05+00:00",
-    "id": "Internet Archive:c:852:https://archive.org/details/bub_gb_OnpcAAAAQBAJ"
+    "id": "Internet Archive:c:852:https://archive.org/details/bub_gb_OnpcAAAAQBAJ",
+    "identificador": "bub_gb_OnpcAAAAQBAJ"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -5241,7 +5424,8 @@
     "titulo": "As minas de prata",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:59:28+00:00",
-    "id": "Internet Archive:c:859:https://archive.org/details/bub_br_1918_00546160"
+    "id": "Internet Archive:c:859:https://archive.org/details/bub_br_1918_00546160",
+    "identificador": "bub_br_1918_00546160"
   },
   {
     "fonte": "Internet Archive",
@@ -5253,7 +5437,8 @@
     "titulo": "As minas de prata",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:59:28+00:00",
-    "id": "Internet Archive:c:859:https://archive.org/details/bub_br_1918_00546140_2"
+    "id": "Internet Archive:c:859:https://archive.org/details/bub_br_1918_00546140_2",
+    "identificador": "bub_br_1918_00546140_2"
   },
   {
     "fonte": "Internet Archive",
@@ -5265,7 +5450,8 @@
     "titulo": "As minas de prata",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:59:28+00:00",
-    "id": "Internet Archive:c:859:https://archive.org/details/bub_br_1918_00546150_2"
+    "id": "Internet Archive:c:859:https://archive.org/details/bub_br_1918_00546150_2",
+    "identificador": "bub_br_1918_00546150_2"
   },
   {
     "fonte": "Internet Archive",
@@ -5277,7 +5463,8 @@
     "titulo": "As minas de prata",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:59:28+00:00",
-    "id": "Internet Archive:c:859:https://archive.org/details/asminasdeprata00alenuoft"
+    "id": "Internet Archive:c:859:https://archive.org/details/asminasdeprata00alenuoft",
+    "identificador": "asminasdeprata00alenuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -5289,7 +5476,8 @@
     "titulo": "As minas de prata",
     "ano": 1865,
     "descobertoEm": "2026-12-10T22:59:28+00:00",
-    "id": "Internet Archive:c:859:https://archive.org/details/bub_br_1918_00546150"
+    "id": "Internet Archive:c:859:https://archive.org/details/bub_br_1918_00546150",
+    "identificador": "bub_br_1918_00546150"
   },
   {
     "fonte": "Internet Archive",
@@ -5301,7 +5489,8 @@
     "titulo": "Cinco minutos",
     "ano": 1899,
     "descobertoEm": "2026-12-10T22:59:44+00:00",
-    "id": "Internet Archive:c:866:https://archive.org/details/iracemacincominu0000alen"
+    "id": "Internet Archive:c:866:https://archive.org/details/iracemacincominu0000alen",
+    "identificador": "iracemacincominu0000alen"
   },
   {
     "fonte": "Internet Archive",
@@ -5313,7 +5502,8 @@
     "titulo": "Cinco minutos",
     "ano": 1899,
     "descobertoEm": "2026-12-10T22:59:44+00:00",
-    "id": "Internet Archive:c:866:https://archive.org/details/cinco-minutos"
+    "id": "Internet Archive:c:866:https://archive.org/details/cinco-minutos",
+    "identificador": "cinco-minutos"
   },
   {
     "fonte": "Internet Archive",
@@ -5325,7 +5515,8 @@
     "titulo": "Cinco minutos",
     "ano": 1899,
     "descobertoEm": "2026-12-10T22:59:44+00:00",
-    "id": "Internet Archive:c:866:https://archive.org/details/cincominutos44540gut"
+    "id": "Internet Archive:c:866:https://archive.org/details/cincominutos44540gut",
+    "identificador": "cincominutos44540gut"
   },
   {
     "fonte": "Internet Archive",
@@ -5337,7 +5528,8 @@
     "titulo": "Cinco minutos",
     "ano": 1899,
     "descobertoEm": "2026-12-10T22:59:44+00:00",
-    "id": "Internet Archive:c:866:https://archive.org/details/cinco_minutos_vcf_librivox"
+    "id": "Internet Archive:c:866:https://archive.org/details/cinco_minutos_vcf_librivox",
+    "identificador": "cinco_minutos_vcf_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -5349,7 +5541,8 @@
     "titulo": "Cinco minutos",
     "ano": 1899,
     "descobertoEm": "2026-12-10T22:59:44+00:00",
-    "id": "Internet Archive:c:866:https://archive.org/details/bub_br_1918_00176000"
+    "id": "Internet Archive:c:866:https://archive.org/details/bub_br_1918_00176000",
+    "identificador": "bub_br_1918_00176000"
   },
   {
     "fonte": "Internet Archive",
@@ -5361,7 +5554,8 @@
     "titulo": "Cinco minutos",
     "ano": 1924,
     "descobertoEm": "2026-12-10T22:59:47+00:00",
-    "id": "Internet Archive:c:867:https://archive.org/details/iracemacincominu0000alen"
+    "id": "Internet Archive:c:867:https://archive.org/details/iracemacincominu0000alen",
+    "identificador": "iracemacincominu0000alen"
   },
   {
     "fonte": "Internet Archive",
@@ -5373,7 +5567,8 @@
     "titulo": "Cinco minutos",
     "ano": 1924,
     "descobertoEm": "2026-12-10T22:59:47+00:00",
-    "id": "Internet Archive:c:867:https://archive.org/details/cinco-minutos"
+    "id": "Internet Archive:c:867:https://archive.org/details/cinco-minutos",
+    "identificador": "cinco-minutos"
   },
   {
     "fonte": "Internet Archive",
@@ -5385,7 +5580,8 @@
     "titulo": "Cinco minutos",
     "ano": 1924,
     "descobertoEm": "2026-12-10T22:59:47+00:00",
-    "id": "Internet Archive:c:867:https://archive.org/details/cincominutos44540gut"
+    "id": "Internet Archive:c:867:https://archive.org/details/cincominutos44540gut",
+    "identificador": "cincominutos44540gut"
   },
   {
     "fonte": "Internet Archive",
@@ -5397,7 +5593,8 @@
     "titulo": "Cinco minutos",
     "ano": 1924,
     "descobertoEm": "2026-12-10T22:59:47+00:00",
-    "id": "Internet Archive:c:867:https://archive.org/details/cinco_minutos_vcf_librivox"
+    "id": "Internet Archive:c:867:https://archive.org/details/cinco_minutos_vcf_librivox",
+    "identificador": "cinco_minutos_vcf_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -5409,7 +5606,8 @@
     "titulo": "Cinco minutos",
     "ano": 1924,
     "descobertoEm": "2026-12-10T22:59:47+00:00",
-    "id": "Internet Archive:c:867:https://archive.org/details/bub_br_1918_00176000"
+    "id": "Internet Archive:c:867:https://archive.org/details/bub_br_1918_00176000",
+    "identificador": "bub_br_1918_00176000"
   },
   {
     "fonte": "Vera Nunes Leilões",
@@ -5457,7 +5655,8 @@
     "titulo": "Diva",
     "ano": 1891,
     "descobertoEm": "2026-12-10T22:59:57+00:00",
-    "id": "Internet Archive:c:871:https://archive.org/details/3171505"
+    "id": "Internet Archive:c:871:https://archive.org/details/3171505",
+    "identificador": "3171505"
   },
   {
     "fonte": "Internet Archive",
@@ -5469,7 +5668,8 @@
     "titulo": "Diva",
     "ano": 1891,
     "descobertoEm": "2026-12-10T22:59:57+00:00",
-    "id": "Internet Archive:c:871:https://archive.org/details/diva_20250306"
+    "id": "Internet Archive:c:871:https://archive.org/details/diva_20250306",
+    "identificador": "diva_20250306"
   },
   {
     "fonte": "Internet Archive",
@@ -5481,7 +5681,8 @@
     "titulo": "Diva",
     "ano": 1891,
     "descobertoEm": "2026-12-10T22:59:57+00:00",
-    "id": "Internet Archive:c:871:https://archive.org/details/bub_br_1918_00176600"
+    "id": "Internet Archive:c:871:https://archive.org/details/bub_br_1918_00176600",
+    "identificador": "bub_br_1918_00176600"
   },
   {
     "fonte": "Internet Archive",
@@ -5493,7 +5694,8 @@
     "titulo": "Diva",
     "ano": 1891,
     "descobertoEm": "2026-12-10T22:59:57+00:00",
-    "id": "Internet Archive:c:871:https://archive.org/details/diva_1312_librivox"
+    "id": "Internet Archive:c:871:https://archive.org/details/diva_1312_librivox",
+    "identificador": "diva_1312_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -5505,7 +5707,8 @@
     "titulo": "Encarnação",
     "ano": 1893,
     "descobertoEm": "2026-12-10T23:00:07+00:00",
-    "id": "Internet Archive:c:874:https://archive.org/details/bub_br_1918_00176900"
+    "id": "Internet Archive:c:874:https://archive.org/details/bub_br_1918_00176900",
+    "identificador": "bub_br_1918_00176900"
   },
   {
     "fonte": "Internet Archive",
@@ -5517,7 +5720,8 @@
     "titulo": "Iracema",
     "ano": 1907,
     "descobertoEm": "2026-12-10T23:00:17+00:00",
-    "id": "Internet Archive:c:879:https://archive.org/details/iracema-jose-de-alencar-audiobook-pt-br"
+    "id": "Internet Archive:c:879:https://archive.org/details/iracema-jose-de-alencar-audiobook-pt-br",
+    "identificador": "iracema-jose-de-alencar-audiobook-pt-br"
   },
   {
     "fonte": "Internet Archive",
@@ -5529,7 +5733,8 @@
     "titulo": "Iracema",
     "ano": 1907,
     "descobertoEm": "2026-12-10T23:00:17+00:00",
-    "id": "Internet Archive:c:879:https://archive.org/details/iracema_202503"
+    "id": "Internet Archive:c:879:https://archive.org/details/iracema_202503",
+    "identificador": "iracema_202503"
   },
   {
     "fonte": "Internet Archive",
@@ -5541,7 +5746,8 @@
     "titulo": "Iracema",
     "ano": 1907,
     "descobertoEm": "2026-12-10T23:00:17+00:00",
-    "id": "Internet Archive:c:879:https://archive.org/details/iracemacincominu0000alen"
+    "id": "Internet Archive:c:879:https://archive.org/details/iracemacincominu0000alen",
+    "identificador": "iracemacincominu0000alen"
   },
   {
     "fonte": "Internet Archive",
@@ -5553,7 +5759,8 @@
     "titulo": "Iracema",
     "ano": 1907,
     "descobertoEm": "2026-12-10T23:00:17+00:00",
-    "id": "Internet Archive:c:879:https://archive.org/details/iracema-jose-de-alencar-original-lusolivros"
+    "id": "Internet Archive:c:879:https://archive.org/details/iracema-jose-de-alencar-original-lusolivros",
+    "identificador": "iracema-jose-de-alencar-original-lusolivros"
   },
   {
     "fonte": "Internet Archive",
@@ -5565,7 +5772,8 @@
     "titulo": "Iracema",
     "ano": 1907,
     "descobertoEm": "2026-12-10T23:00:17+00:00",
-    "id": "Internet Archive:c:879:https://archive.org/details/iramahoneylipsle0000alen"
+    "id": "Internet Archive:c:879:https://archive.org/details/iramahoneylipsle0000alen",
+    "identificador": "iramahoneylipsle0000alen"
   },
   {
     "fonte": "Internet Archive",
@@ -5577,7 +5785,8 @@
     "titulo": "Lucíola",
     "ano": 1895,
     "descobertoEm": "2026-12-10T23:00:30+00:00",
-    "id": "Internet Archive:c:884:https://archive.org/details/bub_br_1918_00179700"
+    "id": "Internet Archive:c:884:https://archive.org/details/bub_br_1918_00179700",
+    "identificador": "bub_br_1918_00179700"
   },
   {
     "fonte": "Internet Archive",
@@ -5589,7 +5798,8 @@
     "titulo": "Lucíola",
     "ano": 1895,
     "descobertoEm": "2026-12-10T23:00:30+00:00",
-    "id": "Internet Archive:c:884:https://archive.org/details/luciola_2206_librivox"
+    "id": "Internet Archive:c:884:https://archive.org/details/luciola_2206_librivox",
+    "identificador": "luciola_2206_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -5601,7 +5811,8 @@
     "titulo": "Lucíola",
     "ano": 1895,
     "descobertoEm": "2026-12-10T23:00:30+00:00",
-    "id": "Internet Archive:c:884:https://archive.org/details/isbn_9788520929445"
+    "id": "Internet Archive:c:884:https://archive.org/details/isbn_9788520929445",
+    "identificador": "isbn_9788520929445"
   },
   {
     "fonte": "Internet Archive",
@@ -5613,7 +5824,8 @@
     "titulo": "Lucíola",
     "ano": 1895,
     "descobertoEm": "2026-12-10T23:00:30+00:00",
-    "id": "Internet Archive:c:884:https://archive.org/details/livro-luciola"
+    "id": "Internet Archive:c:884:https://archive.org/details/livro-luciola",
+    "identificador": "livro-luciola"
   },
   {
     "fonte": "Internet Archive",
@@ -5625,7 +5837,8 @@
     "titulo": "Lucíola",
     "ano": 1872,
     "descobertoEm": "2026-12-10T23:00:34+00:00",
-    "id": "Internet Archive:c:885:https://archive.org/details/bub_br_1918_00179700"
+    "id": "Internet Archive:c:885:https://archive.org/details/bub_br_1918_00179700",
+    "identificador": "bub_br_1918_00179700"
   },
   {
     "fonte": "Internet Archive",
@@ -5637,7 +5850,8 @@
     "titulo": "Lucíola",
     "ano": 1872,
     "descobertoEm": "2026-12-10T23:00:34+00:00",
-    "id": "Internet Archive:c:885:https://archive.org/details/luciola_2206_librivox"
+    "id": "Internet Archive:c:885:https://archive.org/details/luciola_2206_librivox",
+    "identificador": "luciola_2206_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -5649,7 +5863,8 @@
     "titulo": "Lucíola",
     "ano": 1872,
     "descobertoEm": "2026-12-10T23:00:34+00:00",
-    "id": "Internet Archive:c:885:https://archive.org/details/isbn_9788520929445"
+    "id": "Internet Archive:c:885:https://archive.org/details/isbn_9788520929445",
+    "identificador": "isbn_9788520929445"
   },
   {
     "fonte": "Internet Archive",
@@ -5661,7 +5876,8 @@
     "titulo": "Lucíola",
     "ano": 1872,
     "descobertoEm": "2026-12-10T23:00:34+00:00",
-    "id": "Internet Archive:c:885:https://archive.org/details/livro-luciola"
+    "id": "Internet Archive:c:885:https://archive.org/details/livro-luciola",
+    "identificador": "livro-luciola"
   },
   {
     "fonte": "Vera Nunes Leilões",
@@ -5697,7 +5913,8 @@
     "titulo": "O gaúcho",
     "ano": 1870,
     "descobertoEm": "2026-12-10T23:00:47+00:00",
-    "id": "Internet Archive:c:891:https://archive.org/details/o-gaucho"
+    "id": "Internet Archive:c:891:https://archive.org/details/o-gaucho",
+    "identificador": "o-gaucho"
   },
   {
     "fonte": "Internet Archive",
@@ -5709,7 +5926,8 @@
     "titulo": "O gaúcho",
     "ano": 1870,
     "descobertoEm": "2026-12-10T23:00:47+00:00",
-    "id": "Internet Archive:c:891:https://archive.org/details/ogachoromanceb01alenuoft"
+    "id": "Internet Archive:c:891:https://archive.org/details/ogachoromanceb01alenuoft",
+    "identificador": "ogachoromanceb01alenuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -5721,7 +5939,8 @@
     "titulo": "O gaúcho",
     "ano": 1870,
     "descobertoEm": "2026-12-10T23:00:47+00:00",
-    "id": "Internet Archive:c:891:https://archive.org/details/bub_br_1918_00177320"
+    "id": "Internet Archive:c:891:https://archive.org/details/bub_br_1918_00177320",
+    "identificador": "bub_br_1918_00177320"
   },
   {
     "fonte": "Internet Archive",
@@ -5733,7 +5952,8 @@
     "titulo": "O gaúcho",
     "ano": 1870,
     "descobertoEm": "2026-12-10T23:00:47+00:00",
-    "id": "Internet Archive:c:891:https://archive.org/details/ogachoromanceb02alenuoft"
+    "id": "Internet Archive:c:891:https://archive.org/details/ogachoromanceb02alenuoft",
+    "identificador": "ogachoromanceb02alenuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -5745,7 +5965,8 @@
     "titulo": "O gaúcho",
     "ano": 1870,
     "descobertoEm": "2026-12-10T23:00:47+00:00",
-    "id": "Internet Archive:c:891:https://archive.org/details/bub_br_1918_00177310"
+    "id": "Internet Archive:c:891:https://archive.org/details/bub_br_1918_00177310",
+    "identificador": "bub_br_1918_00177310"
   },
   {
     "fonte": "Espaço Sebo Nas Canelas",
@@ -5769,7 +5990,8 @@
     "titulo": "O gaúcho",
     "ano": 1946,
     "descobertoEm": "2026-12-10T23:00:50+00:00",
-    "id": "Internet Archive:c:892:https://archive.org/details/o-gaucho"
+    "id": "Internet Archive:c:892:https://archive.org/details/o-gaucho",
+    "identificador": "o-gaucho"
   },
   {
     "fonte": "Internet Archive",
@@ -5781,7 +6003,8 @@
     "titulo": "O gaúcho",
     "ano": 1946,
     "descobertoEm": "2026-12-10T23:00:50+00:00",
-    "id": "Internet Archive:c:892:https://archive.org/details/ogachoromanceb01alenuoft"
+    "id": "Internet Archive:c:892:https://archive.org/details/ogachoromanceb01alenuoft",
+    "identificador": "ogachoromanceb01alenuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -5793,7 +6016,8 @@
     "titulo": "O gaúcho",
     "ano": 1946,
     "descobertoEm": "2026-12-10T23:00:50+00:00",
-    "id": "Internet Archive:c:892:https://archive.org/details/bub_br_1918_00177320"
+    "id": "Internet Archive:c:892:https://archive.org/details/bub_br_1918_00177320",
+    "identificador": "bub_br_1918_00177320"
   },
   {
     "fonte": "Internet Archive",
@@ -5805,7 +6029,8 @@
     "titulo": "O gaúcho",
     "ano": 1946,
     "descobertoEm": "2026-12-10T23:00:50+00:00",
-    "id": "Internet Archive:c:892:https://archive.org/details/ogachoromanceb02alenuoft"
+    "id": "Internet Archive:c:892:https://archive.org/details/ogachoromanceb02alenuoft",
+    "identificador": "ogachoromanceb02alenuoft"
   },
   {
     "fonte": "Internet Archive",
@@ -5817,7 +6042,8 @@
     "titulo": "O gaúcho",
     "ano": 1946,
     "descobertoEm": "2026-12-10T23:00:50+00:00",
-    "id": "Internet Archive:c:892:https://archive.org/details/bub_br_1918_00177310"
+    "id": "Internet Archive:c:892:https://archive.org/details/bub_br_1918_00177310",
+    "identificador": "bub_br_1918_00177310"
   },
   {
     "fonte": "Internet Archive",
@@ -5829,7 +6055,8 @@
     "titulo": "O Jesuíta",
     "ano": 1875,
     "descobertoEm": "2026-12-10T23:01:03+00:00",
-    "id": "Internet Archive:c:898:https://archive.org/details/bub_br_1918_00179500"
+    "id": "Internet Archive:c:898:https://archive.org/details/bub_br_1918_00179500",
+    "identificador": "bub_br_1918_00179500"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -5853,7 +6080,8 @@
     "titulo": "O sertanejo",
     "ano": 1875,
     "descobertoEm": "2026-12-10T23:01:09+00:00",
-    "id": "Internet Archive:c:901:https://archive.org/details/bub_br_1918_00181510"
+    "id": "Internet Archive:c:901:https://archive.org/details/bub_br_1918_00181510",
+    "identificador": "bub_br_1918_00181510"
   },
   {
     "fonte": "Internet Archive",
@@ -5865,7 +6093,8 @@
     "titulo": "O sertanejo",
     "ano": 1875,
     "descobertoEm": "2026-12-10T23:01:09+00:00",
-    "id": "Internet Archive:c:901:https://archive.org/details/o-sertanejo"
+    "id": "Internet Archive:c:901:https://archive.org/details/o-sertanejo",
+    "identificador": "o-sertanejo"
   },
   {
     "fonte": "Internet Archive",
@@ -5877,7 +6106,8 @@
     "titulo": "O sertanejo",
     "ano": 1875,
     "descobertoEm": "2026-12-10T23:01:09+00:00",
-    "id": "Internet Archive:c:901:https://archive.org/details/bub_br_1918_00181520"
+    "id": "Internet Archive:c:901:https://archive.org/details/bub_br_1918_00181520",
+    "identificador": "bub_br_1918_00181520"
   },
   {
     "fonte": "Alberto Lopes - Leiloeiro Público",
@@ -5901,7 +6131,8 @@
     "titulo": "O tronco do ipê",
     "ano": 1871,
     "descobertoEm": "2026-12-10T23:01:16+00:00",
-    "id": "Internet Archive:c:904:https://archive.org/details/bub_br_1918_00015910"
+    "id": "Internet Archive:c:904:https://archive.org/details/bub_br_1918_00015910",
+    "identificador": "bub_br_1918_00015910"
   },
   {
     "fonte": "Internet Archive",
@@ -5913,7 +6144,8 @@
     "titulo": "O tronco do ipê",
     "ano": 1871,
     "descobertoEm": "2026-12-10T23:01:16+00:00",
-    "id": "Internet Archive:c:904:https://archive.org/details/bub_br_1918_00015920"
+    "id": "Internet Archive:c:904:https://archive.org/details/bub_br_1918_00015920",
+    "identificador": "bub_br_1918_00015920"
   },
   {
     "fonte": "Letra Viva Leilões",
@@ -5949,7 +6181,8 @@
     "titulo": "Sonhos d’ouro",
     "ano": 1872,
     "descobertoEm": "2026-12-10T23:01:30+00:00",
-    "id": "Internet Archive:c:911:https://archive.org/details/bub_br_1918_00015520"
+    "id": "Internet Archive:c:911:https://archive.org/details/bub_br_1918_00015520",
+    "identificador": "bub_br_1918_00015520"
   },
   {
     "fonte": "Internet Archive",
@@ -5961,7 +6194,8 @@
     "titulo": "Sonhos d’ouro",
     "ano": 1872,
     "descobertoEm": "2026-12-10T23:01:30+00:00",
-    "id": "Internet Archive:c:911:https://archive.org/details/bub_br_1918_00015510"
+    "id": "Internet Archive:c:911:https://archive.org/details/bub_br_1918_00015510",
+    "identificador": "bub_br_1918_00015510"
   },
   {
     "fonte": "Internet Archive",
@@ -5973,7 +6207,8 @@
     "titulo": "Sonhos d’ouro",
     "ano": 1872,
     "descobertoEm": "2026-12-10T23:01:30+00:00",
-    "id": "Internet Archive:c:911:https://archive.org/details/sonhosdoro"
+    "id": "Internet Archive:c:911:https://archive.org/details/sonhosdoro",
+    "identificador": "sonhosdoro"
   },
   {
     "fonte": "Espaço Sebo Nas Canelas",
@@ -6009,7 +6244,8 @@
     "titulo": "Til",
     "ano": 1872,
     "descobertoEm": "2026-12-10T23:01:37+00:00",
-    "id": "Internet Archive:c:913:https://archive.org/details/bub_br_1918_00015820"
+    "id": "Internet Archive:c:913:https://archive.org/details/bub_br_1918_00015820",
+    "identificador": "bub_br_1918_00015820"
   },
   {
     "fonte": "Internet Archive",
@@ -6021,7 +6257,8 @@
     "titulo": "Til",
     "ano": 1872,
     "descobertoEm": "2026-12-10T23:01:37+00:00",
-    "id": "Internet Archive:c:913:https://archive.org/details/bub_br_1918_00015810"
+    "id": "Internet Archive:c:913:https://archive.org/details/bub_br_1918_00015810",
+    "identificador": "bub_br_1918_00015810"
   },
   {
     "fonte": "Letra Viva Leilões",
@@ -6045,7 +6282,8 @@
     "titulo": "Ubirajara",
     "ano": 1875,
     "descobertoEm": "2026-12-10T23:01:41+00:00",
-    "id": "Internet Archive:c:914:https://archive.org/details/ubirajaralendatu38496gut"
+    "id": "Internet Archive:c:914:https://archive.org/details/ubirajaralendatu38496gut",
+    "identificador": "ubirajaralendatu38496gut"
   },
   {
     "fonte": "Internet Archive",
@@ -6057,7 +6295,8 @@
     "titulo": "Ubirajara",
     "ano": 1875,
     "descobertoEm": "2026-12-10T23:01:41+00:00",
-    "id": "Internet Archive:c:914:https://archive.org/details/3175313"
+    "id": "Internet Archive:c:914:https://archive.org/details/3175313",
+    "identificador": "3175313"
   },
   {
     "fonte": "Internet Archive",
@@ -6069,7 +6308,8 @@
     "titulo": "Ubirajara",
     "ano": 1875,
     "descobertoEm": "2026-12-10T23:01:41+00:00",
-    "id": "Internet Archive:c:914:https://archive.org/details/ubirajaralendatu00alen"
+    "id": "Internet Archive:c:914:https://archive.org/details/ubirajaralendatu00alen",
+    "identificador": "ubirajaralendatu00alen"
   },
   {
     "fonte": "Internet Archive",
@@ -6081,7 +6321,8 @@
     "titulo": "Ubirajara",
     "ano": 1875,
     "descobertoEm": "2026-12-10T23:01:41+00:00",
-    "id": "Internet Archive:c:914:https://archive.org/details/Ubirajara"
+    "id": "Internet Archive:c:914:https://archive.org/details/Ubirajara",
+    "identificador": "Ubirajara"
   },
   {
     "fonte": "Internet Archive",
@@ -6093,7 +6334,8 @@
     "titulo": "Ubirajara",
     "ano": 1875,
     "descobertoEm": "2026-12-10T23:01:41+00:00",
-    "id": "Internet Archive:c:914:https://archive.org/details/DELTA53704FA"
+    "id": "Internet Archive:c:914:https://archive.org/details/DELTA53704FA",
+    "identificador": "DELTA53704FA"
   },
   {
     "fonte": "Letra Viva Leilões",
@@ -6117,7 +6359,8 @@
     "titulo": "Ubirajara",
     "ano": 1874,
     "descobertoEm": "2026-12-10T23:01:44+00:00",
-    "id": "Internet Archive:c:915:https://archive.org/details/ubirajaralendatu38496gut"
+    "id": "Internet Archive:c:915:https://archive.org/details/ubirajaralendatu38496gut",
+    "identificador": "ubirajaralendatu38496gut"
   },
   {
     "fonte": "Internet Archive",
@@ -6129,7 +6372,8 @@
     "titulo": "Ubirajara",
     "ano": 1874,
     "descobertoEm": "2026-12-10T23:01:44+00:00",
-    "id": "Internet Archive:c:915:https://archive.org/details/3175313"
+    "id": "Internet Archive:c:915:https://archive.org/details/3175313",
+    "identificador": "3175313"
   },
   {
     "fonte": "Internet Archive",
@@ -6141,7 +6385,8 @@
     "titulo": "Ubirajara",
     "ano": 1874,
     "descobertoEm": "2026-12-10T23:01:44+00:00",
-    "id": "Internet Archive:c:915:https://archive.org/details/ubirajaralendatu00alen"
+    "id": "Internet Archive:c:915:https://archive.org/details/ubirajaralendatu00alen",
+    "identificador": "ubirajaralendatu00alen"
   },
   {
     "fonte": "Internet Archive",
@@ -6153,7 +6398,8 @@
     "titulo": "Ubirajara",
     "ano": 1874,
     "descobertoEm": "2026-12-10T23:01:44+00:00",
-    "id": "Internet Archive:c:915:https://archive.org/details/Ubirajara"
+    "id": "Internet Archive:c:915:https://archive.org/details/Ubirajara",
+    "identificador": "Ubirajara"
   },
   {
     "fonte": "Internet Archive",
@@ -6165,7 +6411,8 @@
     "titulo": "Ubirajara",
     "ano": 1874,
     "descobertoEm": "2026-12-10T23:01:44+00:00",
-    "id": "Internet Archive:c:915:https://archive.org/details/DELTA53704FA"
+    "id": "Internet Archive:c:915:https://archive.org/details/DELTA53704FA",
+    "identificador": "DELTA53704FA"
   },
   {
     "fonte": "Felix Conrado - Leiloeiro Oficial",
@@ -6189,7 +6436,8 @@
     "titulo": "A pesca na Amazônia",
     "ano": 1895,
     "descobertoEm": "2026-12-10T23:01:57+00:00",
-    "id": "Internet Archive:c:929:https://archive.org/details/pescanaAmazonia00Veri"
+    "id": "Internet Archive:c:929:https://archive.org/details/pescanaAmazonia00Veri",
+    "identificador": "pescanaAmazonia00Veri"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -6345,7 +6593,8 @@
     "titulo": "História da literatura brasileira",
     "ano": 1916,
     "descobertoEm": "2026-12-10T23:02:13+00:00",
-    "id": "Internet Archive:c:937:https://archive.org/details/historiadalitera0000jose_c3j2"
+    "id": "Internet Archive:c:937:https://archive.org/details/historiadalitera0000jose_c3j2",
+    "identificador": "historiadalitera0000jose_c3j2"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -6429,7 +6678,8 @@
     "titulo": "A Silveirinha",
     "ano": 1914,
     "descobertoEm": "2026-12-10T23:02:43+00:00",
-    "id": "Internet Archive:c:952:https://archive.org/details/silveirinhacroni0000juli"
+    "id": "Internet Archive:c:952:https://archive.org/details/silveirinhacroni0000juli",
+    "identificador": "silveirinhacroni0000juli"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -6525,7 +6775,8 @@
     "titulo": "A Semana",
     "ano": 1910,
     "descobertoEm": "2026-12-10T23:05:34+00:00",
-    "id": "Internet Archive:c:1075:https://archive.org/details/semana0002mach"
+    "id": "Internet Archive:c:1075:https://archive.org/details/semana0002mach",
+    "identificador": "semana0002mach"
   },
   {
     "fonte": "Internet Archive",
@@ -6537,7 +6788,8 @@
     "titulo": "A Semana",
     "ano": 1910,
     "descobertoEm": "2026-12-10T23:05:34+00:00",
-    "id": "Internet Archive:c:1075:https://archive.org/details/semana0001mach"
+    "id": "Internet Archive:c:1075:https://archive.org/details/semana0001mach",
+    "identificador": "semana0001mach"
   },
   {
     "fonte": "Internet Archive",
@@ -6549,7 +6801,8 @@
     "titulo": "A Semana",
     "ano": 1910,
     "descobertoEm": "2026-12-10T23:05:34+00:00",
-    "id": "Internet Archive:c:1075:https://archive.org/details/aSemanaMachado"
+    "id": "Internet Archive:c:1075:https://archive.org/details/aSemanaMachado",
+    "identificador": "aSemanaMachado"
   },
   {
     "fonte": "Internet Archive",
@@ -6561,7 +6814,8 @@
     "titulo": "A Semana",
     "ano": 1910,
     "descobertoEm": "2026-12-10T23:05:34+00:00",
-    "id": "Internet Archive:c:1075:https://archive.org/details/garrettMachado"
+    "id": "Internet Archive:c:1075:https://archive.org/details/garrettMachado",
+    "identificador": "garrettMachado"
   },
   {
     "fonte": "Avenida Leilões - Livreiro Antiquário",
@@ -6585,7 +6839,8 @@
     "titulo": "Americanas",
     "ano": 1875,
     "descobertoEm": "2026-12-10T23:05:41+00:00",
-    "id": "Internet Archive:c:1077:https://archive.org/details/poesiascompleta00assigoog"
+    "id": "Internet Archive:c:1077:https://archive.org/details/poesiascompleta00assigoog",
+    "identificador": "poesiascompleta00assigoog"
   },
   {
     "fonte": "Internet Archive",
@@ -6597,7 +6852,8 @@
     "titulo": "Americanas",
     "ano": 1875,
     "descobertoEm": "2026-12-10T23:05:41+00:00",
-    "id": "Internet Archive:c:1077:https://archive.org/details/americanasMachado"
+    "id": "Internet Archive:c:1077:https://archive.org/details/americanasMachado",
+    "identificador": "americanasMachado"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -6681,7 +6937,8 @@
     "titulo": "Casa velha",
     "ano": 1944,
     "descobertoEm": "2026-12-10T23:05:44+00:00",
-    "id": "Internet Archive:c:1078:https://archive.org/details/casa-velha"
+    "id": "Internet Archive:c:1078:https://archive.org/details/casa-velha",
+    "identificador": "casa-velha"
   },
   {
     "fonte": "Internet Archive",
@@ -6693,7 +6950,8 @@
     "titulo": "Casa velha",
     "ano": 1944,
     "descobertoEm": "2026-12-10T23:05:44+00:00",
-    "id": "Internet Archive:c:1078:https://archive.org/details/reliquiasCasaVelha"
+    "id": "Internet Archive:c:1078:https://archive.org/details/reliquiasCasaVelha",
+    "identificador": "reliquiasCasaVelha"
   },
   {
     "fonte": "Internet Archive",
@@ -6705,7 +6963,8 @@
     "titulo": "Casa velha",
     "ano": 1944,
     "descobertoEm": "2026-12-10T23:05:44+00:00",
-    "id": "Internet Archive:c:1078:https://archive.org/details/casavelhaoldhous0000mach"
+    "id": "Internet Archive:c:1078:https://archive.org/details/casavelhaoldhous0000mach",
+    "identificador": "casavelhaoldhous0000mach"
   },
   {
     "fonte": "Internet Archive",
@@ -6717,7 +6976,8 @@
     "titulo": "Casa velha",
     "ano": 1944,
     "descobertoEm": "2026-12-10T23:05:44+00:00",
-    "id": "Internet Archive:c:1078:https://archive.org/details/casavelha_1504_librivox"
+    "id": "Internet Archive:c:1078:https://archive.org/details/casavelha_1504_librivox",
+    "identificador": "casavelha_1504_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -6729,7 +6989,8 @@
     "titulo": "Casa velha",
     "ano": 1944,
     "descobertoEm": "2026-12-10T23:05:44+00:00",
-    "id": "Internet Archive:c:1078:https://archive.org/details/reliquias-de-casa-velha"
+    "id": "Internet Archive:c:1078:https://archive.org/details/reliquias-de-casa-velha",
+    "identificador": "reliquias-de-casa-velha"
   },
   {
     "fonte": "Letra Viva Leilões",
@@ -6753,7 +7014,8 @@
     "titulo": "Contos fluminenses",
     "ano": 1870,
     "descobertoEm": "2026-12-10T23:05:51+00:00",
-    "id": "Internet Archive:c:1080:https://archive.org/details/contosfluminense0001mach"
+    "id": "Internet Archive:c:1080:https://archive.org/details/contosfluminense0001mach",
+    "identificador": "contosfluminense0001mach"
   },
   {
     "fonte": "Internet Archive",
@@ -6765,7 +7027,8 @@
     "titulo": "Contos fluminenses",
     "ano": 1870,
     "descobertoEm": "2026-12-10T23:05:51+00:00",
-    "id": "Internet Archive:c:1080:https://archive.org/details/contos_fluminenses_1202_librivox"
+    "id": "Internet Archive:c:1080:https://archive.org/details/contos_fluminenses_1202_librivox",
+    "identificador": "contos_fluminenses_1202_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -6777,7 +7040,8 @@
     "titulo": "Contos fluminenses",
     "ano": 1870,
     "descobertoEm": "2026-12-10T23:05:51+00:00",
-    "id": "Internet Archive:c:1080:https://archive.org/details/contosFluminenses"
+    "id": "Internet Archive:c:1080:https://archive.org/details/contosFluminenses",
+    "identificador": "contosFluminenses"
   },
   {
     "fonte": "Internet Archive",
@@ -6789,7 +7053,8 @@
     "titulo": "Contos fluminenses",
     "ano": 1870,
     "descobertoEm": "2026-12-10T23:05:51+00:00",
-    "id": "Internet Archive:c:1080:https://archive.org/details/contos-fluminenses_202503"
+    "id": "Internet Archive:c:1080:https://archive.org/details/contos-fluminenses_202503",
+    "identificador": "contos-fluminenses_202503"
   },
   {
     "fonte": "Internet Archive",
@@ -6801,7 +7066,8 @@
     "titulo": "Contos fluminenses",
     "ano": 1870,
     "descobertoEm": "2026-12-10T23:05:51+00:00",
-    "id": "Internet Archive:c:1080:https://archive.org/details/contosfluminense0002mach"
+    "id": "Internet Archive:c:1080:https://archive.org/details/contosfluminense0002mach",
+    "identificador": "contosfluminense0002mach"
   },
   {
     "fonte": "Espaço Sebo Nas Canelas",
@@ -6825,7 +7091,8 @@
     "titulo": "Crisálidas",
     "ano": 1864,
     "descobertoEm": "2026-12-10T23:05:54+00:00",
-    "id": "Internet Archive:c:1082:https://archive.org/details/crisalidas"
+    "id": "Internet Archive:c:1082:https://archive.org/details/crisalidas",
+    "identificador": "crisalidas"
   },
   {
     "fonte": "Internet Archive",
@@ -6837,7 +7104,8 @@
     "titulo": "Crisálidas",
     "ano": 1864,
     "descobertoEm": "2026-12-10T23:05:54+00:00",
-    "id": "Internet Archive:c:1082:https://archive.org/details/crisalidas_202503"
+    "id": "Internet Archive:c:1082:https://archive.org/details/crisalidas_202503",
+    "identificador": "crisalidas_202503"
   },
   {
     "fonte": "Espaço Sebo Nas Canelas",
@@ -6861,7 +7129,8 @@
     "titulo": "Crisálidas",
     "ano": 1864,
     "descobertoEm": "2026-12-10T23:05:57+00:00",
-    "id": "Internet Archive:c:1083:https://archive.org/details/crisalidas"
+    "id": "Internet Archive:c:1083:https://archive.org/details/crisalidas",
+    "identificador": "crisalidas"
   },
   {
     "fonte": "Internet Archive",
@@ -6873,7 +7142,8 @@
     "titulo": "Crisálidas",
     "ano": 1864,
     "descobertoEm": "2026-12-10T23:05:57+00:00",
-    "id": "Internet Archive:c:1083:https://archive.org/details/crisalidas_202503"
+    "id": "Internet Archive:c:1083:https://archive.org/details/crisalidas_202503",
+    "identificador": "crisalidas_202503"
   },
   {
     "fonte": "Espaço Rio Brasiliana Leilões",
@@ -6909,7 +7179,8 @@
     "titulo": "Crítica",
     "ano": 1910,
     "descobertoEm": "2026-12-10T23:06:01+00:00",
-    "id": "Internet Archive:c:1084:https://archive.org/details/criticaTeatral"
+    "id": "Internet Archive:c:1084:https://archive.org/details/criticaTeatral",
+    "identificador": "criticaTeatral"
   },
   {
     "fonte": "Internet Archive",
@@ -6921,7 +7192,8 @@
     "titulo": "Crítica",
     "ano": 1910,
     "descobertoEm": "2026-12-10T23:06:01+00:00",
-    "id": "Internet Archive:c:1084:https://archive.org/details/critica-jose-alencar-mae"
+    "id": "Internet Archive:c:1084:https://archive.org/details/critica-jose-alencar-mae",
+    "identificador": "critica-jose-alencar-mae"
   },
   {
     "fonte": "Internet Archive",
@@ -6933,7 +7205,8 @@
     "titulo": "Dom Casmurro",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:06:11+00:00",
-    "id": "Internet Archive:c:1088:https://archive.org/details/domcasmurro0000mach"
+    "id": "Internet Archive:c:1088:https://archive.org/details/domcasmurro0000mach",
+    "identificador": "domcasmurro0000mach"
   },
   {
     "fonte": "Internet Archive",
@@ -6945,7 +7218,8 @@
     "titulo": "Dom Casmurro",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:06:11+00:00",
-    "id": "Internet Archive:c:1088:https://archive.org/details/bwb_C0-BNW-808"
+    "id": "Internet Archive:c:1088:https://archive.org/details/bwb_C0-BNW-808",
+    "identificador": "bwb_C0-BNW-808"
   },
   {
     "fonte": "Internet Archive",
@@ -6957,7 +7231,8 @@
     "titulo": "Dom Casmurro",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:06:11+00:00",
-    "id": "Internet Archive:c:1088:https://archive.org/details/bv00180a"
+    "id": "Internet Archive:c:1088:https://archive.org/details/bv00180a",
+    "identificador": "bv00180a"
   },
   {
     "fonte": "Internet Archive",
@@ -6969,7 +7244,8 @@
     "titulo": "Dom Casmurro",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:06:11+00:00",
-    "id": "Internet Archive:c:1088:https://archive.org/details/dom-casmurro-machado-assis-audiobook-pt-br"
+    "id": "Internet Archive:c:1088:https://archive.org/details/dom-casmurro-machado-assis-audiobook-pt-br",
+    "identificador": "dom-casmurro-machado-assis-audiobook-pt-br"
   },
   {
     "fonte": "Internet Archive",
@@ -6981,7 +7257,8 @@
     "titulo": "Dom Casmurro",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:06:11+00:00",
-    "id": "Internet Archive:c:1088:https://archive.org/details/domcasmurro_1899"
+    "id": "Internet Archive:c:1088:https://archive.org/details/domcasmurro_1899",
+    "identificador": "domcasmurro_1899"
   },
   {
     "fonte": "Internet Archive",
@@ -6993,7 +7270,8 @@
     "titulo": "Falenas",
     "ano": 1870,
     "descobertoEm": "2026-12-10T23:06:14+00:00",
-    "id": "Internet Archive:c:1090:https://archive.org/details/falenas"
+    "id": "Internet Archive:c:1090:https://archive.org/details/falenas",
+    "identificador": "falenas"
   },
   {
     "fonte": "Daniel Chaieb - Leiloeiro Oficial",
@@ -7017,7 +7295,8 @@
     "titulo": "Helena",
     "ano": 1876,
     "descobertoEm": "2026-12-10T23:06:18+00:00",
-    "id": "Internet Archive:c:1091:https://archive.org/details/helena004hel"
+    "id": "Internet Archive:c:1091:https://archive.org/details/helena004hel",
+    "identificador": "helena004hel"
   },
   {
     "fonte": "Internet Archive",
@@ -7029,7 +7308,8 @@
     "titulo": "Helena",
     "ano": 1876,
     "descobertoEm": "2026-12-10T23:06:18+00:00",
-    "id": "Internet Archive:c:1091:https://archive.org/details/helena00mach"
+    "id": "Internet Archive:c:1091:https://archive.org/details/helena00mach",
+    "identificador": "helena00mach"
   },
   {
     "fonte": "Internet Archive",
@@ -7041,7 +7321,8 @@
     "titulo": "Helena",
     "ano": 1876,
     "descobertoEm": "2026-12-10T23:06:18+00:00",
-    "id": "Internet Archive:c:1091:https://archive.org/details/helena_1501_librivox"
+    "id": "Internet Archive:c:1091:https://archive.org/details/helena_1501_librivox",
+    "identificador": "helena_1501_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -7053,7 +7334,8 @@
     "titulo": "Helena",
     "ano": 1876,
     "descobertoEm": "2026-12-10T23:06:18+00:00",
-    "id": "Internet Archive:c:1091:https://archive.org/details/helenaMachado"
+    "id": "Internet Archive:c:1091:https://archive.org/details/helenaMachado",
+    "identificador": "helenaMachado"
   },
   {
     "fonte": "Internet Archive",
@@ -7065,7 +7347,8 @@
     "titulo": "Helena",
     "ano": 1876,
     "descobertoEm": "2026-12-10T23:06:18+00:00",
-    "id": "Internet Archive:c:1091:https://archive.org/details/helena0000unse_k1f2"
+    "id": "Internet Archive:c:1091:https://archive.org/details/helena0000unse_k1f2",
+    "identificador": "helena0000unse_k1f2"
   },
   {
     "fonte": "Daniel Chaieb - Leiloeiro Oficial",
@@ -7089,7 +7372,8 @@
     "titulo": "Helena",
     "ano": 1911,
     "descobertoEm": "2026-12-10T23:06:21+00:00",
-    "id": "Internet Archive:c:1092:https://archive.org/details/helena004hel"
+    "id": "Internet Archive:c:1092:https://archive.org/details/helena004hel",
+    "identificador": "helena004hel"
   },
   {
     "fonte": "Internet Archive",
@@ -7101,7 +7385,8 @@
     "titulo": "Helena",
     "ano": 1911,
     "descobertoEm": "2026-12-10T23:06:21+00:00",
-    "id": "Internet Archive:c:1092:https://archive.org/details/helena00mach"
+    "id": "Internet Archive:c:1092:https://archive.org/details/helena00mach",
+    "identificador": "helena00mach"
   },
   {
     "fonte": "Internet Archive",
@@ -7113,7 +7398,8 @@
     "titulo": "Helena",
     "ano": 1911,
     "descobertoEm": "2026-12-10T23:06:21+00:00",
-    "id": "Internet Archive:c:1092:https://archive.org/details/helena_1501_librivox"
+    "id": "Internet Archive:c:1092:https://archive.org/details/helena_1501_librivox",
+    "identificador": "helena_1501_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -7125,7 +7411,8 @@
     "titulo": "Helena",
     "ano": 1911,
     "descobertoEm": "2026-12-10T23:06:21+00:00",
-    "id": "Internet Archive:c:1092:https://archive.org/details/helenaMachado"
+    "id": "Internet Archive:c:1092:https://archive.org/details/helenaMachado",
+    "identificador": "helenaMachado"
   },
   {
     "fonte": "Internet Archive",
@@ -7137,7 +7424,8 @@
     "titulo": "Helena",
     "ano": 1911,
     "descobertoEm": "2026-12-10T23:06:21+00:00",
-    "id": "Internet Archive:c:1092:https://archive.org/details/helena0000unse_k1f2"
+    "id": "Internet Archive:c:1092:https://archive.org/details/helena0000unse_k1f2",
+    "identificador": "helena0000unse_k1f2"
   },
   {
     "fonte": "Avenida Leilões - Livreiro Antiquário",
@@ -7185,7 +7473,8 @@
     "titulo": "Histórias sem data",
     "ano": 1884,
     "descobertoEm": "2026-12-10T23:06:24+00:00",
-    "id": "Internet Archive:c:1094:https://archive.org/details/historias-sem-data_202503"
+    "id": "Internet Archive:c:1094:https://archive.org/details/historias-sem-data_202503",
+    "identificador": "historias-sem-data_202503"
   },
   {
     "fonte": "Internet Archive",
@@ -7197,7 +7486,8 @@
     "titulo": "Histórias sem data",
     "ano": 1884,
     "descobertoEm": "2026-12-10T23:06:24+00:00",
-    "id": "Internet Archive:c:1094:https://archive.org/details/historiasSemData"
+    "id": "Internet Archive:c:1094:https://archive.org/details/historiasSemData",
+    "identificador": "historiasSemData"
   },
   {
     "fonte": "Internet Archive",
@@ -7209,7 +7499,8 @@
     "titulo": "Histórias sem data",
     "ano": 1884,
     "descobertoEm": "2026-12-10T23:06:24+00:00",
-    "id": "Internet Archive:c:1094:https://archive.org/details/historiassemdata33056gut"
+    "id": "Internet Archive:c:1094:https://archive.org/details/historiassemdata33056gut",
+    "identificador": "historiassemdata33056gut"
   },
   {
     "fonte": "Internet Archive",
@@ -7221,7 +7512,8 @@
     "titulo": "Histórias sem data",
     "ano": 1884,
     "descobertoEm": "2026-12-10T23:06:24+00:00",
-    "id": "Internet Archive:c:1094:https://archive.org/details/historias_sem_data_2108_librivox"
+    "id": "Internet Archive:c:1094:https://archive.org/details/historias_sem_data_2108_librivox",
+    "identificador": "historias_sem_data_2108_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -7233,7 +7525,8 @@
     "titulo": "Histórias sem data",
     "ano": 1884,
     "descobertoEm": "2026-12-10T23:06:24+00:00",
-    "id": "Internet Archive:c:1094:https://archive.org/details/historiassemdata00machuoft"
+    "id": "Internet Archive:c:1094:https://archive.org/details/historiassemdata00machuoft",
+    "identificador": "historiassemdata00machuoft"
   },
   {
     "fonte": "Avenida Leilões - Livreiro Antiquário",
@@ -7281,7 +7574,8 @@
     "titulo": "Iaiá Garcia",
     "ano": 1898,
     "descobertoEm": "2026-12-10T23:06:31+00:00",
-    "id": "Internet Archive:c:1096:https://archive.org/details/bwb_S0-DUI-717"
+    "id": "Internet Archive:c:1096:https://archive.org/details/bwb_S0-DUI-717",
+    "identificador": "bwb_S0-DUI-717"
   },
   {
     "fonte": "Internet Archive",
@@ -7293,7 +7587,8 @@
     "titulo": "Iaiá Garcia",
     "ano": 1898,
     "descobertoEm": "2026-12-10T23:06:31+00:00",
-    "id": "Internet Archive:c:1096:https://archive.org/details/iaia-garcia"
+    "id": "Internet Archive:c:1096:https://archive.org/details/iaia-garcia",
+    "identificador": "iaia-garcia"
   },
   {
     "fonte": "Internet Archive",
@@ -7305,7 +7600,8 @@
     "titulo": "Iaiá Garcia",
     "ano": 1898,
     "descobertoEm": "2026-12-10T23:06:31+00:00",
-    "id": "Internet Archive:c:1096:https://archive.org/details/iaiaGarcia"
+    "id": "Internet Archive:c:1096:https://archive.org/details/iaiaGarcia",
+    "identificador": "iaiaGarcia"
   },
   {
     "fonte": "Internet Archive",
@@ -7317,7 +7613,8 @@
     "titulo": "Iaiá Garcia",
     "ano": 1898,
     "descobertoEm": "2026-12-10T23:06:34+00:00",
-    "id": "Internet Archive:c:1097:https://archive.org/details/bwb_S0-DUI-717"
+    "id": "Internet Archive:c:1097:https://archive.org/details/bwb_S0-DUI-717",
+    "identificador": "bwb_S0-DUI-717"
   },
   {
     "fonte": "Internet Archive",
@@ -7329,7 +7626,8 @@
     "titulo": "Iaiá Garcia",
     "ano": 1898,
     "descobertoEm": "2026-12-10T23:06:34+00:00",
-    "id": "Internet Archive:c:1097:https://archive.org/details/iaia-garcia"
+    "id": "Internet Archive:c:1097:https://archive.org/details/iaia-garcia",
+    "identificador": "iaia-garcia"
   },
   {
     "fonte": "Internet Archive",
@@ -7341,7 +7639,8 @@
     "titulo": "Iaiá Garcia",
     "ano": 1898,
     "descobertoEm": "2026-12-10T23:06:34+00:00",
-    "id": "Internet Archive:c:1097:https://archive.org/details/iaiaGarcia"
+    "id": "Internet Archive:c:1097:https://archive.org/details/iaiaGarcia",
+    "identificador": "iaiaGarcia"
   },
   {
     "fonte": "Internet Archive",
@@ -7353,7 +7652,8 @@
     "titulo": "Memorial de Aires",
     "ano": 1908,
     "descobertoEm": "2026-12-10T23:06:37+00:00",
-    "id": "Internet Archive:c:1099:https://archive.org/details/bwb_P9-EDB-599"
+    "id": "Internet Archive:c:1099:https://archive.org/details/bwb_P9-EDB-599",
+    "identificador": "bwb_P9-EDB-599"
   },
   {
     "fonte": "Internet Archive",
@@ -7365,7 +7665,8 @@
     "titulo": "Memorial de Aires",
     "ano": 1908,
     "descobertoEm": "2026-12-10T23:06:37+00:00",
-    "id": "Internet Archive:c:1099:https://archive.org/details/bwb_S0-DUI-717"
+    "id": "Internet Archive:c:1099:https://archive.org/details/bwb_S0-DUI-717",
+    "identificador": "bwb_S0-DUI-717"
   },
   {
     "fonte": "Internet Archive",
@@ -7377,7 +7678,8 @@
     "titulo": "Memorial de Aires",
     "ano": 1908,
     "descobertoEm": "2026-12-10T23:06:37+00:00",
-    "id": "Internet Archive:c:1099:https://archive.org/details/memorialdeaires0000mach"
+    "id": "Internet Archive:c:1099:https://archive.org/details/memorialdeaires0000mach",
+    "identificador": "memorialdeaires0000mach"
   },
   {
     "fonte": "Internet Archive",
@@ -7389,7 +7691,8 @@
     "titulo": "Memorial de Aires",
     "ano": 1908,
     "descobertoEm": "2026-12-10T23:06:37+00:00",
-    "id": "Internet Archive:c:1099:https://archive.org/details/memorial-de-aires_202503"
+    "id": "Internet Archive:c:1099:https://archive.org/details/memorial-de-aires_202503",
+    "identificador": "memorial-de-aires_202503"
   },
   {
     "fonte": "Internet Archive",
@@ -7401,7 +7704,8 @@
     "titulo": "Memorial de Aires",
     "ano": 1908,
     "descobertoEm": "2026-12-10T23:06:37+00:00",
-    "id": "Internet Archive:c:1099:https://archive.org/details/memorialAires"
+    "id": "Internet Archive:c:1099:https://archive.org/details/memorialAires",
+    "identificador": "memorialAires"
   },
   {
     "fonte": "Internet Archive",
@@ -7413,7 +7717,8 @@
     "titulo": "Memórias póstumas de Brás Cubas",
     "ano": 1893,
     "descobertoEm": "2026-12-10T23:06:44+00:00",
-    "id": "Internet Archive:c:1101:https://archive.org/details/memorias-postumas-de-bras-cubas-original-lusolivros"
+    "id": "Internet Archive:c:1101:https://archive.org/details/memorias-postumas-de-bras-cubas-original-lusolivros",
+    "identificador": "memorias-postumas-de-bras-cubas-original-lusolivros"
   },
   {
     "fonte": "Internet Archive",
@@ -7425,7 +7730,8 @@
     "titulo": "Memórias póstumas de Brás Cubas",
     "ano": 1893,
     "descobertoEm": "2026-12-10T23:06:44+00:00",
-    "id": "Internet Archive:c:1101:https://archive.org/details/memoriasPostumasBrasCubas"
+    "id": "Internet Archive:c:1101:https://archive.org/details/memoriasPostumasBrasCubas",
+    "identificador": "memoriasPostumasBrasCubas"
   },
   {
     "fonte": "Internet Archive",
@@ -7437,7 +7743,8 @@
     "titulo": "Memórias póstumas de Brás Cubas",
     "ano": 1893,
     "descobertoEm": "2026-12-10T23:06:44+00:00",
-    "id": "Internet Archive:c:1101:https://archive.org/details/ASSISMachadoMemriasPPstumasDeBrBsCubas"
+    "id": "Internet Archive:c:1101:https://archive.org/details/ASSISMachadoMemriasPPstumasDeBrBsCubas",
+    "identificador": "ASSISMachadoMemriasPPstumasDeBrBsCubas"
   },
   {
     "fonte": "Internet Archive",
@@ -7449,7 +7756,8 @@
     "titulo": "Memórias póstumas de Brás Cubas",
     "ano": 1893,
     "descobertoEm": "2026-12-10T23:06:44+00:00",
-    "id": "Internet Archive:c:1101:https://archive.org/details/1880-machado-de-assis-memorias-postumas-de-bras-cubas"
+    "id": "Internet Archive:c:1101:https://archive.org/details/1880-machado-de-assis-memorias-postumas-de-bras-cubas",
+    "identificador": "1880-machado-de-assis-memorias-postumas-de-bras-cubas"
   },
   {
     "fonte": "Internet Archive",
@@ -7461,7 +7769,8 @@
     "titulo": "Memórias póstumas de Brás Cubas",
     "ano": 1893,
     "descobertoEm": "2026-12-10T23:06:44+00:00",
-    "id": "Internet Archive:c:1101:https://archive.org/details/MachadoDeAssisMemriasPPstumasDeBrBsCubas"
+    "id": "Internet Archive:c:1101:https://archive.org/details/MachadoDeAssisMemriasPPstumasDeBrBsCubas",
+    "identificador": "MachadoDeAssisMemriasPPstumasDeBrBsCubas"
   },
   {
     "fonte": "Internet Archive",
@@ -7473,7 +7782,8 @@
     "titulo": "Memórias póstumas de Brás Cubas",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:06:47+00:00",
-    "id": "Internet Archive:c:1102:https://archive.org/details/memorias-postumas-de-bras-cubas-original-lusolivros"
+    "id": "Internet Archive:c:1102:https://archive.org/details/memorias-postumas-de-bras-cubas-original-lusolivros",
+    "identificador": "memorias-postumas-de-bras-cubas-original-lusolivros"
   },
   {
     "fonte": "Internet Archive",
@@ -7485,7 +7795,8 @@
     "titulo": "Memórias póstumas de Brás Cubas",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:06:47+00:00",
-    "id": "Internet Archive:c:1102:https://archive.org/details/memoriasPostumasBrasCubas"
+    "id": "Internet Archive:c:1102:https://archive.org/details/memoriasPostumasBrasCubas",
+    "identificador": "memoriasPostumasBrasCubas"
   },
   {
     "fonte": "Internet Archive",
@@ -7497,7 +7808,8 @@
     "titulo": "Memórias póstumas de Brás Cubas",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:06:47+00:00",
-    "id": "Internet Archive:c:1102:https://archive.org/details/ASSISMachadoMemriasPPstumasDeBrBsCubas"
+    "id": "Internet Archive:c:1102:https://archive.org/details/ASSISMachadoMemriasPPstumasDeBrBsCubas",
+    "identificador": "ASSISMachadoMemriasPPstumasDeBrBsCubas"
   },
   {
     "fonte": "Internet Archive",
@@ -7509,7 +7821,8 @@
     "titulo": "Memórias póstumas de Brás Cubas",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:06:47+00:00",
-    "id": "Internet Archive:c:1102:https://archive.org/details/1880-machado-de-assis-memorias-postumas-de-bras-cubas"
+    "id": "Internet Archive:c:1102:https://archive.org/details/1880-machado-de-assis-memorias-postumas-de-bras-cubas",
+    "identificador": "1880-machado-de-assis-memorias-postumas-de-bras-cubas"
   },
   {
     "fonte": "Internet Archive",
@@ -7521,7 +7834,8 @@
     "titulo": "Memórias póstumas de Brás Cubas",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:06:47+00:00",
-    "id": "Internet Archive:c:1102:https://archive.org/details/MachadoDeAssisMemriasPPstumasDeBrBsCubas"
+    "id": "Internet Archive:c:1102:https://archive.org/details/MachadoDeAssisMemriasPPstumasDeBrBsCubas",
+    "identificador": "MachadoDeAssisMemriasPPstumasDeBrBsCubas"
   },
   {
     "fonte": "Letra Viva Leilões",
@@ -7605,7 +7919,8 @@
     "titulo": "Páginas recolhidas",
     "ano": 1900,
     "descobertoEm": "2026-12-10T23:07:00+00:00",
-    "id": "Internet Archive:c:1109:https://archive.org/details/paginasRecolhidas"
+    "id": "Internet Archive:c:1109:https://archive.org/details/paginasRecolhidas",
+    "identificador": "paginasRecolhidas"
   },
   {
     "fonte": "Internet Archive",
@@ -7617,7 +7932,8 @@
     "titulo": "Páginas recolhidas",
     "ano": 1900,
     "descobertoEm": "2026-12-10T23:07:00+00:00",
-    "id": "Internet Archive:c:1109:https://archive.org/details/paginasrecolhidas_1805_librivox"
+    "id": "Internet Archive:c:1109:https://archive.org/details/paginasrecolhidas_1805_librivox",
+    "identificador": "paginasrecolhidas_1805_librivox"
   },
   {
     "fonte": "Leilão de Colecionismo",
@@ -7641,7 +7957,8 @@
     "titulo": "Páginas recolhidas",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:07:03+00:00",
-    "id": "Internet Archive:c:1110:https://archive.org/details/paginasRecolhidas"
+    "id": "Internet Archive:c:1110:https://archive.org/details/paginasRecolhidas",
+    "identificador": "paginasRecolhidas"
   },
   {
     "fonte": "Internet Archive",
@@ -7653,7 +7970,8 @@
     "titulo": "Páginas recolhidas",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:07:03+00:00",
-    "id": "Internet Archive:c:1110:https://archive.org/details/paginasrecolhidas_1805_librivox"
+    "id": "Internet Archive:c:1110:https://archive.org/details/paginasrecolhidas_1805_librivox",
+    "identificador": "paginasrecolhidas_1805_librivox"
   },
   {
     "fonte": "ManiAntiga Leilões",
@@ -7737,7 +8055,8 @@
     "titulo": "Papéis avulsos",
     "ano": 1882,
     "descobertoEm": "2026-12-10T23:07:07+00:00",
-    "id": "Internet Archive:c:1111:https://archive.org/details/papeisavulsos57001gut"
+    "id": "Internet Archive:c:1111:https://archive.org/details/papeisavulsos57001gut",
+    "identificador": "papeisavulsos57001gut"
   },
   {
     "fonte": "Internet Archive",
@@ -7749,7 +8068,8 @@
     "titulo": "Papéis avulsos",
     "ano": 1882,
     "descobertoEm": "2026-12-10T23:07:07+00:00",
-    "id": "Internet Archive:c:1111:https://archive.org/details/papeisAvulsos"
+    "id": "Internet Archive:c:1111:https://archive.org/details/papeisAvulsos",
+    "identificador": "papeisAvulsos"
   },
   {
     "fonte": "Internet Archive",
@@ -7761,7 +8081,8 @@
     "titulo": "Papéis avulsos",
     "ano": 1882,
     "descobertoEm": "2026-12-10T23:07:07+00:00",
-    "id": "Internet Archive:c:1111:https://archive.org/details/papeis_avulsos_2102_librivox"
+    "id": "Internet Archive:c:1111:https://archive.org/details/papeis_avulsos_2102_librivox",
+    "identificador": "papeis_avulsos_2102_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -7773,7 +8094,8 @@
     "titulo": "Papéis avulsos",
     "ano": 1882,
     "descobertoEm": "2026-12-10T23:07:07+00:00",
-    "id": "Internet Archive:c:1111:https://archive.org/details/papeis-avulsos"
+    "id": "Internet Archive:c:1111:https://archive.org/details/papeis-avulsos",
+    "identificador": "papeis-avulsos"
   },
   {
     "fonte": "Avenida Leilões - Livreiro Antiquário",
@@ -7845,7 +8167,8 @@
     "titulo": "Poesias completas",
     "ano": 1901,
     "descobertoEm": "2026-12-10T23:07:10+00:00",
-    "id": "Internet Archive:c:1112:https://archive.org/details/poesiascompleta00assigoog"
+    "id": "Internet Archive:c:1112:https://archive.org/details/poesiascompleta00assigoog",
+    "identificador": "poesiascompleta00assigoog"
   },
   {
     "fonte": "Internet Archive",
@@ -7857,7 +8180,8 @@
     "titulo": "Quincas Borba",
     "ano": 1891,
     "descobertoEm": "2026-12-10T23:07:26+00:00",
-    "id": "Internet Archive:c:1120:https://archive.org/details/quincas-borba"
+    "id": "Internet Archive:c:1120:https://archive.org/details/quincas-borba",
+    "identificador": "quincas-borba"
   },
   {
     "fonte": "Internet Archive",
@@ -7869,7 +8193,8 @@
     "titulo": "Quincas Borba",
     "ano": 1891,
     "descobertoEm": "2026-12-10T23:07:26+00:00",
-    "id": "Internet Archive:c:1120:https://archive.org/details/quincasBorbaMachado"
+    "id": "Internet Archive:c:1120:https://archive.org/details/quincasBorbaMachado",
+    "identificador": "quincasBorbaMachado"
   },
   {
     "fonte": "Internet Archive",
@@ -7881,7 +8206,8 @@
     "titulo": "Quincas Borba",
     "ano": 1891,
     "descobertoEm": "2026-12-10T23:07:26+00:00",
-    "id": "Internet Archive:c:1120:https://archive.org/details/philosopherordog0000mach"
+    "id": "Internet Archive:c:1120:https://archive.org/details/philosopherordog0000mach",
+    "identificador": "philosopherordog0000mach"
   },
   {
     "fonte": "Internet Archive",
@@ -7893,7 +8219,8 @@
     "titulo": "Quincas Borba",
     "ano": 1891,
     "descobertoEm": "2026-12-10T23:07:26+00:00",
-    "id": "Internet Archive:c:1120:https://archive.org/details/quincasborba0000joaq"
+    "id": "Internet Archive:c:1120:https://archive.org/details/quincasborba0000joaq",
+    "identificador": "quincasborba0000joaq"
   },
   {
     "fonte": "Internet Archive",
@@ -7905,7 +8232,8 @@
     "titulo": "Quincas Borba",
     "ano": 1891,
     "descobertoEm": "2026-12-10T23:07:26+00:00",
-    "id": "Internet Archive:c:1120:https://archive.org/details/quincas-borba_202607"
+    "id": "Internet Archive:c:1120:https://archive.org/details/quincas-borba_202607",
+    "identificador": "quincas-borba_202607"
   },
   {
     "fonte": "Internet Archive",
@@ -7917,7 +8245,8 @@
     "titulo": "Quincas Borba",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:07:29+00:00",
-    "id": "Internet Archive:c:1121:https://archive.org/details/quincas-borba"
+    "id": "Internet Archive:c:1121:https://archive.org/details/quincas-borba",
+    "identificador": "quincas-borba"
   },
   {
     "fonte": "Internet Archive",
@@ -7929,7 +8258,8 @@
     "titulo": "Quincas Borba",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:07:29+00:00",
-    "id": "Internet Archive:c:1121:https://archive.org/details/quincasBorbaMachado"
+    "id": "Internet Archive:c:1121:https://archive.org/details/quincasBorbaMachado",
+    "identificador": "quincasBorbaMachado"
   },
   {
     "fonte": "Internet Archive",
@@ -7941,7 +8271,8 @@
     "titulo": "Quincas Borba",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:07:29+00:00",
-    "id": "Internet Archive:c:1121:https://archive.org/details/philosopherordog0000mach"
+    "id": "Internet Archive:c:1121:https://archive.org/details/philosopherordog0000mach",
+    "identificador": "philosopherordog0000mach"
   },
   {
     "fonte": "Internet Archive",
@@ -7953,7 +8284,8 @@
     "titulo": "Quincas Borba",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:07:29+00:00",
-    "id": "Internet Archive:c:1121:https://archive.org/details/quincasborba0000joaq"
+    "id": "Internet Archive:c:1121:https://archive.org/details/quincasborba0000joaq",
+    "identificador": "quincasborba0000joaq"
   },
   {
     "fonte": "Internet Archive",
@@ -7965,7 +8297,8 @@
     "titulo": "Quincas Borba",
     "ano": 1899,
     "descobertoEm": "2026-12-10T23:07:29+00:00",
-    "id": "Internet Archive:c:1121:https://archive.org/details/quincas-borba_202607"
+    "id": "Internet Archive:c:1121:https://archive.org/details/quincas-borba_202607",
+    "identificador": "quincas-borba_202607"
   },
   {
     "fonte": "Cidade dos Leilões",
@@ -8013,7 +8346,8 @@
     "titulo": "Relíquias de casa velha",
     "ano": 1906,
     "descobertoEm": "2026-12-10T23:07:32+00:00",
-    "id": "Internet Archive:c:1122:https://archive.org/details/reliquias_de_casa_velha_2205_librivox"
+    "id": "Internet Archive:c:1122:https://archive.org/details/reliquias_de_casa_velha_2205_librivox",
+    "identificador": "reliquias_de_casa_velha_2205_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -8025,7 +8359,8 @@
     "titulo": "Relíquias de casa velha",
     "ano": 1906,
     "descobertoEm": "2026-12-10T23:07:32+00:00",
-    "id": "Internet Archive:c:1122:https://archive.org/details/reliquiasCasaVelha"
+    "id": "Internet Archive:c:1122:https://archive.org/details/reliquiasCasaVelha",
+    "identificador": "reliquiasCasaVelha"
   },
   {
     "fonte": "Internet Archive",
@@ -8037,7 +8372,8 @@
     "titulo": "Relíquias de casa velha",
     "ano": 1906,
     "descobertoEm": "2026-12-10T23:07:32+00:00",
-    "id": "Internet Archive:c:1122:https://archive.org/details/reliquias-de-casa-velha"
+    "id": "Internet Archive:c:1122:https://archive.org/details/reliquias-de-casa-velha",
+    "identificador": "reliquias-de-casa-velha"
   },
   {
     "fonte": "Internet Archive",
@@ -8049,7 +8385,8 @@
     "titulo": "Ressurreição",
     "ano": 1872,
     "descobertoEm": "2026-12-10T23:07:36+00:00",
-    "id": "Internet Archive:c:1123:https://archive.org/details/ressurreicaoMachado"
+    "id": "Internet Archive:c:1123:https://archive.org/details/ressurreicaoMachado",
+    "identificador": "ressurreicaoMachado"
   },
   {
     "fonte": "Internet Archive",
@@ -8061,7 +8398,8 @@
     "titulo": "Ressurreição",
     "ano": 1872,
     "descobertoEm": "2026-12-10T23:07:36+00:00",
-    "id": "Internet Archive:c:1123:https://archive.org/details/ressurreicao_202503"
+    "id": "Internet Archive:c:1123:https://archive.org/details/ressurreicao_202503",
+    "identificador": "ressurreicao_202503"
   },
   {
     "fonte": "Internet Archive",
@@ -8073,7 +8411,8 @@
     "titulo": "Ressurreição",
     "ano": 1905,
     "descobertoEm": "2026-12-10T23:07:39+00:00",
-    "id": "Internet Archive:c:1124:https://archive.org/details/ressurreicaoMachado"
+    "id": "Internet Archive:c:1124:https://archive.org/details/ressurreicaoMachado",
+    "identificador": "ressurreicaoMachado"
   },
   {
     "fonte": "Internet Archive",
@@ -8085,7 +8424,8 @@
     "titulo": "Ressurreição",
     "ano": 1905,
     "descobertoEm": "2026-12-10T23:07:39+00:00",
-    "id": "Internet Archive:c:1124:https://archive.org/details/ressurreicao_202503"
+    "id": "Internet Archive:c:1124:https://archive.org/details/ressurreicao_202503",
+    "identificador": "ressurreicao_202503"
   },
   {
     "fonte": "Daniel Bastos Leiloeiro Público",
@@ -8121,7 +8461,8 @@
     "titulo": "Várias histórias",
     "ano": 1896,
     "descobertoEm": "2026-12-10T23:07:56+00:00",
-    "id": "Internet Archive:c:1131:https://archive.org/details/variashistorias00assigoog"
+    "id": "Internet Archive:c:1131:https://archive.org/details/variashistorias00assigoog",
+    "identificador": "variashistorias00assigoog"
   },
   {
     "fonte": "Internet Archive",
@@ -8133,7 +8474,8 @@
     "titulo": "Várias histórias",
     "ano": 1896,
     "descobertoEm": "2026-12-10T23:07:56+00:00",
-    "id": "Internet Archive:c:1131:https://archive.org/details/varias_historias_2202_librivox"
+    "id": "Internet Archive:c:1131:https://archive.org/details/varias_historias_2202_librivox",
+    "identificador": "varias_historias_2202_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -8145,7 +8487,8 @@
     "titulo": "Várias histórias",
     "ano": 1896,
     "descobertoEm": "2026-12-10T23:07:56+00:00",
-    "id": "Internet Archive:c:1131:https://archive.org/details/variasHistoriasMachado"
+    "id": "Internet Archive:c:1131:https://archive.org/details/variasHistoriasMachado",
+    "identificador": "variasHistoriasMachado"
   },
   {
     "fonte": "Internet Archive",
@@ -8157,7 +8500,8 @@
     "titulo": "Várias histórias",
     "ano": 1896,
     "descobertoEm": "2026-12-10T23:07:56+00:00",
-    "id": "Internet Archive:c:1131:https://archive.org/details/varias-historias"
+    "id": "Internet Archive:c:1131:https://archive.org/details/varias-historias",
+    "identificador": "varias-historias"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -8241,7 +8585,8 @@
     "titulo": "Em voz alta",
     "ano": 1909,
     "descobertoEm": "2026-12-10T23:08:32+00:00",
-    "id": "Internet Archive:c:1161:https://archive.org/details/3423854"
+    "id": "Internet Archive:c:1161:https://archive.org/details/3423854",
+    "identificador": "3423854"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -8421,7 +8766,8 @@
     "titulo": "O silêncio é de ouro",
     "ano": 1916,
     "descobertoEm": "2026-12-10T23:09:21+00:00",
-    "id": "Internet Archive:c:1182:https://archive.org/details/3423852"
+    "id": "Internet Archive:c:1182:https://archive.org/details/3423852",
+    "identificador": "3423852"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -8445,7 +8791,8 @@
     "titulo": "O silêncio é de ouro",
     "ano": 1916,
     "descobertoEm": "2026-12-10T23:09:25+00:00",
-    "id": "Internet Archive:c:1183:https://archive.org/details/3423852"
+    "id": "Internet Archive:c:1183:https://archive.org/details/3423852",
+    "identificador": "3423852"
   },
   {
     "fonte": "Letra Viva Leilões",
@@ -8481,7 +8828,8 @@
     "titulo": "Pontos de vista",
     "ano": 1913,
     "descobertoEm": "2026-12-10T23:10:01+00:00",
-    "id": "Internet Archive:c:1195:https://archive.org/details/3423856"
+    "id": "Internet Archive:c:1195:https://archive.org/details/3423856",
+    "identificador": "3423856"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -8565,7 +8913,8 @@
     "titulo": "Crítica e fantasia",
     "ano": 1904,
     "descobertoEm": "2026-12-10T23:10:55+00:00",
-    "id": "Internet Archive:c:1215:https://archive.org/details/criticaefantasia0000olav"
+    "id": "Internet Archive:c:1215:https://archive.org/details/criticaefantasia0000olav",
+    "identificador": "criticaefantasia0000olav"
   },
   {
     "fonte": "Internet Archive",
@@ -8577,7 +8926,8 @@
     "titulo": "Crítica e fantasia",
     "ano": 1904,
     "descobertoEm": "2026-12-10T23:10:55+00:00",
-    "id": "Internet Archive:c:1215:https://archive.org/details/criticaefantasi00bilagoog"
+    "id": "Internet Archive:c:1215:https://archive.org/details/criticaefantasi00bilagoog",
+    "identificador": "criticaefantasi00bilagoog"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -8673,7 +9023,8 @@
     "titulo": "Poesias",
     "ano": 1888,
     "descobertoEm": "2026-12-10T23:11:24+00:00",
-    "id": "Internet Archive:c:1225:https://archive.org/details/poesias_infantis_ar_librivox"
+    "id": "Internet Archive:c:1225:https://archive.org/details/poesias_infantis_ar_librivox",
+    "identificador": "poesias_infantis_ar_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -8685,7 +9036,8 @@
     "titulo": "Poesias",
     "ano": 1888,
     "descobertoEm": "2026-12-10T23:11:24+00:00",
-    "id": "Internet Archive:c:1225:https://archive.org/details/poesias0000olav"
+    "id": "Internet Archive:c:1225:https://archive.org/details/poesias0000olav",
+    "identificador": "poesias0000olav"
   },
   {
     "fonte": "Catavento Discos",
@@ -8745,7 +9097,8 @@
     "titulo": "Poesias",
     "ano": 1913,
     "descobertoEm": "2026-12-10T23:11:27+00:00",
-    "id": "Internet Archive:c:1226:https://archive.org/details/poesias_infantis_ar_librivox"
+    "id": "Internet Archive:c:1226:https://archive.org/details/poesias_infantis_ar_librivox",
+    "identificador": "poesias_infantis_ar_librivox"
   },
   {
     "fonte": "Internet Archive",
@@ -8757,7 +9110,8 @@
     "titulo": "Poesias",
     "ano": 1913,
     "descobertoEm": "2026-12-10T23:11:27+00:00",
-    "id": "Internet Archive:c:1226:https://archive.org/details/poesias0000olav"
+    "id": "Internet Archive:c:1226:https://archive.org/details/poesias0000olav",
+    "identificador": "poesias0000olav"
   },
   {
     "fonte": "Internet Archive",
@@ -8769,7 +9123,8 @@
     "titulo": "Poesias infantis",
     "ano": 1904,
     "descobertoEm": "2026-12-10T23:11:31+00:00",
-    "id": "Internet Archive:c:1227:https://archive.org/details/poesias_infantis_ar_librivox"
+    "id": "Internet Archive:c:1227:https://archive.org/details/poesias_infantis_ar_librivox",
+    "identificador": "poesias_infantis_ar_librivox"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -8949,7 +9304,8 @@
     "titulo": "Tarde",
     "ano": 1919,
     "descobertoEm": "2026-12-10T23:11:44+00:00",
-    "id": "Internet Archive:c:1231:https://archive.org/details/tarde0000olav"
+    "id": "Internet Archive:c:1231:https://archive.org/details/tarde0000olav",
+    "identificador": "tarde0000olav"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -8985,7 +9341,8 @@
     "titulo": "Aspectos da litteratura colonial brazileira",
     "ano": 1896,
     "descobertoEm": "2026-12-10T23:12:05+00:00",
-    "id": "Internet Archive:c:1237:https://archive.org/details/aspectosdalitte01limagoog"
+    "id": "Internet Archive:c:1237:https://archive.org/details/aspectosdalitte01limagoog",
+    "identificador": "aspectosdalitte01limagoog"
   },
   {
     "fonte": "Internet Archive",
@@ -8997,7 +9354,8 @@
     "titulo": "Aspectos da litteratura colonial brazileira",
     "ano": 1896,
     "descobertoEm": "2026-12-10T23:12:05+00:00",
-    "id": "Internet Archive:c:1237:https://archive.org/details/aspectosdalitte03limagoog"
+    "id": "Internet Archive:c:1237:https://archive.org/details/aspectosdalitte03limagoog",
+    "identificador": "aspectosdalitte03limagoog"
   },
   {
     "fonte": "Internet Archive",
@@ -9009,7 +9367,8 @@
     "titulo": "Formación Histórica de la Nacionalidad Brasileña",
     "ano": 1918,
     "descobertoEm": "2026-12-10T23:12:25+00:00",
-    "id": "Internet Archive:c:1243:https://archive.org/details/formacionhistori00limagoog"
+    "id": "Internet Archive:c:1243:https://archive.org/details/formacionhistori00limagoog",
+    "identificador": "formacionhistori00limagoog"
   },
   {
     "fonte": "Internet Archive",
@@ -9021,7 +9380,8 @@
     "titulo": "Formation historique de la nationalité brésilienne",
     "ano": 1911,
     "descobertoEm": "2026-12-10T23:12:28+00:00",
-    "id": "Internet Archive:c:1244:https://archive.org/details/formationhistori00oliv"
+    "id": "Internet Archive:c:1244:https://archive.org/details/formationhistori00oliv",
+    "identificador": "formationhistori00oliv"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -9093,7 +9453,8 @@
     "titulo": "No Japão",
     "ano": 1903,
     "descobertoEm": "2026-12-10T23:12:44+00:00",
-    "id": "Internet Archive:c:1250:https://archive.org/details/nojapoimpresses00limagoog"
+    "id": "Internet Archive:c:1250:https://archive.org/details/nojapoimpresses00limagoog",
+    "identificador": "nojapoimpresses00limagoog"
   },
   {
     "fonte": "Internet Archive",
@@ -9105,7 +9466,8 @@
     "titulo": "No Japão",
     "ano": 1903,
     "descobertoEm": "2026-12-10T23:12:44+00:00",
-    "id": "Internet Archive:c:1250:https://archive.org/details/nojapoimpressesd01lima_0"
+    "id": "Internet Archive:c:1250:https://archive.org/details/nojapoimpressesd01lima_0",
+    "identificador": "nojapoimpressesd01lima_0"
   },
   {
     "fonte": "Vera Nunes Leilões",
@@ -9165,7 +9527,8 @@
     "titulo": "No Japão",
     "ano": 1905,
     "descobertoEm": "2026-12-10T23:12:47+00:00",
-    "id": "Internet Archive:c:1251:https://archive.org/details/nojapoimpresses00limagoog"
+    "id": "Internet Archive:c:1251:https://archive.org/details/nojapoimpresses00limagoog",
+    "identificador": "nojapoimpresses00limagoog"
   },
   {
     "fonte": "Internet Archive",
@@ -9177,7 +9540,8 @@
     "titulo": "No Japão",
     "ano": 1905,
     "descobertoEm": "2026-12-10T23:12:47+00:00",
-    "id": "Internet Archive:c:1251:https://archive.org/details/nojapoimpressesd01lima_0"
+    "id": "Internet Archive:c:1251:https://archive.org/details/nojapoimpressesd01lima_0",
+    "identificador": "nojapoimpressesd01lima_0"
   },
   {
     "fonte": "Ana Mello Leiloeira",
@@ -9213,7 +9577,8 @@
     "titulo": "O movimento da Independência",
     "ano": 1922,
     "descobertoEm": "2026-12-10T23:12:58+00:00",
-    "id": "Internet Archive:c:1254:https://archive.org/details/omovimentodainde00lima"
+    "id": "Internet Archive:c:1254:https://archive.org/details/omovimentodainde00lima",
+    "identificador": "omovimentodainde00lima"
   },
   {
     "fonte": "Internet Archive",
@@ -9225,7 +9590,8 @@
     "titulo": "O movimento da Independência",
     "ano": 1922,
     "descobertoEm": "2026-12-10T23:12:58+00:00",
-    "id": "Internet Archive:c:1254:https://archive.org/details/OMovimentoDaIndependencia"
+    "id": "Internet Archive:c:1254:https://archive.org/details/OMovimentoDaIndependencia",
+    "identificador": "OMovimentoDaIndependencia"
   },
   {
     "fonte": "Espaço Rio Brasiliana Leilões",
@@ -9297,7 +9663,8 @@
     "titulo": "O reconhecimento do Império",
     "ano": 1902,
     "descobertoEm": "2026-12-10T23:13:01+00:00",
-    "id": "Internet Archive:c:1255:https://archive.org/details/histriadiplom00limauoft"
+    "id": "Internet Archive:c:1255:https://archive.org/details/histriadiplom00limauoft",
+    "identificador": "histriadiplom00limauoft"
   },
   {
     "fonte": "Internet Archive",
@@ -9309,7 +9676,8 @@
     "titulo": "O reconhecimento do Império",
     "ano": 1902,
     "descobertoEm": "2026-12-10T23:13:01+00:00",
-    "id": "Internet Archive:c:1255:https://archive.org/details/historiadiplomat29377gut"
+    "id": "Internet Archive:c:1255:https://archive.org/details/historiadiplomat29377gut",
+    "identificador": "historiadiplomat29377gut"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -9393,7 +9761,8 @@
     "titulo": "Oração aos moços",
     "ano": 1921,
     "descobertoEm": "2026-12-10T23:17:07+00:00",
-    "id": "Internet Archive:c:1367:https://archive.org/details/oracao-aos-mocos-e-a-imprensa-e-o-dever-da-verdade"
+    "id": "Internet Archive:c:1367:https://archive.org/details/oracao-aos-mocos-e-a-imprensa-e-o-dever-da-verdade",
+    "identificador": "oracao-aos-mocos-e-a-imprensa-e-o-dever-da-verdade"
   },
   {
     "fonte": "Espaço Sebo Nas Canelas",
@@ -9465,7 +9834,8 @@
     "titulo": "Cantos do fim do século",
     "ano": 1878,
     "descobertoEm": "2026-12-10T23:18:14+00:00",
-    "id": "Internet Archive:c:1406:https://archive.org/details/cantosdofimfose00romegoog"
+    "id": "Internet Archive:c:1406:https://archive.org/details/cantosdofimfose00romegoog",
+    "identificador": "cantosdofimfose00romegoog"
   },
   {
     "fonte": "Internet Archive",
@@ -9477,7 +9847,8 @@
     "titulo": "Contos populares do Brasil",
     "ano": 1883,
     "descobertoEm": "2026-12-10T23:18:21+00:00",
-    "id": "Internet Archive:c:1409:https://archive.org/details/contospopularesd00rome"
+    "id": "Internet Archive:c:1409:https://archive.org/details/contospopularesd00rome",
+    "identificador": "contospopularesd00rome"
   },
   {
     "fonte": "Internet Archive",
@@ -9489,7 +9860,8 @@
     "titulo": "Contos populares do Brasil",
     "ano": 1883,
     "descobertoEm": "2026-12-10T23:18:21+00:00",
-    "id": "Internet Archive:c:1409:https://archive.org/details/contospopulares00romegoog"
+    "id": "Internet Archive:c:1409:https://archive.org/details/contospopulares00romegoog",
+    "identificador": "contospopulares00romegoog"
   },
   {
     "fonte": "Luiz Henrique Leilões",
@@ -9513,7 +9885,8 @@
     "titulo": "Estudos sobre a poesia popular do Brasil",
     "ano": 1888,
     "descobertoEm": "2026-12-10T23:18:41+00:00",
-    "id": "Internet Archive:c:1419:https://archive.org/details/estudospoesiapopular1977besgotada"
+    "id": "Internet Archive:c:1419:https://archive.org/details/estudospoesiapopular1977besgotada",
+    "identificador": "estudospoesiapopular1977besgotada"
   },
   {
     "fonte": "Internet Archive",
@@ -9525,7 +9898,8 @@
     "titulo": "Passe Recibo",
     "ano": 1904,
     "descobertoEm": "2026-12-10T23:19:30+00:00",
-    "id": "Internet Archive:c:1438:https://archive.org/details/passereciborpl00rome"
+    "id": "Internet Archive:c:1438:https://archive.org/details/passereciborpl00rome",
+    "identificador": "passereciborpl00rome"
   },
   {
     "fonte": "Internet Archive",
@@ -9537,7 +9911,8 @@
     "titulo": "Pinheiro Chagas",
     "ano": 1904,
     "descobertoEm": "2026-12-10T23:19:33+00:00",
-    "id": "Internet Archive:c:1439:https://archive.org/details/pinheirochagasco00rome"
+    "id": "Internet Archive:c:1439:https://archive.org/details/pinheirochagasco00rome",
+    "identificador": "pinheirochagasco00rome"
   },
   {
     "fonte": "Letra Viva Leilões",
@@ -9573,7 +9948,8 @@
     "titulo": "A província",
     "ano": 1870,
     "descobertoEm": "2026-12-10T23:19:47+00:00",
-    "id": "Internet Archive:c:1446:https://archive.org/details/aprovinciaestud00bastgoog"
+    "id": "Internet Archive:c:1446:https://archive.org/details/aprovinciaestud00bastgoog",
+    "identificador": "aprovinciaestud00bastgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -9585,7 +9961,8 @@
     "titulo": "Cartas do Solitário",
     "ano": 1862,
     "descobertoEm": "2026-12-10T23:19:50+00:00",
-    "id": "Internet Archive:c:1448:https://archive.org/details/cartasdosolitar01bastgoog"
+    "id": "Internet Archive:c:1448:https://archive.org/details/cartasdosolitar01bastgoog",
+    "identificador": "cartasdosolitar01bastgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -9597,7 +9974,8 @@
     "titulo": "Cartas do Solitário",
     "ano": 1862,
     "descobertoEm": "2026-12-10T23:19:50+00:00",
-    "id": "Internet Archive:c:1448:https://archive.org/details/cartas-do-solitario-estudos-sobre-reforma-administrativa-ensino-religioso-africanos"
+    "id": "Internet Archive:c:1448:https://archive.org/details/cartas-do-solitario-estudos-sobre-reforma-administrativa-ensino-religioso-africanos",
+    "identificador": "cartas-do-solitario-estudos-sobre-reforma-administrativa-ensino-religioso-africanos"
   },
   {
     "fonte": "Internet Archive",
@@ -9609,7 +9987,8 @@
     "titulo": "Cartas do Solitário",
     "ano": 1862,
     "descobertoEm": "2026-12-10T23:19:50+00:00",
-    "id": "Internet Archive:c:1448:https://archive.org/details/cartasdosolitar00bastgoog"
+    "id": "Internet Archive:c:1448:https://archive.org/details/cartasdosolitar00bastgoog",
+    "identificador": "cartasdosolitar00bastgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -9621,7 +10000,8 @@
     "titulo": "Cartas do Solitário",
     "ano": 1863,
     "descobertoEm": "2026-12-10T23:19:53+00:00",
-    "id": "Internet Archive:c:1449:https://archive.org/details/cartasdosolitar01bastgoog"
+    "id": "Internet Archive:c:1449:https://archive.org/details/cartasdosolitar01bastgoog",
+    "identificador": "cartasdosolitar01bastgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -9633,7 +10013,8 @@
     "titulo": "Cartas do Solitário",
     "ano": 1863,
     "descobertoEm": "2026-12-10T23:19:53+00:00",
-    "id": "Internet Archive:c:1449:https://archive.org/details/cartas-do-solitario-estudos-sobre-reforma-administrativa-ensino-religioso-africanos"
+    "id": "Internet Archive:c:1449:https://archive.org/details/cartas-do-solitario-estudos-sobre-reforma-administrativa-ensino-religioso-africanos",
+    "identificador": "cartas-do-solitario-estudos-sobre-reforma-administrativa-ensino-religioso-africanos"
   },
   {
     "fonte": "Internet Archive",
@@ -9645,7 +10026,8 @@
     "titulo": "Cartas do Solitário",
     "ano": 1863,
     "descobertoEm": "2026-12-10T23:19:53+00:00",
-    "id": "Internet Archive:c:1449:https://archive.org/details/cartasdosolitar00bastgoog"
+    "id": "Internet Archive:c:1449:https://archive.org/details/cartasdosolitar00bastgoog",
+    "identificador": "cartasdosolitar00bastgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -9657,7 +10039,8 @@
     "titulo": "Cartas do Solitário",
     "ano": 1863,
     "descobertoEm": "2026-12-10T23:19:56+00:00",
-    "id": "Internet Archive:c:1450:https://archive.org/details/cartasdosolitar01bastgoog"
+    "id": "Internet Archive:c:1450:https://archive.org/details/cartasdosolitar01bastgoog",
+    "identificador": "cartasdosolitar01bastgoog"
   },
   {
     "fonte": "Internet Archive",
@@ -9669,7 +10052,8 @@
     "titulo": "Cartas do Solitário",
     "ano": 1863,
     "descobertoEm": "2026-12-10T23:19:56+00:00",
-    "id": "Internet Archive:c:1450:https://archive.org/details/cartas-do-solitario-estudos-sobre-reforma-administrativa-ensino-religioso-africanos"
+    "id": "Internet Archive:c:1450:https://archive.org/details/cartas-do-solitario-estudos-sobre-reforma-administrativa-ensino-religioso-africanos",
+    "identificador": "cartas-do-solitario-estudos-sobre-reforma-administrativa-ensino-religioso-africanos"
   },
   {
     "fonte": "Internet Archive",
@@ -9681,7 +10065,8 @@
     "titulo": "Cartas do Solitário",
     "ano": 1863,
     "descobertoEm": "2026-12-10T23:19:56+00:00",
-    "id": "Internet Archive:c:1450:https://archive.org/details/cartasdosolitar00bastgoog"
+    "id": "Internet Archive:c:1450:https://archive.org/details/cartasdosolitar00bastgoog",
+    "identificador": "cartasdosolitar00bastgoog"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
@@ -9705,7 +10090,8 @@
     "titulo": "A comédia dos deuses",
     "ano": 1887,
     "descobertoEm": "2026-12-10T23:20:23+00:00",
-    "id": "Internet Archive:c:1466:https://archive.org/details/acomediadosdeus00unkngoog"
+    "id": "Internet Archive:c:1466:https://archive.org/details/acomediadosdeus00unkngoog",
+    "identificador": "acomediadosdeus00unkngoog"
   },
   {
     "fonte": "O Belo Artístico Leilões",
@@ -9729,7 +10115,8 @@
     "titulo": "Dias e noites",
     "ano": 1881,
     "descobertoEm": "2026-12-10T23:20:45+00:00",
-    "id": "Internet Archive:c:1477:https://archive.org/details/TB-DeN"
+    "id": "Internet Archive:c:1477:https://archive.org/details/TB-DeN",
+    "identificador": "TB-DeN"
   },
   {
     "fonte": "Internet Archive",
@@ -9741,7 +10128,8 @@
     "titulo": "Dias e noites",
     "ano": 1881,
     "descobertoEm": "2026-12-10T23:20:45+00:00",
-    "id": "Internet Archive:c:1477:https://archive.org/details/diasenoites0000tobi"
+    "id": "Internet Archive:c:1477:https://archive.org/details/diasenoites0000tobi",
+    "identificador": "diasenoites0000tobi"
   },
   {
     "fonte": "Internet Archive",
@@ -9753,7 +10141,8 @@
     "titulo": "Dias e noites",
     "ano": 1881,
     "descobertoEm": "2026-12-10T23:20:45+00:00",
-    "id": "Internet Archive:c:1477:https://archive.org/details/diasenoitespubli00barr"
+    "id": "Internet Archive:c:1477:https://archive.org/details/diasenoitespubli00barr",
+    "identificador": "diasenoitespubli00barr"
   },
   {
     "fonte": "Espaço Sebo Nas Canelas",
@@ -9801,7 +10190,8 @@
     "titulo": "Cartas de Campanha",
     "ano": 1921,
     "descobertoEm": "2026-12-10T23:22:57+00:00",
-    "id": "Internet Archive:c:1533:https://archive.org/details/cartas-da-campanha"
+    "id": "Internet Archive:c:1533:https://archive.org/details/cartas-da-campanha",
+    "identificador": "cartas-da-campanha"
   },
   {
     "fonte": "Raul Barbosa - Leiloeiro Público",
@@ -9837,7 +10227,8 @@
     "titulo": "Jose Mauricio Nunes Garcia",
     "ano": 1930,
     "descobertoEm": "2026-12-10T23:23:16+00:00",
-    "id": "Internet Archive:c:1544:https://archive.org/details/visconde-de-taunay-jose-mauricio-nunes-garcia"
+    "id": "Internet Archive:c:1544:https://archive.org/details/visconde-de-taunay-jose-mauricio-nunes-garcia",
+    "identificador": "visconde-de-taunay-jose-mauricio-nunes-garcia"
   },
   {
     "fonte": "Internet Archive",
@@ -9849,7 +10240,8 @@
     "titulo": "La retraite de Laguna",
     "ano": 1871,
     "descobertoEm": "2026-12-10T23:23:20+00:00",
-    "id": "Internet Archive:c:1545:https://archive.org/details/DELTA53942FA"
+    "id": "Internet Archive:c:1545:https://archive.org/details/DELTA53942FA",
+    "identificador": "DELTA53942FA"
   },
   {
     "fonte": "Internet Archive",
@@ -9861,7 +10253,8 @@
     "titulo": "La retraite de Laguna",
     "ano": 1871,
     "descobertoEm": "2026-12-10T23:23:20+00:00",
-    "id": "Internet Archive:c:1545:https://archive.org/details/laretraitedelagu00taun"
+    "id": "Internet Archive:c:1545:https://archive.org/details/laretraitedelagu00taun",
+    "identificador": "laretraitedelagu00taun"
   },
   {
     "fonte": "Roberto Magalhães Gouvêa - Leiloeiro Oficial",
