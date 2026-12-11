@@ -282,28 +282,56 @@ function linkFolhaUrl(identificador, folha){
   return `https://archive.org/details/${identificador}/page/n${folha}/mode/2up`;
 }
 
+function fotoIndiceAtual(id){
+  if(!window.__fotos) window.__fotos = {};
+  if(window.__fotos[id] == null) window.__fotos[id] = 0;
+  return window.__fotos[id];
+}
+
 function candidatoHtml(c, livro){
   const jaAchado = state.achados.some(a => a.id === c.id);
   const ehArchive = c.fonte === 'Internet Archive' && c.identificador;
+  const ehGaleria = !ehArchive && Array.isArray(c.imagens) && c.imagens.length > 1;
   const folha = ehArchive ? folhaAtual(c.id) : null;
-  const srcImg = ehArchive ? imagemFolhaUrl(c.identificador, folha) : c.imagem;
-  const linkVer = ehArchive ? linkFolhaUrl(c.identificador, folha) : c.link;
+  const fotoIdx = ehGaleria ? fotoIndiceAtual(c.id) : null;
+
+  let srcImg = c.imagem;
+  let linkVer = c.link;
+  if(ehArchive){ srcImg = imagemFolhaUrl(c.identificador, folha); linkVer = linkFolhaUrl(c.identificador, folha); }
+  else if(ehGaleria){ srcImg = c.imagens[fotoIdx]; }
+
   const img = srcImg
     ? `<img data-cand-img="${esc(c.id)}" src="${esc(srcImg)}" alt="" loading="lazy" onerror="imgFallback(this)">`
     : `<div class="ph">sem imagem</div>`;
-  const navFolha = ehArchive ? `
-    <div class="folha-nav">
+
+  let nav = '';
+  if(ehArchive){
+    nav = `<div class="folha-nav">
       <button type="button" data-folha-prev="${esc(c.id)}" data-identificador="${esc(c.identificador)}">◀</button>
       <span data-folha-label="${esc(c.id)}">folha ${folha}</span>
       <button type="button" data-folha-next="${esc(c.id)}" data-identificador="${esc(c.identificador)}">▶</button>
-    </div>` : '';
+    </div>`;
+  } else if(ehGaleria){
+    nav = `<div class="folha-nav">
+      <button type="button" data-foto-prev="${esc(c.id)}" data-imagens='${esc(JSON.stringify(c.imagens))}'>◀</button>
+      <span data-foto-label="${esc(c.id)}">foto ${fotoIdx + 1}/${c.imagens.length}</span>
+      <button type="button" data-foto-next="${esc(c.id)}" data-imagens='${esc(JSON.stringify(c.imagens))}'>▶</button>
+    </div>`;
+  }
+
+  const aviso = ehArchive
+    ? '<div class="status-line" style="margin:0 0 4px">A capa some, mas a folha certa do frontispício varia — use ◀ ▶ pra folhear até achar.</div>'
+    : ehGaleria
+    ? '<div class="status-line" style="margin:0 0 4px">Essa é só a 1ª de várias fotos do lote — use ◀ ▶ pra ver as outras e achar o frontispício.</div>'
+    : '';
+
   return `<div class="cand">
     ${img}
-    ${navFolha}
+    ${nav}
     <div class="body">
       <div class="fonte">${esc(c.fonte)}</div>
       <div class="desc">${esc((c.desc || '').slice(0, 140))}</div>
-      ${ehArchive ? '<div class="status-line" style="margin:0 0 4px">A capa some, mas a folha certa do frontispício varia — use ◀ ▶ pra folhear até achar.</div>' : ''}
+      ${aviso}
       ${linkVer ? `<a class="ver" data-cand-link="${esc(c.id)}" href="${esc(linkVer)}" target="_blank" rel="noopener">Ver original ↗</a>` : ''}
       <div class="actions">
         <button class="confirm" data-confirm='${esc(JSON.stringify(c))}' data-livro='${esc(JSON.stringify({author: livro.author, title: livro.title, year: livro.year, key: livro.key}))}' ${jaAchado ? 'disabled' : ''}>
@@ -322,6 +350,15 @@ function mudarFolha(id, identificador, delta){
   $$(`[data-cand-img="${CSS.escape(id)}"]`).forEach(img => { img.src = imagemFolhaUrl(identificador, nova); });
   $$(`[data-folha-label="${CSS.escape(id)}"]`).forEach(el => { el.textContent = 'folha ' + nova; });
   $$(`[data-cand-link="${CSS.escape(id)}"]`).forEach(a => { a.href = linkFolhaUrl(identificador, nova); });
+}
+
+function mudarFoto(id, imagens, delta){
+  if(!window.__fotos) window.__fotos = {};
+  const atual = fotoIndiceAtual(id);
+  const nova = (atual + delta + imagens.length) % imagens.length;
+  window.__fotos[id] = nova;
+  $$(`[data-cand-img="${CSS.escape(id)}"]`).forEach(img => { img.src = imagens[nova]; });
+  $$(`[data-foto-label="${CSS.escape(id)}"]`).forEach(el => { el.textContent = `foto ${nova + 1}/${imagens.length}`; });
 }
 
 function confirmarCandidato(c, livro){
@@ -531,6 +568,10 @@ document.body.addEventListener('click', e => {
   const fn = e.target.closest('[data-folha-next]');
   if(fp){ mudarFolha(fp.dataset.folhaPrev, fp.dataset.identificador, -1); return; }
   if(fn){ mudarFolha(fn.dataset.folhaNext, fn.dataset.identificador, 1); return; }
+  const pp = e.target.closest('[data-foto-prev]');
+  const pn = e.target.closest('[data-foto-next]');
+  if(pp){ mudarFoto(pp.dataset.fotoPrev, JSON.parse(pp.dataset.imagens), -1); return; }
+  if(pn){ mudarFoto(pn.dataset.fotoNext, JSON.parse(pn.dataset.imagens), 1); return; }
   const btn = e.target.closest('[data-confirm]');
   if(btn && !btn.disabled){
     const c = JSON.parse(btn.dataset.confirm);
@@ -540,6 +581,8 @@ document.body.addEventListener('click', e => {
       c.imagem = imagemFolhaUrl(c.identificador, folha);
       c.link = linkFolhaUrl(c.identificador, folha);
       c.folhaConfirmada = folha;
+    } else if(Array.isArray(c.imagens) && c.imagens.length > 1){
+      c.imagem = c.imagens[fotoIndiceAtual(c.id)];
     }
     if(livro) confirmarCandidato(c, livro);
   }

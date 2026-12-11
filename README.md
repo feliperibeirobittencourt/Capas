@@ -30,6 +30,15 @@ Pontos sobre essa busca em lote:
 - É resumível: guarda o progresso em `data/progresso.json`, então se parar no meio (erro, timeout) ela continua de onde parou na próxima vez, sem repetir trabalho.
 - Opcionalmente aceita uma chave de API do Google Books como *secret* do repositório (`GOOGLE_BOOKS_API_KEY`) — sem ela, usa o limite anônimo gratuito do Google, que pode ser instável sob uso intenso.
 
+## Frontispício vs. foto única
+
+Duas fontes mostravam só "uma foto do livro", que quase nunca é o frontispício:
+
+- **Internet Archive**: a miniatura padrão é sempre a capa/encadernação. Cada candidato ganha navegação **◀ folha N ▶**, que usa o leitor de página específica do próprio Internet Archive (começa num palpite, folha 4, e você folheia até achar).
+- **Leilões/Estante Virtual**: a varredura do leiloesbr só capturava a primeira foto do lote — mas cada lote tem uma galeria completa (geralmente 6 a 9 fotos) na sua própria página. O workflow "Enriquecer galerias de fotos dos candidatos de mercado" (Actions) visita a página de cada lote já encontrado e traz a galeria inteira; os candidatos com mais de uma foto ganham a mesma navegação **◀ foto N/M ▶**.
+
+Em ambos os casos, confirmar salva exatamente a foto/folha que você estava vendo no momento, não o palpite inicial.
+
 ## Lista de achados
 
 Fica numa aba separada, crescente. Fotos confirmadas (seja pela busca manual, seja pela revisão dos candidatos em lote) ficam guardadas no `localStorage` do navegador imediatamente. Pra ficarem *de vez* (persistido no repositório, visível em qualquer aparelho), use o botão "Copiar lista para salvar" e avise — o conteúdo é gravado em `data/achados.json`.

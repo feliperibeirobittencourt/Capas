@@ -1,0 +1,48 @@
+name: Enriquecer galerias de fotos dos candidatos de mercado
+
+on:
+  workflow_dispatch:
+    inputs:
+      limite:
+        description: "Limitar a N candidatos nesta rodada (vazio = todos os pendentes)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: capas-buscar-lote
+  cancel-in-progress: false
+
+jobs:
+  enriquecer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Baixar os arquivos do repositório
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install requests
+
+      - name: Rodar enriquecimento de galerias
+        env:
+          LIMITE_GALERIAS: ${{ github.event.inputs.limite }}
+        run: python enriquecer_galerias.py
+
+      - name: Salvar galerias encontradas
+        run: |
+          git config user.name "capas-bot"
+          git config user.email "capas-bot@users.noreply.github.com"
+          git add data/candidatos.json
+          git commit -m "Enriquecimento: galerias de fotos dos candidatos de mercado" || echo "nada novo"
+          git pull --rebase --autostash origin main
+          git push
