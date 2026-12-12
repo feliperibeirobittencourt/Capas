@@ -37,12 +37,12 @@ h1{font-family:Georgia,serif;font-size:30px;margin:0 0 2px}
 .selected-head .meta{color:var(--muted);font-size:13px}
 .selected-head button.secondary{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 12px;font-size:13px}
 .section-title{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:18px 0 8px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .cand{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);display:flex;flex-direction:column}
-.cand img{width:100%;height:220px;object-fit:cover;background:#eee;display:block}
+.cand img{width:100%;height:70vh;max-height:640px;object-fit:contain;background:#e9e2d3;display:block}
 .folha-nav{display:flex;align-items:center;justify-content:center;gap:10px;padding:6px;background:#f1e9d9;font-size:12px}
 .folha-nav button{border:1px solid var(--line);background:var(--paper);border-radius:6px;width:26px;height:26px;font-size:13px;line-height:1}
-.cand .ph{width:100%;height:220px;display:flex;align-items:center;justify-content:center;background:#eee;color:var(--muted);font-size:12px;text-align:center;padding:8px}
+.cand .ph{width:100%;height:70vh;max-height:640px;display:flex;align-items:center;justify-content:center;background:#e9e2d3;color:var(--muted);font-size:12px;text-align:center;padding:8px}
 .cand .body{padding:10px;display:flex;flex-direction:column;gap:6px;flex:1}
 .cand .fonte{font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 .cand .desc{font-size:12.5px;line-height:1.3;max-height:52px;overflow:hidden}
@@ -152,6 +152,7 @@ const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const PLACEHOLDER_IMG = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="200" height="220"><rect width="100%" height="100%" fill="#eee"/><text x="50%" y="50%" font-size="13" fill="#8a7f72" text-anchor="middle" dominant-baseline="middle">sem imagem</text></svg>');
+const PLACEHOLDER_CARREGANDO = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="200" height="220"><rect width="100%" height="100%" fill="#eee"/><text x="50%" y="50%" font-size="13" fill="#8a7f72" text-anchor="middle" dominant-baseline="middle">carregando…</text></svg>');
 function imgFallback(el){ el.onerror = null; el.src = PLACEHOLDER_IMG; }
 const norm = v => String(v ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const strictTitleKey = v => norm(v).replace(/\b(?:vol(?:ume)?|tomo|parte|edicao|ed|livro)\s*[ivxlcdm\d]+\b/g, ' ').replace(/\s+/g, ' ').trim();
@@ -269,17 +270,39 @@ function renderFotosExistentes(livro){
   }, livro)).join('');
 }
 
-const FOLHA_INICIAL = 4;
+const FOLHA_INICIAL = 1;
 function folhaAtual(id){
   if(!window.__folhas) window.__folhas = {};
   if(window.__folhas[id] == null) window.__folhas[id] = FOLHA_INICIAL;
   return window.__folhas[id];
 }
-function imagemFolhaUrl(identificador, folha){
-  return `https://iiif.archive.org/iiif/${identificador}$${folha}/full/400,/0/default.jpg`;
-}
 function linkFolhaUrl(identificador, folha){
   return `https://archive.org/details/${identificador}/page/n${folha}/mode/2up`;
+}
+// A miniatura por folha depende de server+dir do item (variam por item), então
+// busca os metadados uma vez por identificador e monta a URL via o serviço de
+// imagens do próprio Internet Archive (o mesmo que o leitor usa internamente).
+const iaMetaCache = {};
+async function metadadosIA(identificador){
+  if(!iaMetaCache[identificador]){
+    iaMetaCache[identificador] = fetch(`https://archive.org/metadata/${identificador}`)
+      .then(r => r.json())
+      .then(d => ({server: d.server, dir: d.dir}));
+  }
+  return iaMetaCache[identificador];
+}
+async function carregarImagemFolha(id, identificador, folha){
+  $$(`[data-cand-img="${CSS.escape(id)}"]`).forEach(img => { img.src = PLACEHOLDER_CARREGANDO; });
+  try{
+    const {server, dir} = await metadadosIA(identificador);
+    if(!server || !dir) throw new Error('sem server/dir nos metadados');
+    const zip = encodeURIComponent(`${dir}/${identificador}_jp2.zip`);
+    const file = encodeURIComponent(`${identificador}_jp2/${identificador}_${String(folha).padStart(4, '0')}.jp2`);
+    const url = `https://${server}/BookReader/BookReaderImages.php?zip=${zip}&file=${file}&scale=2&rotate=0`;
+    $$(`[data-cand-img="${CSS.escape(id)}"]`).forEach(img => { img.src = url; });
+  }catch(e){
+    $$(`[data-cand-img="${CSS.escape(id)}"]`).forEach(img => imgFallback(img));
+  }
 }
 
 function fotoIndiceAtual(id){
@@ -297,7 +320,7 @@ function candidatoHtml(c, livro){
 
   let srcImg = c.imagem;
   let linkVer = c.link;
-  if(ehArchive){ srcImg = imagemFolhaUrl(c.identificador, folha); linkVer = linkFolhaUrl(c.identificador, folha); }
+  if(ehArchive){ srcImg = PLACEHOLDER_CARREGANDO; linkVer = linkFolhaUrl(c.identificador, folha); }
   else if(ehGaleria){ srcImg = c.imagens[fotoIdx]; }
 
   const img = srcImg
@@ -347,9 +370,9 @@ function mudarFolha(id, identificador, delta){
   const atual = folhaAtual(id);
   const nova = Math.max(1, atual + delta);
   window.__folhas[id] = nova;
-  $$(`[data-cand-img="${CSS.escape(id)}"]`).forEach(img => { img.src = imagemFolhaUrl(identificador, nova); });
   $$(`[data-folha-label="${CSS.escape(id)}"]`).forEach(el => { el.textContent = 'folha ' + nova; });
   $$(`[data-cand-link="${CSS.escape(id)}"]`).forEach(a => { a.href = linkFolhaUrl(identificador, nova); });
+  carregarImagemFolha(id, identificador, nova);
 }
 
 function mudarFoto(id, imagens, delta){
@@ -432,11 +455,20 @@ async function buscarGoogleBooks(livro, apiKey){
   });
 }
 
+function hidratarImagensArchive(lista){
+  for(const c of lista){
+    if(c.fonte === 'Internet Archive' && c.identificador){
+      carregarImagemFolha(c.id, c.identificador, folhaAtual(c.id));
+    }
+  }
+}
+
 function renderResultadosAcervos(lista){
   window.__ultimosResultadosAcervos = lista;
   $('#resultadosAcervos').innerHTML = lista.length
     ? lista.map(c => candidatoHtml(c, state.selected)).join('')
     : '';
+  hidratarImagensArchive(lista);
 }
 
 async function executarBuscaAcervo(nomeFonte, buscaFn){
@@ -516,6 +548,7 @@ function renderCandidatosLote(){
     return `<div class="section-title" style="margin-top:20px">${esc(primeiro.titulo)} — ${esc(primeiro.autor)} ${primeiro.ano ? '· ' + primeiro.ano : ''}</div>
       <div class="grid">${cands.map(c => candidatoComDescarte(c)).join('')}</div>`;
   }).join('') || '<div class="empty">Nenhum candidato pendente de revisão. Rode a busca em lote (Actions → "Buscar candidatos de frontispício em lote") ou aguarde a próxima semanal.</div>';
+  hidratarImagensArchive(grupos.flatMap(([, cands]) => cands));
 }
 
 function candidatoComDescarte(c){
@@ -578,7 +611,8 @@ document.body.addEventListener('click', e => {
     const livro = btn.dataset.livro ? JSON.parse(btn.dataset.livro) : state.selected;
     if(c.identificador){
       const folha = folhaAtual(c.id);
-      c.imagem = imagemFolhaUrl(c.identificador, folha);
+      const imgAtual = document.querySelector(`[data-cand-img="${CSS.escape(c.id)}"]`);
+      if(imgAtual && imgAtual.src && !imgAtual.src.startsWith('data:')) c.imagem = imgAtual.src;
       c.link = linkFolhaUrl(c.identificador, folha);
       c.folhaConfirmada = folha;
     } else if(Array.isArray(c.imagens) && c.imagens.length > 1){
